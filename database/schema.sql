@@ -32,6 +32,19 @@ CREATE TABLE PAPER (
     verified_at TIMESTAMP NULL
 );
 
+CREATE TABLE PAPER_AUTHOR (
+    paper_id INT NOT NULL,
+    participant_id INT NOT NULL,
+
+    PRIMARY KEY (paper_id, participant_id),
+
+    FOREIGN KEY (paper_id)
+        REFERENCES PAPER(paper_id),
+
+    FOREIGN KEY (participant_id)
+        REFERENCES PARTICIPANT(participant_id)
+);
+
 
 CREATE TABLE FEE_TYPE (
     fee_code VARCHAR(30) PRIMARY KEY,
@@ -132,6 +145,9 @@ CREATE TABLE REGISTRATION (
     CONSTRAINT fk_registration_participant
         FOREIGN KEY (participant_id)
         REFERENCES PARTICIPANT(participant_id),
+        
+        CONSTRAINT uq_registration_participant
+    UNIQUE (participant_id),
 
     CONSTRAINT chk_registration_currency
         CHECK (
