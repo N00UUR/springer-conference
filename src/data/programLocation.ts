@@ -19,4 +19,7 @@ export const attendanceOptions = [
   { id: 'remote', title: 'Remote', description: 'Can’t travel? Join from anywhere and present in a live video meeting session with the evaluators.' },
 ] as const
 
+export type AttendanceMode = (typeof attendanceOptions)[number]['id']
+
 export const accommodation = 'Damanhour University will provide accommodation at a university hotel for participants traveling from other cities. Booking details will be announced.'
+export const registrationAccommodationDescription = 'Accommodation details will be announced.'

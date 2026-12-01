@@ -1,0 +1,7 @@
+.payment-notice { background: var(--color-cream); border-left: 4px solid var(--color-notice-border); padding: 20px 12px; border-radius: 8px; display: grid; gap: 12px; }
+.payment-notice__heading { display: flex; align-items: center; gap: 12px; font: 500 20px/30px var(--font-sans); }
+.payment-notice__heading svg { flex: none; color: #b8860b; }
+.payment-notice__heading strong { font-weight: 500; }
+.payment-notice p { margin: 0; font: 400 14px/20px var(--font-sans); color: var(--color-muted); }
+.payment-notice--compact { padding: 8px 12px; border-radius: 0; }
+.payment-notice--compact .payment-notice__heading { font: 400 12px/18px var(--font-sans); color: var(--color-muted); gap: 8px; }

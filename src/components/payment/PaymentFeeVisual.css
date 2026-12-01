@@ -1,0 +1,5 @@
+.payment-fee-icon { display: grid; place-items: center; flex: none; width: 70px; height: 70px; border-radius: 8px; background: var(--color-section-sand); }
+.payment-fee-icon img { width: 42px; height: 42px; object-fit: contain; }
+.payment-amount { display: inline-flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+.payment-amount strong { font: 600 32px/40px var(--font-display); color: var(--payment-heading); }
+.payment-amount > span { font: 500 12px/30px var(--font-sans); color: var(--payment-caption); }

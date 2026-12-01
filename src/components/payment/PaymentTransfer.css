@@ -1,0 +1,58 @@
+.payment-transfer { display: grid; gap: 32px; }
+.payment-transfer__grid { display: grid; grid-template-columns: minmax(0,1fr) 330px; align-items: start; gap: 24px; }
+.payment-transfer__main { display: grid; gap: 16px; min-width: 0; }
+.payment-reference {
+  min-height: 271px;
+  padding: 34px 34px 18px;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 12px;
+  border-radius: 8px;
+  background: var(--conference-banner-gradient);
+  color: var(--color-surface);
+  text-align: center;
+}
+.payment-reference__label { margin: 0; color: #c8d1df; font: 500 12px/30px var(--font-sans); letter-spacing: -.54px; }
+.payment-reference__code { margin: 0; font: 600 clamp(26px,4vw,40px)/1.2 var(--font-sans); overflow-wrap: anywhere; user-select: text; font-variant-numeric: tabular-nums; }
+.payment-reference__copy { display: inline-flex; align-items: center; justify-content: center; gap: 9px; margin-top: 8px; padding: 8px 20px; min-height: 48px; min-width: min(229px,100%); border: .8px solid var(--payment-border); border-radius: 7px; background: var(--color-surface); color: var(--color-ink); font: 500 16px/30px var(--font-sans); letter-spacing: -.54px; cursor: pointer; }
+.payment-reference__copy:hover:not(:disabled) { background: var(--payment-card-highlight); border-color: var(--color-gold); }
+.payment-reference__copy:focus-visible { outline-color: var(--color-surface); }
+.payment-reference__copy:disabled { opacity: .65; cursor: not-allowed; }
+.payment-reference__expiry { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; width: min(390px,100%); margin-top: 12px; padding-top: 18px; border-top: 1px solid rgb(255 255 255 / 14%); font: 400 12px/18px var(--font-sans); }
+.payment-reference__expiry strong { color: var(--color-light-gold); font-weight: 400; font-variant-numeric: tabular-nums; }
+.payment-transfer__instructions .payment-panel__header h2 { color: var(--color-ink); }
+.payment-transfer__instructions ol { display: grid; gap: 8px; margin: 4px 0 0; padding: 0 12px; list-style: none; }
+.payment-transfer__instructions li { display: flex; align-items: center; gap: 12px; color: #334155; font: 400 16px/30px var(--font-sans); letter-spacing: -.54px; }
+.payment-transfer__instructions li > span { flex: 0 0 54px; color: var(--color-gold); font: 600 32px/38px var(--font-display); }
+.payment-transfer__notice { background: var(--color-cream); border-left: 4px solid var(--color-notice-border); border-radius: 8px; padding: 20px 12px; }
+.payment-transfer__notice .payment-notice { border: 0; padding: 0; }
+.payment-transfer__cancel { min-width: 155px; background: #de1818; color: white; border-radius: 8px; padding: 8px 10px; letter-spacing: -.54px; }
+.payment-transfer__cancel:hover { background: #bc1414; }
+.payment-transfer__check { min-width: 209px; padding-inline: 10px; }
+.payment-transfer__check:hover:not(:disabled) { background: var(--color-light-gold); }
+.payment-transfer .payment-action-bar { grid-template-columns: auto minmax(0,1fr) auto; min-height: 92px; background: var(--color-ink); }
+.payment-transfer .payment-action-bar__amount { justify-self: center; }
+.payment-transfer .payment-action-bar__actions { gap: 16px; }
+.payment-transfer .payment-action-bar .payment-transfer__cancel { min-width: 155px; }
+.payment-transfer .payment-action-bar .payment-transfer__check { min-width: 209px; }
+@media(max-width:1100px) {
+  .payment-transfer .payment-action-bar { grid-template-columns: 1fr 1fr; }
+  .payment-transfer .payment-action-bar__amount { justify-self: end; }
+}
+@media(max-width:900px) { .payment-transfer__grid { grid-template-columns: 1fr; } }
+@media(max-width:600px) {
+  .payment-transfer { gap: 24px; }
+  .payment-transfer .payment-action-bar { grid-template-columns: 1fr; }
+  .payment-transfer .payment-action-bar__amount { justify-self: start; }
+  .payment-transfer .payment-action-bar__actions { flex-direction: column; align-items: stretch; }
+  .payment-transfer .payment-action-bar .payment-transfer__cancel, .payment-transfer .payment-action-bar .payment-transfer__check { min-width: 0; width: 100%; }
+  .payment-reference { padding: 24px 16px; min-height: 0; }
+  .payment-transfer__instructions ol { padding: 0; }
+  .payment-transfer__instructions li > span { flex-basis: 48px; font-size: 28px; }
+}
+
+.payment-form-actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-inline: 12px; }
+.payment-form-actions a { padding: 12px 8px; color: var(--payment-heading); font: 600 14px/24px var(--font-sans); }
+.payment-form-actions a:hover { text-decoration: underline; }
+@media (max-width: 600px) { .payment-form-actions { padding-inline: 0; } }

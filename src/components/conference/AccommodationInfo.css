@@ -1,0 +1,94 @@
+.accommodation-info--notice {
+  margin-top: 52px;
+  padding: 20px 16px 32px;
+  background: var(--color-cream);
+  border-left: 4px solid var(--color-notice-border);
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+}
+
+.accommodation-info--notice h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font: 500 20px/30px var(--font-sans);
+}
+
+.accommodation-info--notice h3 img {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+
+.accommodation-info--notice p {
+  margin: 0;
+  color: var(--color-muted);
+  font: 400 14px/22px var(--font-sans);
+}
+
+.accommodation-info--selection {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 80px;
+  padding: 15px 17px;
+  border: 0.8px solid #e6e1d8;
+  border-radius: 8px;
+  background: #faf9f6;
+  cursor: pointer;
+}
+
+.accommodation-info--selection > input {
+  appearance: none;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  border: 1px solid #949494;
+  border-radius: 2px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.accommodation-info--selection > input:checked {
+  border-color: var(--color-gold);
+  background-color: var(--color-gold);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27m3 8 3 3 7-7%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E");
+  background-size: 12px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.accommodation-info--selection > input:focus-visible {
+  outline: 2px solid var(--payment-heading, #0b1f44);
+  outline-offset: 3px;
+}
+
+.accommodation-info__copy {
+  display: grid;
+  min-width: 0;
+}
+
+.accommodation-info__title {
+  color: var(--color-ink);
+  font: 500 16px/30px var(--font-sans);
+  letter-spacing: -0.54px;
+}
+
+.accommodation-info__description {
+  color: var(--color-muted);
+  font: 400 12px/18px var(--font-sans);
+}
+
+@media (max-width: 650px) {
+  .accommodation-info--notice {
+    margin-top: 32px;
+    padding: 16px;
+  }
+
+  .accommodation-info--selection {
+    padding: 14px 12px;
+  }
+}

@@ -1,0 +1,8 @@
+.payment-stepper { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); width: min(940px,100%); margin: 0 auto; padding: 0; list-style: none; }
+.payment-stepper li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; text-align: center; }
+.payment-stepper li:not(:last-child)::after { content: ''; position: absolute; top: 17px; left: 50%; width: 100%; height: 1px; background: #c8bfae; }
+.payment-stepper__number { z-index: 1; position: relative; display: grid; place-items: center; width: 34px; height: 34px; border: .8px solid #c8bfae; border-radius: 50%; background: var(--color-section-sand); color: #b17f13; font: 700 18px/1 var(--font-display); }
+.payment-stepper li:is([data-state="current"],[data-state="completed"]) .payment-stepper__number { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-ink); }
+.payment-stepper__label { font: 400 12px/18px var(--font-sans); color: var(--color-muted); }
+.payment-stepper li[data-state="current"] .payment-stepper__label { color: var(--color-ink); }
+@media(max-width:600px) { .payment-stepper__label { font-size: 10px; line-height: 14px; overflow-wrap: anywhere; } .payment-stepper li { gap: 6px; padding-inline: 2px; } }

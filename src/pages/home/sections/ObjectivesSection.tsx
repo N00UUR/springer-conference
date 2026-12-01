@@ -13,8 +13,8 @@ export default function ObjectivesSection({ variant = 'home' }: Readonly<{ varia
         </p>
         <ul className="objectives-grid">
           {conferenceObjectives.map(({ icon, title, description }) => (
-            <li className="objective-card" key={icon}>
-              <img src={`${import.meta.env.BASE_URL}icons/objectives/${icon}.svg`} alt="" width="50" height="50" />
+            <li className="objective-card" key={title}>
+              <img src={icon} alt="" width="50" height="50" />
               <div>
                 <h3>{title}</h3>
                 <p>{description}</p>

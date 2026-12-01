@@ -1,0 +1,142 @@
+.attendance-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.attendance-options > li {
+  min-width: 0;
+}
+
+.attendance-options--display {
+  gap: 24px;
+}
+
+.attendance-option--display {
+  height: 100%;
+  padding: 32px 12px 24px;
+  background: var(--color-surface);
+  border-radius: 8px;
+}
+
+.attendance-option--display .attendance-option__icon {
+  display: block;
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin: 0 0 24px 12px;
+}
+
+.attendance-option--display .attendance-option__title {
+  display: block;
+  margin: 0 0 8px;
+  font: 500 20px/30px var(--font-sans);
+}
+
+.attendance-option--display .attendance-option__description {
+  display: block;
+  margin: 0;
+  color: var(--color-muted);
+  font: 400 16px/30px var(--font-sans);
+}
+
+.attendance-options--select {
+  gap: 24px;
+}
+
+.attendance-option--select {
+  display: grid;
+  grid-template-rows: 70px 1fr;
+  gap: 16px;
+  height: 100%;
+  min-height: 226px;
+  padding: 24px 12px;
+  border: 0.8px solid #e6e1d8;
+  border-radius: 8px;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.attendance-option--select[data-selected='true'] {
+  border-color: var(--color-gold);
+  background: #fffdf8;
+}
+
+.attendance-option__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.attendance-option--select .attendance-option__icon {
+  display: block;
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.attendance-option__input {
+  appearance: none;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  border: 1px solid #949494;
+  border-radius: 2px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.attendance-option__input:checked {
+  border-color: var(--color-gold);
+  background-color: var(--color-gold);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27m3 8 3 3 7-7%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E");
+  background-size: 12px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.attendance-option__input:focus-visible {
+  outline: 2px solid var(--payment-heading, #0b1f44);
+  outline-offset: 3px;
+}
+
+.attendance-option__copy {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.attendance-option--select .attendance-option__title {
+  display: block;
+  margin: 0;
+  color: var(--color-ink);
+  font: 500 20px/30px var(--font-sans);
+  letter-spacing: -0.54px;
+}
+
+.attendance-option--select .attendance-option__description {
+  display: block;
+  margin: 0;
+  color: var(--color-muted);
+  font: 400 12px/18px var(--font-sans);
+}
+
+@media (max-width: 900px) {
+  .attendance-options--select {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .attendance-options--display,
+  .attendance-options--select {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

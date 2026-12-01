@@ -9,7 +9,9 @@ type ActionLinkProps = Readonly<{
   className?: string
   leadingIcon?: ReactNode
   arrow?: boolean
+  onClick?: () => void
   buttonType?: 'button' | 'submit'
+  disabled?: boolean
   arrowClassName?: string
 }>
 
@@ -22,7 +24,9 @@ export default function ActionLink({
   leadingIcon,
   arrow,
   arrowClassName,
+  onClick,
   buttonType = 'button',
+  disabled,
 }: ActionLinkProps) {
   const classes = ['action-link', `action-link--${variant}`, className].filter(Boolean).join(' ')
   const content = (
@@ -40,5 +44,5 @@ export default function ActionLink({
 
   return href
     ? <a href={href} className={classes} onClick={onNavigate}>{content}</a>
-    : <button type={buttonType} disabled={buttonType !== 'submit'} className={classes}>{content}</button>
+    : <button type={buttonType} onClick={onClick} disabled={disabled ?? (buttonType !== 'submit' && !onClick)} className={classes}>{content}</button>
 }
