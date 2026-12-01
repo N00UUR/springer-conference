@@ -1,0 +1,17 @@
+.payment-order { width: min(1182px,100%); margin-inline: auto; display: grid; grid-template-columns: minmax(0,1fr) 330px; align-items: start; gap: 16px 24px; }
+.payment-order__main { display: grid; gap: 16px; min-width: 0; }
+.payment-order__fees { margin: 0; padding: 24px 17px 0; display: grid; gap: 20px; list-style: none; }
+.payment-order__fees li { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 12px; }
+.payment-order__fees .payment-fee-icon img { width: 50px; height: 50px; }
+.payment-order__fees h3 { margin: 0; font: 400 16px/24px var(--font-sans); letter-spacing: -.54px; }
+.payment-order__fees p { margin: 4px 0 0; max-width: 300px; font: 400 12px/18px var(--font-sans); color: var(--color-muted); }
+.payment-order__fees li > span:last-child { font: 400 16px/30px var(--font-sans); letter-spacing: -.54px; color: var(--color-muted); white-space: nowrap; }
+.payment-details { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; padding-top: 24px; margin: 0; }
+.payment-details > div { display: grid; gap: 6px; min-width: 0; }
+.payment-details dt { color: #64748b; font: 400 12px/18px var(--font-sans); }
+.payment-details dd { margin: 0; overflow-wrap: anywhere; color: var(--color-ink); font: 400 16px/24px var(--font-sans); letter-spacing: -.54px; }
+.payment-order__paper .payment-panel__header h2 { color: var(--color-ink); }
+.payment-order__paper dt { color: var(--color-muted); }
+.payment-order__action { grid-column: 1; justify-self: end; }
+@media(max-width:900px) { .payment-order { grid-template-columns: 1fr; } .payment-order__action { grid-column: auto; } }
+@media(max-width:600px) { .payment-order__fees { padding-inline: 0; } .payment-order__fees li { grid-template-columns: auto minmax(0,1fr); } .payment-order__fees li > span:last-child { grid-column: 2; } .payment-order__fees .payment-fee-icon { width: 50px; height: 50px; } .payment-order__fees .payment-fee-icon img { width: 32px; height: 32px; } .payment-details { grid-template-columns: 1fr; gap: 16px; } }

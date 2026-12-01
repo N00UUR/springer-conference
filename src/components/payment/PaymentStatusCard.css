@@ -1,0 +1,82 @@
+/* Shared StatusView: Figma desktop width 650px, content-driven height. */
+.payment-status-card {
+  --status-color: #b17f13;
+  --status-bg: #fff8e6;
+  box-sizing: border-box;
+  display: grid;
+  gap: 0;
+  width: min(650px, 100%);
+  min-width: 0;
+  margin-inline: auto;
+  padding: 55px;
+  background: var(--color-surface);
+  border: .8px solid var(--payment-border);
+  border-radius: 8px;
+  box-shadow: 0 12px 35px rgb(11 31 68 / 5.5%);
+}
+.payment-status-card--error { --status-color: #b52f34; --status-bg: #fceeee; }
+.payment-status-card--success { --status-color: #16734f; --status-bg: #e3f5ed; }
+.payment-status-card--review,
+.payment-status-card--ban,
+.payment-status-card--partial,
+.payment-status-card--connection { border-radius: 14px; }
+.payment-status-card__header { display: grid; justify-items: center; text-align: center; min-width: 0; }
+.payment-status-card__icon { display: grid; place-items: center; width: 78px; height: 78px; border-radius: 50%; background: var(--status-bg); color: var(--status-color); }
+.payment-status-card__icon img { display: block; width: 38px; height: 38px; object-fit: contain; }
+.payment-status-card__label { margin: 8px 0 0; color: var(--status-color); font: 500 12px/30px var(--font-sans); letter-spacing: -.54px; }
+.payment-status-card__header h1 { display: grid; align-items: center; width: 100%; min-height: 65px; margin: 0; padding-top: 12px; color: var(--color-ink); font: 700 40px/1.325 var(--font-display); letter-spacing: 0; }
+.payment-status-card--clock .payment-status-card__header h1 { color: var(--payment-heading); }
+/* Long Figma headings extend slightly beyond the inset detail panel. */
+.payment-status-card--review .payment-status-card__header h1 { width: calc(100% + 40px); }
+.payment-status-card__description { margin: 12px 0 0; color: var(--color-muted); font: 400 12px/18px var(--font-sans); }
+.payment-status-card--clock .payment-status-card__description { color: #64748b; }
+.payment-status-card__details { min-width: 0; margin: 28px 0 0; padding: 9px 20px; background: #f8f8f6; border-radius: 9px; font: 400 12px/18px var(--font-sans); }
+.payment-status-card__details > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 12px; padding: 12px 0; }
+.payment-status-card__details > div + div { border-top: .8px solid #e4e1dc; }
+.payment-status-card__details dt { color: var(--color-muted); overflow-wrap: anywhere; }
+.payment-status-card__details dd { margin: 0; color: var(--color-ink); text-align: right; overflow-wrap: anywhere; }
+.payment-status-card__strong { font-weight: 700; }
+.payment-status-card--late .payment-status-card__details > div:not(:first-child) dt { color: #64748b; }
+.payment-status-card__actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 28px; }
+.payment-status-card__actions--stack { flex-direction: column; }
+.payment-status-card .action-link { box-sizing: border-box; min-width: 124px; max-width: 100%; min-height: 48px; padding: 9px 16px; }
+.payment-status-card .action-link--outline { color: var(--color-ink); border-color: #929292; padding-block: 8px; }
+.payment-status-card .action-link--text { color: var(--color-ink); }
+.payment-status-card .action-link--primary:not(:disabled):hover { background: var(--color-light-gold); }
+.payment-status-card__actions--full > * { width: 100%; }
+.payment-status-card--clock .payment-status-card__actions { margin-top: 24px; }
+.payment-status-card--clock .action-link--primary { width: min(209px, 100%); min-width: 0; padding-inline: 10px; }
+.payment-status-card--check .action-link--primary { width: min(246px, 100%); min-height: 56px; }
+.payment-status-card--check .action-link--text { min-height: 34px; padding-block: 2px; }
+.payment-status-card--expired .payment-status-card__actions { gap: 10px; }
+.payment-status-card--expired .action-link--primary { width: min(209px, 100%); }
+.payment-status-card--expired .action-link--outline { width: min(275px, 100%); padding-inline: 10px; }
+.payment-status-card--late .action-link { min-width: 135px; }
+.payment-status-card .payment-notice { margin-top: 24px; padding: 14px 12px; gap: 8px; }
+.payment-status-card .payment-notice__heading { font-size: 16px; line-height: 24px; }
+.payment-status-card .payment-notice p { font-size: 12px; line-height: 18px; }
+.payment-status-card .payment-notice--compact { margin-top: 15px; padding: 8px 14px; border-left-color: var(--color-gold); }
+.payment-status-card .payment-notice--compact .payment-notice__heading { gap: 12px; color: #757575; font: 400 12px/18px var(--font-sans); }
+.payment-status-card .payment-notice--compact svg { color: var(--color-gold); }
+.payment-status-card--connection { background: #faf9f6; }
+.payment-status-card--connection .payment-status-card__header h1 { min-height: 45px; font-size: 24px; line-height: 1.375; }
+.payment-status-card--connection .payment-status-card__description { margin-top: 0; }
+.payment-status-card--connection .action-link--primary { min-width: 135px; }
+/* Unconnected provider actions retain the Figma color without becoming clickable. */
+.payment-status-card--check .action-link--primary:disabled,
+.payment-status-card--partial .action-link--primary:disabled,
+.payment-status-card--late .action-link--primary:disabled { background: var(--color-gold); color: var(--color-ink); cursor: not-allowed; }
+@media (max-width: 740px) {
+  .payment-status-card { padding: 32px 24px; }
+  .payment-status-card__header h1,
+  .payment-status-card--review .payment-status-card__header h1 { width: 100%; min-height: 0; font-size: clamp(26px, 5.7vw, 40px); line-height: 1.15; }
+  .payment-status-card--connection .payment-status-card__header h1 { font-size: 24px; }
+}
+@media (max-width: 600px) {
+  .payment-status-card__actions:not(.payment-status-card__actions--stack) > * { flex: 1 1 100%; }
+  .payment-status-card__actions { gap: 12px; }
+}
+@media (max-width: 400px) {
+  .payment-status-card { padding: 28px 16px; }
+  .payment-status-card__details { padding-inline: 12px; }
+}

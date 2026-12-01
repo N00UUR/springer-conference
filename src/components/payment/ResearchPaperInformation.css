@@ -1,0 +1,18 @@
+.payment-research-paper { border-radius: 14px; animation: payment-research-paper-enter 220ms ease-out both; }
+.payment-research-paper .payment-panel__header h2 { color: var(--color-ink); }
+.payment-research-paper .payment-panel__header--divider { padding-bottom: 22px; }
+.payment-research-paper__form { width: 100%; padding-top: 26px; display: grid; gap: 20px; }
+.payment-research-paper__fields { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 18px; }
+.payment-research-paper__field { display: grid; min-width: 0; gap: 8px; color: #00040e; font: 400 12px/18px var(--font-sans); letter-spacing: 0; }
+.payment-research-paper__field :is(input, select) { box-sizing: border-box; width: 100%; min-width: 0; height: 50px; padding: 0 15px; border: .8px solid #cfd3d8; border-radius: 8px; background: var(--color-surface); color: var(--color-ink); font: 400 12px/20px var(--font-sans); letter-spacing: normal; }
+.payment-research-paper__field :is(input, select)::placeholder { color: #9aa3af; opacity: 1; }
+.payment-research-paper__field select { appearance: none; padding-right: 40px; background-image: url('../../assets/icons/chevron-down.svg'); background-repeat: no-repeat; background-position: right 15px center; background-size: 16px; }
+.payment-flow .payment-research-paper__field :is(input, select):focus-visible { border-color: #64748b; outline: 2px solid #64748b; outline-offset: 1px; }
+.payment-research-paper__actions { display: flex; min-height: 68px; align-items: flex-start; gap: 14px; padding-top: 20px; border-top: .8px solid #ebe7df; }
+.payment-research-paper__verify { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 130px; min-height: 48px; padding: 8px 10px; border: 1px solid #6f6f6f; border-radius: 8px; background: transparent; color: var(--color-ink); font: 500 16px/24px var(--font-sans); cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease; }
+.payment-research-paper__verify:hover { border-color: var(--color-gold-dark); background: #faf8f3; }
+.payment-research-paper__feedback { margin: 0; align-self: center; color: var(--color-muted); font: 400 12px/18px var(--font-sans); }
+@keyframes payment-research-paper-enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media(max-width:680px) { .payment-research-paper__form { padding-top: 20px; } .payment-research-paper__fields { grid-template-columns: 1fr; gap: 16px; } .payment-research-paper__actions { flex-wrap: wrap; } }
+@media(max-width:600px) { .payment-research-paper .payment-panel__header h2 { font-size: 20px; } .payment-research-paper__field :is(input, select) { font-size: 16px; } }
+@media(prefers-reduced-motion: reduce) { .payment-research-paper { animation: none; } .payment-research-paper__verify { transition: none; } }

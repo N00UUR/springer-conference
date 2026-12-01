@@ -1,0 +1,14 @@
+.payment-refund-form { display: grid; gap: 8px; margin-top: 24px; font: 400 12px/18px var(--font-sans); }
+.payment-refund-form > input { width: 100%; min-height: 48px; padding: 12px 16px; border: 1px solid #cbd5e1; border-radius: 8px; font: 400 12px/18px var(--font-sans); }
+.payment-refund-form > input::placeholder { color: #94a3b8; }
+.payment-refund-form p { margin: 0; color: var(--color-muted); }
+.payment-refund-form__confirm { display: flex; align-items: center; gap: 8px; margin: 16px 0; color: var(--color-muted); }
+.payment-refund-form__confirm input { width: 16px; height: 16px; accent-color: var(--color-gold); }
+.payment-refund-form__actions { display: grid; gap: 12px; }
+.payment-status-card .payment-refund-form__cancel { color: #de1818; border-color: #de1818; }
+
+@media print {
+  body:has(.payment-status-card--success) :is(.payment-header, .site-footer, .payment-status-card__actions) { display: none; }
+  .payment-main:has(.payment-status-card--success) { width: 100%; padding: 0; }
+  .payment-status-card--success { width: 100%; border: 0; box-shadow: none; }
+}

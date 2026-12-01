@@ -1,0 +1,8 @@
+.payment-selection { width: min(1180px,100%); margin-inline: auto; display: grid; gap: 24px; }
+.payment-selection__grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.payment-selection__total { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 26px; border-radius: 12px; background: var(--color-ink); color: var(--color-off-white); }
+.payment-selection__amount { display: flex; flex-wrap: wrap; gap: 16px; align-items: baseline; font: 400 14px/22.5px var(--font-sans); letter-spacing: 0; }
+.payment-selection__amount .payment-amount strong { color: var(--color-off-white); font: 700 24px/32px var(--font-display); }
+.payment-selection__amount .payment-amount > span { color: var(--color-gold); }
+@media(max-width:780px) { .payment-selection__grid { grid-template-columns: 1fr; } }
+@media(max-width:480px) { .payment-selection__total { flex-direction: column; align-items: stretch; padding: 20px; } }

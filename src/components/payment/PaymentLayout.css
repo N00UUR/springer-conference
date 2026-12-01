@@ -1,0 +1,26 @@
+.payment-flow { --payment-heading: #0b1f44; --payment-border: #ded8cc; --payment-caption: #725e32; --payment-card-highlight: #fffcf3; --payment-card-highlight-border: var(--color-gold); --payment-card-check: #b17f13; --payment-shadow: 0 12px 35px rgb(0 0 0 / 5%); background: var(--color-off-white); }
+.payment-header { background: var(--color-section-sand); border-radius: 0 0 50px 50px; }
+.payment-header__inner { display: grid; gap: clamp(32px,5vw,72px); padding-top: 15px; padding-bottom: clamp(36px,4.5vw,65px); }
+.payment-main { padding-block: var(--section-gap); min-height: 650px; display: grid; gap: 36px; align-content: start; }
+.payment-title { max-width: 760px; margin-inline: auto; text-align: center; }
+.payment-title__date { margin: 0 0 16px; color: var(--payment-caption); font: 500 12px/30px var(--font-sans); letter-spacing: -.54px; }
+.payment-title h1 { margin: 0; color: var(--payment-heading); font: 700 clamp(28px,3vw,40px)/1.325 var(--font-display); }
+.payment-title__description { max-width: 650px; margin: 16px auto 0; color: var(--color-muted); font: 400 16px/30px var(--font-sans); letter-spacing: -.54px; }
+.payment-flow :is(button,a,input,select):focus-visible { outline: 2px solid var(--payment-heading); outline-offset: 3px; }
+.payment-flow .action-link { gap: 8px; min-width: 130px; cursor: pointer; }
+.payment-flow .action-link:disabled { background: rgb(223 208 175 / 45%); cursor: not-allowed; }
+/* Avoid snapping while a user is completing form fields. */
+html:has(main.payment-flow:not(.conference-home)) { scroll-snap-type: none; }
+@media(max-width:600px) { .payment-header { border-radius: 0 0 28px 28px; } .payment-main { min-height: 0; gap: 24px; } }
+
+.payment-main--status { min-height: 0; }
+
+.payment-field { display: grid; gap: 4px; font: 500 12px/24px var(--font-sans); color: #334155; letter-spacing: -.54px; }
+.payment-field :is(input,select) { width: 100%; min-width: 0; height: 50px; border: .8px solid #cfd3d8; border-radius: 8px; padding-inline: 20px; background: var(--color-surface); color: var(--color-ink); font: 400 12px/20px var(--font-sans); letter-spacing: normal; }
+.payment-flow .payment-field :is(input,select):focus-visible { border-color: #64748b; outline: 2px solid #64748b; outline-offset: 1px; }
+.payment-field input::placeholder { color: #8994a4; }
+.payment-field select { appearance: none; padding-right: 40px; background-image: url('../../assets/icons/chevron-down.svg'); background-repeat: no-repeat; background-position: right 20px center; background-size: 16px; }
+@media(max-width:680px) { .payment-field :is(input,select) { font-size: 16px; } }
+
+.payment-flow--online + .site-footer { margin-top: 0; }
+@media (min-width: 601px) { .payment-flow--online .payment-main:not(.payment-main--status) { gap: 32px; } }

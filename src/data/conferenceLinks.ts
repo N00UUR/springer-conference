@@ -16,7 +16,19 @@ export const aboutConferenceLink = `${home}#/about/conference`
 export const scientificTracksLink = `${home}#/about/scientific-tracks`
 export const contact = { label: 'Contact Us', href: `${home}#/contact` }
 export const registration = { label: 'Registration Fees', href: `${home}#/registration-fees` }
-export const payment: ConferenceLink = { label: 'Pay Now' }
+export const paymentRoutes = {
+  registration: '#/payment/registration',
+  fees: '#/payment/fee-selection',
+  summary: '#/payment/order-summary',
+  method: '#/payment/payment-method',
+  confirmation: '#/payment/confirmation',
+  pending: '#/payment/payment-status-pending',
+  canceled: '#/payment/payment-canceled',
+  success: '#/payment/payment-status-success',
+  interrupted: '#/payment/connection-error',
+  expired: '#/payment/code-expired',
+} as const
+export const payment: ConferenceLink = { label: 'Pay Now', href: `${home}${paymentRoutes.registration}` }
 export const submitPaper: ConferenceLink = { label: 'Submit Paper', href: `${home}#/submit-paper` }
 // Set href to the official conference-specific CMT URL when supplied.
 export const cmtSubmission: ConferenceLink = { label: 'Submit on Microsoft CMT' }

@@ -1,0 +1,11 @@
+.payment-action-bar { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: 20px; padding: 22px 24px; background: var(--color-ink); color: var(--color-surface); border-radius: 12px; }
+.payment-action-bar__back { display: inline-flex; align-items: center; justify-self: start; gap: 8px; padding: 8px 20px; font: 500 16px/24px var(--font-sans); letter-spacing: -.54px; }
+.payment-action-bar__back:hover { text-decoration: underline; }
+.payment-action-bar__amount { display: flex; align-items: baseline; gap: 16px; color: #cbd5e1; font: 400 16px/24px var(--font-sans); }
+.payment-action-bar__amount .payment-amount strong { color: white; font: 700 28px/36px var(--font-display); }
+.payment-action-bar__amount .payment-amount > span { color: var(--color-light-gold); font-weight: 700; }
+.payment-action-bar__actions { display: flex; align-items: center; justify-content: flex-end; gap: 16px; }
+.payment-action-bar :is(a,button):focus-visible { outline-color: #fff; }
+.payment-action-bar__actions button { white-space: nowrap; }
+@media(max-width:1100px) { .payment-action-bar { grid-template-columns: 1fr 1fr; } .payment-action-bar__amount { justify-self: end; } .payment-action-bar__actions { grid-column: 1/-1; } }
+@media(max-width:600px) { .payment-action-bar { grid-template-columns: 1fr; padding: 16px; gap: 12px; } .payment-action-bar__amount { justify-self: start; flex-wrap: wrap; } .payment-action-bar__back { padding: 8px 0; } .payment-action-bar__actions { flex-wrap: wrap; justify-content: stretch; } .payment-action-bar__actions > * { flex: 1 1 auto; white-space: normal; } }

@@ -1,4 +1,5 @@
 import { useLayoutEffect, useSyncExternalStore } from 'react'
+import PaymentFlow from './pages/payment/PaymentFlow'
 import SiteFooter from './components/layout/SiteFooter'
 import HomePage from './pages/home/HomePage'
 import PartnersPage from './pages/about/PartnersPage'
@@ -51,5 +52,5 @@ export default function App() {
     }
   }, [hash])
 
-  return <><Page /><SiteFooter /></>
+  return <>{hash.startsWith('#/payment/') ? <PaymentFlow hash={hash} /> : <Page />}<SiteFooter /></>
 }
