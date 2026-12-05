@@ -17,11 +17,32 @@ export default function MemberCard({ member }: Readonly<{ member: CommitteeMembe
         )}
         <div className="member-card__details">
           <p className="member-card__name">{member.name}</p>
+          {member.role && <p className="member-card__affiliation">{member.role}</p>}
           <p className="member-card__affiliation">{member.affiliation}</p>
+          {member.country && <p className="member-card__affiliation">{member.country}</p>}
+          {member.qualification && <p className="member-card__affiliation">{member.qualification}</p>}
         </div>
       </div>
-      <p className="member-card__bio">{member.biography}</p>
-      <ActionLink label="View LinkedIn Profile" href={member.linkedinUrl} variant="outline" arrow className="member-card__link" />
+      {(member.researchArea || member.biography) && (
+        <div className="member-card__bio">
+          <div>
+            {member.researchArea && <p><strong>Research interests</strong> · {member.researchArea}</p>}
+            {member.biography && (
+              <details>
+                <summary>Biography</summary>
+                <p>{member.biography}</p>
+              </details>
+            )}
+          </div>
+        </div>
+      )}
+      {member.profiles && member.profiles.length > 0 && (
+        <div className="mt-auto flex flex-wrap gap-2">
+          {member.profiles.map(profile => (
+            <ActionLink key={profile.url} label={profile.label} href={profile.url} variant="outline" arrow className="member-card__link" />
+          ))}
+        </div>
+      )}
     </article>
   )
 }

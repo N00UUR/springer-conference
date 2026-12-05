@@ -1,13 +1,18 @@
+type Profile = Readonly<{ label: string; url: string }>
+
 export type CommitteeMember = Readonly<{
-  id: string
   name: string
   affiliation: string
-  biography: string
+  role?: string
+  country?: string
+  qualification?: string
+  researchArea?: string
+  biography?: string
   imageUrl?: string
-  linkedinUrl?: string
+  profiles?: readonly Profile[]
 }>
 
-export type CommitteeGroup = Readonly<{
+type CommitteeGroup = Readonly<{
   id: string
   title?: string
   members: readonly CommitteeMember[]
@@ -16,60 +21,50 @@ export type CommitteeGroup = Readonly<{
 export type Committee = Readonly<{
   id: string
   title: string
-  description: string
+  description?: string
   layout?: 'featured' | 'grid'
   groups: readonly CommitteeGroup[]
 }>
 
-// Temporary design fixtures, not verified conference appointments.
-// Replace with the API response once the official member data is available.
-function previewGroup(id: string, count: number, title?: string): CommitteeGroup {
-  return {
-    id,
-    title,
-    members: Array.from({ length: count }, (_, index) => ({
-      id: `${id}-${index + 1}`,
-      name: 'Ahmed Mohamed',
-      affiliation: 'President of damanhour university.Egypt',
-      biography: 'He previously served as Dean of the Faculty of Science at the university, and as president he has emphasized a learning environment that supports both education and scientific research',
-    })),
-  }
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null
 }
 
-export const conferenceCommittees: readonly Committee[] = [
-  {
-    id: 'honorary', title: 'Honorary Committee', layout: 'featured',
-    description: 'The honorary committee lends its patronage and institutional support to DICICDI 2027.',
-    groups: [previewGroup('honorary-members', 1)],
-  },
-  {
-    id: 'leadership', title: 'Leadership Committee',
-    description: 'Oversees overall planning and coordination with the institution, grants the approvals the conference requires, and monitors progress against the conference timetable.',
-    groups: [previewGroup('leadership-members', 3)],
-  },
-  {
-    id: 'scientific', title: 'Scientific Committee',
-    description: 'Defines the scientific scope of the conference, recruits reviewers, manages peer review and conflicts of interest, makes decisions on conference acceptance, appoints session chairs, and prepares the program.',
-    groups: [previewGroup('national', 3, 'National Members'), previewGroup('international', 6, 'International Members'), previewGroup('track-chairs', 3, 'Track Chairs')],
-  },
-  {
-    id: 'organizing', title: 'Organizing Committee',
-    description: 'Coordinates the venue, registration, participant arrangements, and accessibility, and ensures that conference activities run smoothly.',
-    groups: [previewGroup('organizing-members', 3)],
-  },
-  {
-    id: 'publication', title: 'Publication Coordination Committee',
-    description: 'Guides authors through submission and revisions and follows the progress of publication.',
-    groups: [previewGroup('publication-members', 3)],
-  },
-  {
-    id: 'finance', title: 'Finance and Sponsorship Committee',
-    description: 'Prepares and tracks the conference budget, administers approved fees and sponsorships, and reports on income and expenditures.',
-    groups: [previewGroup('finance-members', 3)],
-  },
-  {
-    id: 'communication', title: 'Communication and Technical Support Committee',
-    description: 'Manages conference visibility and participant communications, conference systems, technical services and connectivity, and handles technical contingencies.',
-    groups: [previewGroup('communication-members', 3)],
-  },
-]
+function isText(value: unknown): value is string {
+  return typeof value === 'string' && value.trim().length > 0
+}
+
+function isProfile(value: unknown): value is Profile {
+  return isRecord(value) && isText(value.label) && isText(value.url) && /^https:\/\//i.test(value.url)
+}
+
+function isMember(value: unknown): value is CommitteeMember {
+  if (!isRecord(value) || !isText(value.name) || !isText(value.affiliation)) return false
+
+  const details = ['role', 'country', 'qualification', 'researchArea', 'biography', 'imageUrl']
+  return details.every(key => value[key] === undefined || isText(value[key]))
+    && (value.profiles === undefined || (Array.isArray(value.profiles) && value.profiles.every(isProfile)))
+}
+
+function isGroup(value: unknown): value is CommitteeGroup {
+  return isRecord(value) && isText(value.id) && (value.title === undefined || isText(value.title))
+    && Array.isArray(value.members) && value.members.every(isMember)
+}
+
+function isCommittee(value: unknown): value is Committee {
+  return isRecord(value) && isText(value.id) && isText(value.title)
+    && (value.description === undefined || isText(value.description))
+    && (value.layout === undefined || value.layout === 'featured' || value.layout === 'grid')
+    && Array.isArray(value.groups) && value.groups.every(isGroup)
+}
+
+export async function loadConferenceCommittees(signal: AbortSignal): Promise<readonly Committee[]> {
+  const response = await fetch(`${import.meta.env.BASE_URL}data/conference-committees.json`, { signal })
+  if (!response.ok) throw new Error('Could not load the committee directory.')
+
+  const directory: unknown = await response.json()
+  if (!Array.isArray(directory) || !directory.every(isCommittee)) {
+    throw new Error('Invalid committee directory.')
+  }
+  return directory
+}
