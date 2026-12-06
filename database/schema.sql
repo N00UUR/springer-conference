@@ -5,6 +5,15 @@ CREATE DATABASE IF NOT EXISTS dicicdi_conference
 
 USE dicicdi_conference;
 
+CREATE TABLE CONFERENCE (
+    conference_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    location VARCHAR(255) NOT NULL,
+    year INT NOT NULL,
+    cmt_submission_link VARCHAR(500) NULL
+);
+
+
 
 
 CREATE TABLE PARTICIPANT (
