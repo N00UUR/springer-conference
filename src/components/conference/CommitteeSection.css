@@ -1,13 +1,44 @@
-.committee-section { display: flex; flex-direction: column; gap: 24px; }
+.committee-section { display: flex; flex-direction: column; gap: clamp(16px, 2vw, 24px); }
 .committee-section .committee-section__heading { margin: 0; max-width: 1002px; text-align: left; }
 .committee-section__heading h2 { font: 600 clamp(26px, 2.5vw, 32px)/1.325 var(--font-display); }
 .committee-section__heading p { margin-top: 12px; }
-.committee-section--featured .committee-section__heading,
-.committee-section--featured .committee-section__grid { max-width: 772px; }
-.committee-section__group { display: grid; gap: 24px; }
+.committee-section__group { display: grid; gap: clamp(12px, 1.5vw, 20px); }
 .committee-section__group-title { display: flex; align-items: center; gap: 6px; font: 500 20px/30px var(--font-sans); letter-spacing: -.54px; }
 .committee-section__group-title span { color: var(--color-gold); font: 600 32px/1 var(--font-display); letter-spacing: normal; }
-.committee-section__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.committee-section--featured .committee-section__grid { grid-template-columns: minmax(0, 1fr); }
-@media (max-width: 1050px) { .committee-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 650px) { .committee-section__grid { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
+.committee-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 1.5vw, 22px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.committee-section__grid > li { display: grid; min-width: 0; }
+.committee-section--leadership .committee-section__grid { align-items: start; }
+.committee-section--grid .member-card__profiles { margin-top: auto; }
+@media (max-width: 1000px) { .committee-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .committee-section__grid { grid-template-columns: minmax(0, 1fr); } }
+
+@media (min-width: 621px) {
+  .committee-section--leadership .committee-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Each row takes the height of its longest card. Content can grow at larger text sizes. */
+.committee-section--grid .committee-section__grid > li { container-type: inline-size; }
+.committee-section--grid .member-card { min-block-size: min(80cqw, 20rem); }
+@media (min-width: 621px) {
+  .committee-page__sections {
+    width: min(100%, 62rem);
+    margin-inline: auto;
+  }
+}
+@media (max-width: 620px) {
+  .committee-section--grid .committee-section__grid { width: min(100%, 22rem); margin-inline: auto; }
+  .committee-section--grid .member-card { min-block-size: auto; }
+}
+
+.committee-section__description {
+  margin: -4px 0 0;
+  color: var(--color-muted);
+  font: 400 14px/1.5 var(--font-sans);
+}

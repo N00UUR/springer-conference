@@ -4,6 +4,7 @@ import type { MouseEvent, ReactNode } from 'react'
 type ActionLinkProps = Readonly<{
   label: string
   href?: string
+  openInNewTab?: boolean
   onNavigate?: (event: MouseEvent<HTMLAnchorElement>) => void
   variant?: 'primary' | 'text' | 'outline'
   className?: string
@@ -18,6 +19,7 @@ type ActionLinkProps = Readonly<{
 export default function ActionLink({
   label,
   href,
+  openInNewTab,
   variant = 'primary',
   className,
   onNavigate,
@@ -43,6 +45,16 @@ export default function ActionLink({
   )
 
   return href
-    ? <a href={href} className={classes} onClick={onNavigate}>{content}</a>
+    ? (
+      <a
+        href={href}
+        className={classes}
+        onClick={onNavigate}
+        target={openInNewTab ? '_blank' : undefined}
+        rel={openInNewTab ? 'noopener noreferrer' : undefined}
+      >
+        {content}
+      </a>
+    )
     : <button type={buttonType} onClick={onClick} disabled={disabled ?? (buttonType !== 'submit' && !onClick)} className={classes}>{content}</button>
 }

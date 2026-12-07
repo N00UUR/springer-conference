@@ -1,19 +1,118 @@
 .member-card {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 12px;
   min-width: 0;
-  min-height: 274px;
-  padding: 24px 12px;
+  padding: clamp(12px, 1.35vw, 18px);
   border-radius: 8px;
   background: var(--color-surface);
   overflow-wrap: anywhere;
 }
-.member-card__identity { display: flex; align-items: center; gap: 12px; }
-.member-card__avatar { width: 74px; height: 74px; flex: none; border-radius: 50%; object-fit: cover; }
+.member-card__identity { display: flex; align-items: start; gap: 12px; }
+.member-card__avatar {
+  width: clamp(48px, 6vw, 64px);
+  height: clamp(48px, 6vw, 64px);
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+}
 .member-card__placeholder { display: grid; place-items: center; background: var(--color-off-white); color: var(--color-muted); }
-.member-card__details { min-width: 0; }
-.member-card__name { font: 500 16px/30px var(--font-sans); letter-spacing: -.54px; }
-.member-card__affiliation { font: 400 12px/18px var(--font-sans); color: var(--color-muted); }
-.member-card__bio { flex: 1; display: flex; align-items: center; font: 400 12px/18px var(--font-sans); }
-.member-card__link { align-self: flex-start; width: min(236px, 100%); text-align: center; }
+.member-card__details { display: grid; gap: 2px; min-width: 0; }
+.member-card__name { font: 600 16px/1.35 var(--font-sans); }
+.member-card__affiliation { font: 400 14px/1.45 var(--font-sans); color: var(--color-muted); }
+.member-card__bio { font: 400 14px/1.55 var(--font-sans); }
+.member-card__profiles { display: flex; flex-wrap: wrap; gap: 8px; }
+.member-card .member-card__link {
+  max-width: 100%;
+  min-height: 44px;
+  font: 500 14px/1.35 var(--font-sans);
+  letter-spacing: normal;
+  text-align: center;
+}
+.member-card__link:focus-visible { outline: 2px solid var(--color-navy); outline-offset: 3px; }
+
+.committee-section--grid .member-card__identity { align-items: center; }
+.committee-section--grid .member-card__placeholder {
+  background: var(--color-section-sand);
+  color: var(--color-gold-dark);
+  font: 600 16px/1 var(--font-sans);
+}
+.committee-section--grid .member-card__affiliation { font-size: 13px; }
+.committee-section--grid .member-card__bio { font-size: 13px; }
+
+
+.committee-section--grid .member-card { gap: 10px; }
+.committee-section--grid .member-card__profiles { display: grid; gap: 4px; }
+.committee-section--grid .member-card__profiles a + a {
+  border: 0;
+  min-height: 30px;
+  padding-block: 4px;
+  font-size: 13px;
+}
+.member-card__more {
+  align-self: flex-start;
+  min-height: 28px;
+  font: 500 14px/1.4 var(--font-sans);
+  color: var(--color-gold-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.member-bio {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(40rem, calc(100% - 2rem));
+  max-height: none;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  color: var(--color-ink);
+  background: var(--color-surface);
+}
+.member-bio::backdrop { background: rgb(16 31 60 / 58%); }
+html:has(.member-bio[open]) { overflow: hidden; }
+.member-bio__panel {
+  display: flex;
+  flex-direction: column;
+  max-block-size: min(82vh, 48rem);
+  max-block-size: min(calc(100dvh - 2rem), 48rem);
+}
+.member-bio__header {
+  flex: none;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px clamp(16px, 3vw, 28px);
+  border-bottom: 1px solid var(--color-section-sand);
+}
+.member-bio__header h4 { font: 600 clamp(17px, 3vw, 21px)/1.3 var(--font-sans); }
+.member-bio__close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-off-white);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+.member-bio__close:hover { background: var(--color-section-sand); }
+.member-bio :focus-visible { outline: 2px solid var(--color-fee-blue); outline-offset: -3px; }
+.member-bio__body {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(16px, 3vw, 28px);
+  font: 400 16px/1.65 var(--font-sans);
+}
+.member-bio__body p + p { margin-top: 1em; }
+.member-bio__body p:first-child {
+  border-inline-start: 3px solid var(--color-gold);
+  padding: 10px 14px;
+  background: var(--color-off-white);
+  font-weight: 550;
+}

@@ -40,9 +40,10 @@ export const discoverConference: ConferenceLink = { label: 'Discover the confere
 
 const about: ConferenceLink = { label: 'About the Conference', href: aboutConferenceLink }
 const partners: ConferenceLink = { label: 'Academic Partners', href: `${home}#/about/partners` }
+const evaluationProcess: ConferenceLink = { label: 'Evaluation Process', href: evaluationProcessLink }
 const authorLinks: readonly ConferenceLink[] = [
   { label: 'Submission Guidelines', href: paperGuidelines.href },
-  { label: 'Evaluation Process', href: evaluationProcessLink },
+  evaluationProcess,
 ]
 export const programScheduleLink = `${home}#/program/schedule`
 export const programSpeakersLink = `${home}#/program/keynote-speakers`
@@ -69,7 +70,7 @@ export const headerNavigation: readonly NavigationGroup[] = [
 ]
 
 export const footerNavigation: readonly NavigationGroup[] = [
-  { title: 'ABOUT', links: [about, scientificCommittee, partners, { label: 'Campus & Venue', href: programLocationLink }] },
-  { title: 'Author Information', links: authorLinks },
+  { title: 'ABOUT', links: [about, scientificCommittee, partners] },
+  { title: 'Author Information', links: [{ label: 'Call For Papers', href: submissionGuidelinesLink }, evaluationProcess] },
   { title: 'Program', links: programLinks },
 ]

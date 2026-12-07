@@ -12,7 +12,15 @@
 .partners-page__organizer p { max-width: 920px; font: 400 20px/30px var(--font-sans); color: var(--color-muted); letter-spacing: -.54px; }
 .partners-page__organizer .partners-page__affiliation { font-size: 16px; margin: 4px 0 12px; }
 .partners-page__center { text-align: center; }
-.partners-page__logos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(16px, 4.24vw, 61px); max-width: 1216px; margin: 52px auto 0; padding: 0; list-style: none; }
+.partners-page__logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(16px, 9.93vw, 143px);
+  max-width: 1058px;
+  margin: clamp(20px, 2.78vw, 40px) auto 0;
+  padding: 0;
+  list-style: none;
+}
 .partners-page__notice { margin-top: clamp(32px, 3.6vw, 52px); padding: 20px 16px; display: grid; gap: 12px; border-radius: 8px; border-left: 4px solid var(--color-notice-border); background: var(--color-cream); }
 .partners-page__notice h3 { display: flex; align-items: center; gap: 12px; font: 500 20px/30px var(--font-sans); }
 .partners-page__notice h3 img { width: 24px; height: 24px; flex: none; object-fit: contain; }
@@ -23,7 +31,6 @@
 .partners-page__mail { display: block; width: 24px; height: 24px; flex: none; object-fit: contain; filter: brightness(0); }
 .partners-page__contact:is(:hover, :focus-visible) { text-decoration: none; }
 .partners-page__contact:hover { background: var(--color-light-gold); }
-@media (max-width: 900px) { .partners-page__logos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 700px) {
   .partners-page { --partners-section-space: 48px; }
   .partners-page__intro { padding-block: 48px; }
@@ -31,9 +38,7 @@
   .partners-page__opportunities { grid-template-columns: 1fr; }
   .partners-page__organizer { flex-direction: column; align-items: flex-start; padding: 20px; }
   .partners-page__organizer p { font-size: 16px; line-height: 26px; }
-  .partners-page__logos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
   .partners-page__cta { min-height: 340px; }
-  .partners-page__logos { margin-top: 32px; }
   .partners-page__notice { padding: 16px 12px; }
   .partners-page__opportunities .opportunity-card { min-height: 120px; padding: 16px; }
 }

@@ -10,8 +10,8 @@ export const conferenceDates = {
   decisionNotification: '2027-03-10',
   authorRegistrationDeadline: '2027-03-30',
   programAnnouncement: '2027-04-05',
-  conferenceDay: '2027-04-14',
-  conferenceEndDay: '2027-04-15',
+  conferenceDay: '2027-05-24',
+  conferenceEndDay: '2027-05-25',
 } as const
 
 export function formatConferenceDate(isoDate: string, month: 'short' | 'long' = 'long') {
@@ -24,5 +24,5 @@ export function formatConferenceDate(isoDate: string, month: 'short' | 'long' = 
 }
 
 export const conferenceDateRange = conferenceDates.conferenceDay.slice(0, 7) === conferenceDates.conferenceEndDay.slice(0, 7)
-  ? `${Number(conferenceDates.conferenceDay.slice(-2))}-${formatConferenceDate(conferenceDates.conferenceEndDay)}`
+  ? `${Number(conferenceDates.conferenceDay.slice(-2))}–${formatConferenceDate(conferenceDates.conferenceEndDay)}`
   : `${formatConferenceDate(conferenceDates.conferenceDay)} – ${formatConferenceDate(conferenceDates.conferenceEndDay)}`

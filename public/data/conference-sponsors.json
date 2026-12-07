@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ruijie-network",
+    "name": "Ruijie Network",
+    "website": "https://RuijieNetwork.com",
+    "support": "Technical Support",
+    "logoPath": "images/sponsors/ruijie-networks.png"
+  },
+  {
+    "id": "utopia-agency",
+    "name": "Utopia agency",
+    "website": "https://Utopiaagency.cc",
+    "support": "Media Support",
+    "logoPath": "images/sponsors/utopia-agency.png"
+  }
+]
