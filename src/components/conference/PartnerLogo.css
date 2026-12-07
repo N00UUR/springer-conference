@@ -1,3 +1,18 @@
-.partner-logo { display: grid; justify-items: center; align-content: start; gap: 8px; text-align: center; min-width: 0; }
-.partner-logo img { width: min(100%, 165px); height: auto; aspect-ratio: 1; object-fit: contain; }
-.partner-logo p { font: 400 20px/28px var(--font-sans); letter-spacing: -.54px; }
+.partner-logo { min-width: 0; }
+.partner-logo a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(100px, 15.3vw, 220px);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.partner-logo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(86%, 390px);
+  max-height: 90px;
+  object-fit: contain;
+}
+.partner-logo a:focus-visible { outline: 2px solid var(--color-navy); outline-offset: 4px; }

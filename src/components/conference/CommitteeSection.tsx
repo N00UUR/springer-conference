@@ -5,8 +5,10 @@ import './CommitteeSection.css'
 
 export default function CommitteeSection({ committee }: Readonly<{ committee: Committee }>) {
   const titleId = `committee-${committee.id}`
+  const layout = committee.id === 'general' ? 'leadership' : 'grid'
+
   return (
-    <section className={`committee-section committee-section--${committee.layout ?? 'grid'}`} aria-labelledby={titleId}>
+    <section className={`committee-section committee-section--${layout}`} aria-labelledby={titleId}>
       <header className="section-heading committee-section__heading">
         <h2 id={titleId}>{committee.title}</h2>
         {committee.description && <p>{committee.description}</p>}
@@ -14,18 +16,19 @@ export default function CommitteeSection({ committee }: Readonly<{ committee: Co
       {committee.groups.map((group, index) => (
         <div key={group.id} className="committee-section__group">
           {group.title && (
-            <h3 className="committee-section__group-title">
-              {committee.id === 'scientific' && (
-                <span aria-hidden="true">{String(index + 1).padStart(2, '0')}–</span>
-              )}
+            <h3 className="committee-section__group-title" id={`committee-${group.id}`}>
+              <span aria-hidden="true">{String(index + 1).padStart(2, '0')}–</span>
               {group.title}
             </h3>
           )}
-          <div className="committee-section__grid">
+          {group.description && <p className="committee-section__description">{group.description}</p>}
+          <ul className="committee-section__grid" aria-label={group.title ?? committee.title} role="list">
             {group.members.map(member => (
-              <MemberCard key={`${member.name}:${member.affiliation}:${member.role ?? ''}`} member={member} />
+              <li key={`${member.name}:${member.affiliation ?? ''}:${member.track ?? ''}:${member.role ?? ''}`}>
+                <MemberCard member={member} />
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       ))}
     </section>

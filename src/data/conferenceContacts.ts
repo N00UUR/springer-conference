@@ -1,7 +1,7 @@
 export const conferenceVenue = "Creativa Damanhour, Egypt";
 
-const contactEmail = "contact@dicicdi2027.dmu.edu.eg";
-const contactPhone = "+20 45 331 8537";
+const contactEmail = "amrabohany@cis.dmu.edu.eg";
+const contactPhone = "+20 101 643 0400";
 type ConferenceContact = {
   icon: "email" | "phone" | "location";
   text: string;
@@ -21,6 +21,6 @@ export const conferenceContacts: readonly ConferenceContact[] = [
   },
   {
     icon: "location",
-    text: "FCI, Damanhour University, Beheira, Egypt",
+    text: "Creativa & Faculty of Medicine, Damanhour, Beheira, Egypt",
   },
 ];

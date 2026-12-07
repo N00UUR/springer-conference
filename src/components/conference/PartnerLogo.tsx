@@ -1,6 +1,18 @@
-import type { ConferencePartner } from '../../data/conferencePartners'
+import { useState } from 'react'
 import './PartnerLogo.css'
 
-export default function PartnerLogo({ partner }: Readonly<{ partner: ConferencePartner }>) {
-  return <li className="partner-logo"><img src={partner.logoUrl} alt="" width={165} height={165} loading="lazy" /><p>{partner.name}</p></li>
+type PartnerLogoProps = Readonly<{ name: string; href: string; logoUrl?: string }>
+
+export default function PartnerLogo({ name, href, logoUrl }: PartnerLogoProps) {
+  const [brokenLogo, setBrokenLogo] = useState<string>()
+
+  return (
+    <li className="partner-logo">
+      <a href={href}>
+        {logoUrl && brokenLogo !== logoUrl ? (
+          <img src={logoUrl} alt={name} loading="lazy" onError={() => setBrokenLogo(logoUrl)} />
+        ) : name}
+      </a>
+    </li>
+  )
 }

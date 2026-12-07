@@ -1,45 +1,65 @@
-import { useState } from 'react'
-import { UserRound } from 'lucide-react'
+import MemberBiography from './MemberBiography'
+import PersonPortrait from './PersonPortrait'
 import type { CommitteeMember } from '../../data/conferenceCommittees'
 import ActionLink from '../ui/ActionLink'
 import './MemberCard.css'
 
+const profileLabels: Record<string, string> = {
+  'Google Scholar': 'View Google Scholar Profile',
+  'University profile': 'View University Profile',
+  Scopus: 'View Scopus Profile',
+}
+
 export default function MemberCard({ member }: Readonly<{ member: CommitteeMember }>) {
-  const [failedImage, setFailedImage] = useState<string>()
-  const showImage = member.imageUrl && failedImage !== member.imageUrl
+  const affiliation = member.affiliation?.replace(/[.,\s]+$/, '')
+  const showCountry = member.country && !affiliation?.toLowerCase().endsWith(member.country.toLowerCase())
+  const institution = [affiliation, showCountry ? member.country : undefined].filter(Boolean).join(', ')
+  const nameParts = member.name.trim()
+    .replace(/^(?:(?:Prof(?:essor)?|Dr|Asst|Assist(?:ant)?|Assoc(?:iate)?|Ass|Eng)\.?\s+)+/i, '')
+    .split(/\s+/)
+  const firstName = nameParts[0]
+  const lastName = nameParts.at(-1) ?? firstName
+  const initials = (nameParts.length > 1
+    ? firstName.charAt(0) + lastName.charAt(0)
+    : firstName.slice(0, 2)).toUpperCase()
+  const profiles = member.profiles ?? []
+
   return (
     <article className="member-card">
       <div className="member-card__identity">
-        {showImage ? (
-          <img className="member-card__avatar" src={member.imageUrl} alt="" width={74} height={74} loading="lazy" onError={() => setFailedImage(member.imageUrl)} />
-        ) : (
-          <span className="member-card__avatar member-card__placeholder" aria-hidden="true"><UserRound size={32} /></span>
-        )}
+        <PersonPortrait
+          imageUrl={member.imageUrl}
+          className="member-card__avatar"
+          placeholderClassName="member-card__placeholder"
+          width={64}
+          height={64}
+          iconSize={26}
+          fallbackText={initials}
+        />
         <div className="member-card__details">
           <p className="member-card__name">{member.name}</p>
           {member.role && <p className="member-card__affiliation">{member.role}</p>}
-          <p className="member-card__affiliation">{member.affiliation}</p>
-          {member.country && <p className="member-card__affiliation">{member.country}</p>}
+          {institution && <p className="member-card__affiliation">{institution}</p>}
+          {member.track && <p className="member-card__affiliation">{member.track}</p>}
           {member.qualification && <p className="member-card__affiliation">{member.qualification}</p>}
         </div>
       </div>
-      {(member.researchArea || member.biography) && (
-        <div className="member-card__bio">
-          <div>
-            {member.researchArea && <p><strong>Research interests</strong> · {member.researchArea}</p>}
-            {member.biography && (
-              <details>
-                <summary>Biography</summary>
-                <p>{member.biography}</p>
-              </details>
-            )}
-          </div>
-        </div>
+      {member.biography && <p className="member-card__bio">{member.biography}</p>}
+      {member.fullBiography && (
+        <MemberBiography name={member.name} text={member.fullBiography} />
       )}
-      {member.profiles && member.profiles.length > 0 && (
-        <div className="mt-auto flex flex-wrap gap-2">
-          {member.profiles.map(profile => (
-            <ActionLink key={profile.url} label={profile.label} href={profile.url} variant="outline" arrow className="member-card__link" />
+      {profiles.length > 0 && (
+        <div className="member-card__profiles">
+          {profiles.map(({ label, url }) => (
+            <ActionLink
+              key={url}
+              label={profileLabels[label] ?? `View ${label}`}
+              href={url}
+              openInNewTab
+              variant="outline"
+              arrow
+              className="member-card__link"
+            />
           ))}
         </div>
       )}

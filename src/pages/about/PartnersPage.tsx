@@ -3,8 +3,8 @@ import SectionHeading from '../../components/ui/SectionHeading'
 import ActionLink from '../../components/ui/ActionLink'
 import ConferenceCard from '../../components/conference/ConferenceCard'
 import CallToAction from '../../components/conference/CallToAction'
-import PartnerLogo from '../../components/conference/PartnerLogo'
-import { conferenceOrganizer, conferencePartners, partnershipOpportunities } from '../../data/conferencePartners'
+import SponsorsSection from '../../components/conference/SponsorsSection'
+import { conferenceOrganizer, partnershipOpportunities } from '../../data/conferencePartners'
 import { conferenceContacts } from '../../data/conferenceContacts'
 import noticeIcon from '../../assets/icons/publication/important-notice.svg'
 import emailIcon from '../../assets/icons/footer/email.svg'
@@ -33,14 +33,13 @@ export default function PartnersPage() {
               <div><h3>{organizer.name}</h3><p className="partners-page__affiliation">{organizer.affiliation}</p><p>{organizer.description}</p></div>
             </article>
           </section>
-          <section aria-labelledby="our-partners-title">
-            <h2 id="our-partners-title" className="partners-page__center">Our Partners</h2>
-            <ul className="partners-page__logos">{conferencePartners.map(partner => <PartnerLogo key={partner.id} partner={partner} />)}</ul>
+          <div>
+            <SponsorsSection />
             <aside className="partners-page__notice" aria-labelledby="partnership-notice-title">
               <h3 id="partnership-notice-title"><img src={noticeIcon} alt="" width={24} height={24} />How partnerships work</h3>
               <p>Partnerships are developed around the scientific program and approved through institutional procedures. Sponsorship agreements define each partner’s contributions and responsibilities.</p>
             </aside>
-          </section>
+          </div>
         </div>
       </div>
       <CallToAction className="partners-page__cta" title="Interested in partnering with us?" description="Get in touch and we will share the details.">
