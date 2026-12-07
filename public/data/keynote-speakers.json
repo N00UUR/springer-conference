@@ -6,9 +6,8 @@
     "affiliation": "Menoufia University, Egypt",
     "talkTitle": "AI Paradox Between Revolutionary Opportunities and Emerging Threats",
     "bio": [
-      "Prof. Dr. Osama Abdel Raouf is the Dean of the Faculty of Artificial Intelligence at Menoufia University, Egypt, and an academic expert in artificial intelligence, cybersecurity, and digital transformation.",
-      "Academic and professional interests encompass machine intelligence, emerging technologies, intelligent systems, cybersecurity, and the responsible adoption of artificial intelligence across various sectors.",
-      "Actively involved in higher education leadership, academic program development, scientific research, and capacity building."
+      "Prof. Dr. Osama Abdel Raouf is the Dean of the Faculty of Artificial Intelligence at Menoufia University, Egypt, and an academic expert in artificial intelligence, cybersecurity, and digital transformation. His academic and professional interests include machine intelligence, emerging technologies, intelligent systems, cybersecurity, and the responsible adoption of artificial intelligence across various sectors.",
+      "He is actively involved in higher education leadership, academic program development, scientific research, and capacity building, and advocates using artificial intelligence to drive innovation and enhance institutional performance. His keynote is titled “AI Paradox Between Revolutionary Opportunities and Emerging Threats.”"
     ],
     "profiles": [
       {
@@ -25,7 +24,8 @@
     "affiliation": "University of New South Wales, Canberra, Australia",
     "talkTitle": "Cybersecurity in the Age of Artificial Intelligence: Challenges, Risks, and Future Directions",
     "bio": [
-      "Dr. Nour Moustafa is an ARC DECRA Fellow and Leader of the Intelligent Security Group at the School of Systems and Computing (SysCom), UNSW Canberra, University of New South Wales (UNSW), Australia. He received his Ph.D. in Cyber Security from UNSW in 2017 and holds Bachelor's and Master's degrees in Information Systems from Helwan University, Egypt. His research focuses on cybersecurity, intelligent intrusion detection, network security, and AI-driven threat detection, particularly for emerging technologies such as Cloud Computing, IoT, and Industrial Control Systems. He is an ACM Distinguished Speaker, an IEEE Senior Member, and the recipient of the prestigious 2020 Australian Spitfire Memorial Defence Fellowship. He has published more than 75 research outputs in leading international journals and conferences, including IEEE Transactions on Information Forensics and Security, IEEE Internet of Things Journal, and IEEE Transactions on Industrial Informatics. He has also held editorial and leadership roles across several prestigious IEEE journals and international conferences."
+      "Nour Moustafa is an ARC DECRA Fellow and Leader of the Intelligent Security Group at the School of Systems and Computing (SysCom), UNSW Canberra. He received his Ph.D. in Cyber Security from UNSW in 2017 and holds Bachelor's and Master's degrees in Information Systems from Helwan University, Egypt.",
+      "His research focuses on cybersecurity, intelligent intrusion detection, network security, and AI-driven threat detection, particularly for cloud computing, IoT, and industrial control systems. He is an ACM Distinguished Speaker, an IEEE Senior Member, and a recipient of the 2020 Australian Spitfire Memorial Defence Fellowship, with more than 75 research outputs. His keynote is titled “Cybersecurity in the Age of Artificial Intelligence: Challenges, Risks, and Future Directions.”"
     ],
     "profiles": [
       {
@@ -46,7 +46,8 @@
     "affiliation": "Alamein International University, Egypt",
     "talkTitle": "Cognitive Networking and AI-Driven Optimization for Next-Generation Networks",
     "bio": [
-      "Prof. Dr. ElNainay is a Professor of Computer Engineering and Dean of the Faculty of Computer Science and Engineering at Alamein International University, Egypt, and an Adjunct Faculty member at Virginia Tech, USA. He received his Ph.D. in Computer Engineering from Virginia Tech in 2009. Previously, he was a Professor at Alexandria University, where he co-founded and directed the Smart Critical Infrastructure Research Center (SmartCI) and led the Artificial Intelligence Incubator. He also served as Associate Director for Research and Administration at the Virginia Tech–Middle East and North Africa (VT-MENA) program and Executive Director of the Alexandria University E-Learning Center. His research focuses on intelligent wireless and mobile networks, cognitive networks, and AI applications in communications, networking, and software engineering. He has authored more than 50 international publications, contributed to several funded research projects, and is a Senior Member of IEEE."
+      "Prof. Dr. ElNainay is a Professor of Computer Engineering and Dean of the Faculty of Computer Science and Engineering at Alamein International University, Egypt, and an Adjunct Faculty member at Virginia Tech, USA. He received his Ph.D. in Computer Engineering from Virginia Tech in 2009.",
+      "Previously, he was a Professor at Alexandria University, where he co-founded and directed the Smart Critical Infrastructure Research Center (SmartCI) and led the Artificial Intelligence Incubator. His research focuses on intelligent wireless and mobile networks, cognitive networks, and AI applications in communications, networking, and software engineering. He has authored more than 50 international publications and is a Senior Member of IEEE. His keynote is titled “Cognitive Networking and AI-Driven Optimization for Next-Generation Networks.”"
     ],
     "profiles": [
       {
@@ -58,12 +59,13 @@
   },
   {
     "id": "osamamohammedabuelnasr",
-    "name": "Dr. Osama Mohammed Abu-Elnasr",
+    "name": "Prof. Osama Mohammed Abu-Elnasr",
     "role": "Dean of the Faculty of Computers and Information",
     "affiliation": "Luxor University",
     "talkTitle": "Beyond Technology: Turning AI Innovation into Real-World Solutions",
     "bio": [
-      "Dr. Osama Mohammed Abu-Elnasr is the Dean of the Faculty of Computers and Information at Luxor University."
+      "Prof. Osama Mohammed Abu-Elnasr is the Dean of the Faculty of Computers and Information at Luxor University, Egypt.",
+      "His keynote is titled “Beyond Technology: Turning AI Innovation into Real-World Solutions.”"
     ],
     "profiles": [
       {
@@ -80,7 +82,8 @@
     "affiliation": "Alamein International University, Egypt",
     "talkTitle": "Advancing Scientific Research Through Quantum Computing: Emerging Algorithms and Reversible Circuit Technologies",
     "bio": [
-      "Prof. Dr. Ahmed Younes is a Professor of Quantum Computing at Alamein International University, Egypt, and the Founder and Leader of the Alexandria Quantum Computing Group (AleQCG). He is also the Coordinator of QEgypt and represents Egypt in World Quantum Day (WQD), as well as the Arab States in the UNESCO-endorsed International Year of Quantum Science and Technology (IYQ2025) Steering Committee. He received his Ph.D. in Quantum Circuits and Quantum Algorithms from the University of Birmingham, UK, in 2004. His research focuses on quantum algorithms, quantum search, quantum cryptography, and reversible circuits. He has made notable contributions to amplitude amplification and quantum search algorithms, including the Partial Diffusion Operator, and has published extensively in quantum computing and related fields."
+      "Prof. Dr. Ahmed Younes is a Professor of Quantum Computing at Alamein International University, Egypt, and the Founder and Leader of the Alexandria Quantum Computing Group (AleQCG). He is also the Coordinator of QEgypt and represents Egypt in World Quantum Day (WQD), as well as the Arab States in the UNESCO-endorsed International Year of Quantum Science and Technology (IYQ2025) Steering Committee.",
+      "He received his Ph.D. in Quantum Circuits and Quantum Algorithms from the University of Birmingham, UK, in 2004. His research focuses on quantum algorithms, quantum search, quantum cryptography, and reversible circuits, including notable contributions to amplitude amplification and quantum search algorithms, such as the Partial Diffusion Operator. His keynote is titled “Advancing Scientific Research Through Quantum Computing: Emerging Algorithms and Reversible Circuit Technologies.”"
     ],
     "profiles": [
       {
