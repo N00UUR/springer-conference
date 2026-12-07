@@ -6,7 +6,16 @@ import './SpeakerCard.css'
 export default function SpeakerCard({ speaker, index }: Readonly<{ speaker: KeynoteSpeaker; index: number }>) {
   return (
     <article className="speaker-card">
-      <PersonPortrait imageUrl={speaker.imageUrl} className="speaker-card__photo" placeholderClassName="speaker-card__placeholder" width={322} height={298} iconSize={64} />
+      <div className="speaker-card__portrait">
+        <PersonPortrait
+          imageUrl={speaker.imageUrl}
+          className="speaker-card__photo"
+          placeholderClassName="speaker-card__placeholder"
+          width={274}
+          height={223}
+          iconSize={40}
+        />
+      </div>
       <div className="speaker-card__copy">
         <header className="speaker-card__identity">
           <div className="speaker-card__label"><span aria-hidden="true">{String(index + 1).padStart(2, '0')}–</span> KEYNOTE SPEAKER</div>
