@@ -1,9 +1,12 @@
+import { preferredAcademicProfile } from '../../data/peopleDirectory'
 import type { KeynoteSpeaker } from '../../data/keynoteSpeakers'
 import PersonPortrait from '../conference/PersonPortrait'
 import ActionLink from '../ui/ActionLink'
 import './SpeakerCard.css'
 
 export default function SpeakerCard({ speaker, index }: Readonly<{ speaker: KeynoteSpeaker; index: number }>) {
+  const profile = preferredAcademicProfile(speaker.profiles)
+
   return (
     <article className="speaker-card">
       <div className="speaker-card__portrait">
@@ -24,18 +27,17 @@ export default function SpeakerCard({ speaker, index }: Readonly<{ speaker: Keyn
           <p className="speaker-card__affiliation">{speaker.affiliation}</p>
           <p className="speaker-card__affiliation"><strong>Keynote talk:</strong> {speaker.talkTitle}</p>
         </header>
-        {speaker.bio.map(paragraph => <p className="speaker-card__bio" key={paragraph}>{paragraph}</p>)}
-        {speaker.profiles.map(profile => (
+        {speaker.bio.length > 0 && <p className="speaker-card__bio">{speaker.bio.join(' ')}</p>}
+        {profile && (
           <ActionLink
-            key={profile.url}
-            label={profile.label === 'Google Scholar' ? 'View Scholar Profile' : profile.label}
+            label={profile.label === 'Google Scholar' ? 'View Scholar Profile' : 'View Scopus Profile'}
             href={profile.url}
             openInNewTab
             variant="outline"
             arrow
             className="speaker-card__link"
           />
-        ))}
+        )}
       </div>
     </article>
   )

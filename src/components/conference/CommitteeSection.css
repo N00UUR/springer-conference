@@ -4,7 +4,6 @@
 .committee-section__heading p { margin-top: 12px; }
 .committee-section__group { display: grid; gap: clamp(12px, 1.5vw, 20px); }
 .committee-section__group-title { display: flex; align-items: center; gap: 6px; font: 500 20px/30px var(--font-sans); letter-spacing: -.54px; }
-.committee-section__group-title span { color: var(--color-gold); font: 600 32px/1 var(--font-display); letter-spacing: normal; }
 .committee-section__grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

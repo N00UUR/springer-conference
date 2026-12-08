@@ -49,6 +49,20 @@
             "biography": "Prof. Mostafa supports the conference as a member of the Honorary Committee, with an emphasis on original research and opportunities for postgraduate students and early-career researchers."
           },
           {
+            "name": "Prof. Enas Ibrahim",
+            "affiliation": "Damanhour University",
+            "country": "Egypt",
+            "role": "Vice Dean for Community Service and Environmental Development",
+            "imageUrl": "images/people/honor/Prof Enas Ibrahim.jpeg",
+            "biography": "Prof. Ibrahim supports DICICDI 2027 through the Honorary Committee. The conference program includes research on sustainability and environmental applications of digital technology.",
+            "profiles": [
+              {
+                "label": "ResearchGate",
+                "url": "https://www.researchgate.net/profile/Enas-Ibrahim-4"
+              }
+            ]
+          },
+          {
             "name": "Prof. Amr Abohany",
             "affiliation": "Damanhour University",
             "country": "Egypt",
@@ -85,20 +99,6 @@
             "role": "Professor",
             "imageUrl": "images/people/honor/Prof Emad Fawzy Abdelaty.jpeg",
             "biography": "Prof. Abdelaty is a member of the Honorary Committee. He lends institutional support to DICICDI 2027 and its scientific program."
-          },
-          {
-            "name": "Prof. Enas Ibrahim",
-            "affiliation": "Damanhour University",
-            "country": "Egypt",
-            "role": "Vice Dean for Community Service and Environmental Development",
-            "imageUrl": "images/people/honor/Prof Enas Ibrahim.jpeg",
-            "biography": "Prof. Ibrahim supports DICICDI 2027 through the Honorary Committee. The conference program includes research on sustainability and environmental applications of digital technology.",
-            "profiles": [
-              {
-                "label": "ResearchGate",
-                "url": "https://www.researchgate.net/profile/Enas-Ibrahim-4"
-              }
-            ]
           }
         ]
       }
