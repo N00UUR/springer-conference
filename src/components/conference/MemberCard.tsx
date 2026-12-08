@@ -1,16 +1,16 @@
+import { preferredAcademicProfile } from '../../data/peopleDirectory'
 import MemberBiography from './MemberBiography'
 import PersonPortrait from './PersonPortrait'
 import type { CommitteeMember } from '../../data/conferenceCommittees'
 import ActionLink from '../ui/ActionLink'
 import './MemberCard.css'
 
-const profileLabels: Record<string, string> = {
-  'Google Scholar': 'View Google Scholar Profile',
-  'University profile': 'View University Profile',
-  Scopus: 'View Scopus Profile',
-}
+type MemberCardProps = Readonly<{
+  member: CommitteeMember
+  groupCommitteeName?: string
+}>
 
-export default function MemberCard({ member }: Readonly<{ member: CommitteeMember }>) {
+export default function MemberCard({ member, groupCommitteeName }: MemberCardProps) {
   const affiliation = member.affiliation?.replace(/[.,\s]+$/, '')
   const showCountry = member.country && !affiliation?.toLowerCase().endsWith(member.country.toLowerCase())
   const institution = [affiliation, showCountry ? member.country : undefined].filter(Boolean).join(', ')
@@ -22,7 +22,16 @@ export default function MemberCard({ member }: Readonly<{ member: CommitteeMembe
   const initials = (nameParts.length > 1
     ? firstName.charAt(0) + lastName.charAt(0)
     : firstName.slice(0, 2)).toUpperCase()
-  const profiles = member.profiles ?? []
+  const profile = preferredAcademicProfile(member.profiles)
+  let biography = member.biography
+  if (groupCommitteeName && biography) {
+    const membership = `Member of the ${groupCommitteeName} of DICICDI 2027.`
+    const membershipSuffix = ` and serves on the ${groupCommitteeName}.`
+    if (biography === membership) biography = undefined
+    else if (biography.endsWith(membershipSuffix)) {
+      biography = biography.slice(0, -membershipSuffix.length) + '.'
+    }
+  }
 
   return (
     <article className="member-card">
@@ -38,29 +47,26 @@ export default function MemberCard({ member }: Readonly<{ member: CommitteeMembe
         />
         <div className="member-card__details">
           <p className="member-card__name">{member.name}</p>
-          {member.role && <p className="member-card__affiliation">{member.role}</p>}
+          {member.role && member.role !== groupCommitteeName && <p className="member-card__affiliation">{member.role}</p>}
           {institution && <p className="member-card__affiliation">{institution}</p>}
           {member.track && <p className="member-card__affiliation">{member.track}</p>}
           {member.qualification && <p className="member-card__affiliation">{member.qualification}</p>}
         </div>
       </div>
-      {member.biography && <p className="member-card__bio">{member.biography}</p>}
+      {biography && <p className="member-card__bio">{biography}</p>}
       {member.fullBiography && (
         <MemberBiography name={member.name} text={member.fullBiography} />
       )}
-      {profiles.length > 0 && (
+      {profile && (
         <div className="member-card__profiles">
-          {profiles.map(({ label, url }) => (
-            <ActionLink
-              key={url}
-              label={profileLabels[label] ?? `View ${label}`}
-              href={url}
-              openInNewTab
-              variant="outline"
-              arrow
-              className="member-card__link"
-            />
-          ))}
+          <ActionLink
+            label={`View ${profile.label} Profile`}
+            href={profile.url}
+            openInNewTab
+            variant="outline"
+            arrow
+            className="member-card__link"
+          />
         </div>
       )}
     </article>

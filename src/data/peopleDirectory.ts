@@ -1,5 +1,10 @@
 export type Profile = Readonly<{ label: string; url: string }>
 
+export function preferredAcademicProfile(profiles: readonly Profile[] = []) {
+  return profiles.find(profile => profile.label === 'Scopus')
+    ?? profiles.find(profile => profile.label === 'Google Scholar')
+}
+
 export function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null
 }
