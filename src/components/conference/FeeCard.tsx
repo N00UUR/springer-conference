@@ -1,10 +1,11 @@
-import { formatRegistrationAmount, type RegistrationFee } from '../../data/registrationFees'
+import type { RegistrationFeeState } from '../../hooks/useRegistrationFees'
 import publicationIcon from '../../assets/icons/authors/anonymize-paper.svg'
 import participationIcon from '../../assets/icons/registration/participation-fee.svg'
 import checkIcon from '../../assets/icons/authors/paper-check.svg'
 import './FeeCard.css'
 
-export default function FeeCard({ fee }: Readonly<{ fee: RegistrationFee }>) {
+export default function FeeCard({ fee }: Readonly<{ fee: RegistrationFeeState['fees'][number] }>) {
+  const price = [fee.EGP, fee.USD].filter(Boolean).join(' / ')
   const isPublication = fee.id === 'publication'
   return (
     <article className={`fee-card fee-card--${isPublication ? 'publication' : 'participation'}`}>
@@ -15,7 +16,7 @@ export default function FeeCard({ fee }: Readonly<{ fee: RegistrationFee }>) {
       <p className="fee-card__description">{fee.detail}</p>
       <div className="fee-card__details">
         <span className="fee-card__applies"><img src={checkIcon} width={24} height={24} alt="" />{fee.appliesTo}</span>
-        <span className="fee-card__amount">{formatRegistrationAmount(fee.amounts.EGP, 'EGP')} / {formatRegistrationAmount(fee.amounts.USD, 'USD')}</span>
+        {price && <span className="fee-card__amount">{price}</span>}
       </div>
     </article>
   )

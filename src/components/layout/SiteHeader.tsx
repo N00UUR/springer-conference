@@ -9,7 +9,7 @@ import './SiteHeader.css'
 export default function SiteHeader({
   isHome = false,
   activeGroup,
-}: Readonly<{ isHome?: boolean; activeGroup?: 'About' | 'Authors' | 'Program' | 'Registration Fees' }>) {
+}: Readonly<{ isHome?: boolean; activeGroup?: 'About' | 'Authors' | 'Program' | 'Registration Fees' | 'Account' }>) {
   const [menuOpen, setMenuOpen] = useState(false)
   const [openGroup, setOpenGroup] = useState<string | null>(null)
   const header = useRef<HTMLElement>(null)
@@ -123,6 +123,9 @@ export default function SiteHeader({
             aria-current={activeGroup === 'Registration Fees' ? 'page' : undefined}
             onClick={closeNavigation}
           >{registration.label}</a>
+          <a href="#/account" onClick={closeNavigation}
+            className={activeGroup === 'Account' ? 'site-active' : undefined}
+            aria-current={activeGroup === 'Account' ? 'page' : undefined}>Account</a>
         </nav>
 
         <div className="site-auth">

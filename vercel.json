@@ -1,0 +1,54 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/conferences",
+      "destination": "https://springer-conference-backend-production.up.railway.app/api/conferences"
+    },
+    {
+      "source": "/api/conferences/:id",
+      "destination": "https://springer-conference-backend-production.up.railway.app/api/conferences/:id"
+    },
+    {
+      "source": "/api/auth/:action(register|login|profile)",
+      "destination": "https://springer-conference-backend-production.up.railway.app/api/auth/:action"
+    },
+    {
+      "source": "/api/papers/:path*",
+      "destination": "https://springer-conference-backend-production.up.railway.app/api/papers/:path*"
+    },
+    {
+      "source": "/api/registrations/:path*",
+      "destination": "https://springer-conference-backend-production.up.railway.app/api/registrations/:path*"
+    },
+    {
+      "source": "/api/payments/:path*",
+      "destination": "https://springer-conference-backend-production.up.railway.app/api/payments/:path*"
+    },
+    {
+      "source": "/api/refunds/:path*",
+      "destination": "https://springer-conference-backend-production.up.railway.app/api/refunds/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/auth/:path*",
+      "headers": [{ "key": "Cache-Control", "value": "private, no-store" }]
+    },
+    {
+      "source": "/api/papers/:path*",
+      "headers": [{ "key": "Cache-Control", "value": "private, no-store" }]
+    },
+    {
+      "source": "/api/registrations/:path*",
+      "headers": [{ "key": "Cache-Control", "value": "private, no-store" }]
+    },
+    {
+      "source": "/api/payments/:path*",
+      "headers": [{ "key": "Cache-Control", "value": "private, no-store" }]
+    },
+    {
+      "source": "/api/refunds/:path*",
+      "headers": [{ "key": "Cache-Control", "value": "private, no-store" }]
+    }
+  ]
+}
