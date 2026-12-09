@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { paymentRoutes } from '../../data/conferenceLinks'
 import { formatPaymentDate, paymentSteps, receiptFeeType, initialParticipant, initialResearchPaperDetails, getCurrency, getPaymentTotal, type Participant, type ResearchPaperDetails } from '../../data/paymentFlow'
 import { createFawryPreview, formatFawryPreviewReference, isMethodAvailable, paymentMethods, type FawryPreview, type PaymentMethodId } from '../../data/paymentMethods'
@@ -34,14 +34,19 @@ function MethodPreview({ selected, onBack, onContinue }: Readonly<{
     onChange={setMethod} onBack={onBack} onContinue={() => { if (method) onContinue(method) }} />
 }
 
-export default function PaymentFlow({ hash }: Readonly<{ hash: string }>) {
+export default function PaymentFlow({ hash, account }: Readonly<{ hash: string; account: ReactNode }>) {
+  const isPreview = hash.startsWith(fawryPreviewPrefix)
+  const [previewStarted, setPreviewStarted] = useState(isPreview)
+  if (isPreview && !previewStarted) setPreviewStarted(true)
   const previewStepMatch = /^#\/payment\/preview\/step-(0[1-5])$/.exec(hash)
   const previewStep = previewStepMatch?.[1] ?? null
   // Opening a different numbered design frame starts its own example order.
   // Navigating within that order (including Back) keeps the current attempt.
   const [entryStep, setEntryStep] = useState(previewStep)
   if (previewStep && previewStep !== entryStep) setEntryStep(previewStep)
-  return <PaymentJourney key={entryStep ?? 'checkout'} hash={hash} previewStep={previewStep} />
+  if (!previewStarted && !isPreview) return account
+  return <><p role="note">Design preview · Simulated payments</p>
+    <PaymentJourney key={entryStep ?? 'checkout'} hash={hash} previewStep={previewStep} /></>
 }
 
 function PaymentJourney({ hash, previewStep }: Readonly<{ hash: string; previewStep: string | null }>) {

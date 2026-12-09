@@ -1,11 +1,14 @@
 import { conferenceDates, formatConferenceDate } from '../../data/conferenceDates'
 import noticeIcon from '../../assets/icons/publication/important-notice.svg'
-import { registrationFees, formatRegistrationAmount, type RegistrationFee } from '../../data/registrationFees'
+import { LockKeyhole } from 'lucide-react'
+import type { RegistrationFeeState } from '../../hooks/useRegistrationFees'
+import ActionLink from '../ui/ActionLink'
 import './RegistrationFeesTable.css'
 
 type RegistrationFeesTableProps = Readonly<{
   labelledBy: string
-  fees?: readonly RegistrationFee[]
+  rates: RegistrationFeeState
+  returnTo: 'home-fees' | 'fees'
 }>
 
 const columns = [
@@ -13,35 +16,54 @@ const columns = [
   { label: 'International Participants', currency: 'USD' },
 ] as const
 
-export default function RegistrationFeesTable({ labelledBy, fees = registrationFees }: RegistrationFeesTableProps) {
+export default function RegistrationFeesTable({ labelledBy, rates, returnTo }: RegistrationFeesTableProps) {
+  const { fees, status, retry } = rates
+  const available = fees.filter(fee => fee.EGP || fee.USD)
   return (
     <div className="fees-panel">
-      <table className="fees-table" aria-labelledby={labelledBy} role="table">
-        <thead role="rowgroup">
-          <tr role="row">
-            <th scope="col" role="columnheader">Registration Category</th>
-            {columns.map(({ label, currency }) => (
-              <th key={currency} scope="col" role="columnheader">{label}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody role="rowgroup">
-          {fees.map(({ id, name, description, amounts }) => (
-            <tr key={id} data-category={id} role="row">
-              <th scope="row" role="rowheader">
-                <span className="fee-name">{name}</span>
-                <span className="fee-description">{description}</span>
-              </th>
-              {columns.map(({ label, currency }) => (
-                <td key={currency} role="cell">
-                  <span className="fee-mobile-label" aria-hidden="true">{label}</span>
-                  <span className="fee-amount">{formatRegistrationAmount(amounts[currency], currency)}</span>
-                </td>
+      {status === 'guest' && <div className="fees-guest">
+        <div className="fees-guest__categories">
+          {fees.map(fee => <div key={fee.id}>
+            <h3 className="fee-name">{fee.name}</h3>
+            <p className="fee-description">{fee.description}</p>
+          </div>)}
+        </div>
+        <ActionLink label="Sign in to view current fees" href={`#/account?returnTo=${returnTo}`}
+          leadingIcon={<LockKeyhole size={17} aria-hidden="true" />} className="fees-guest__link" />
+      </div>}
+      {status === 'loading' && <p className="fees-message" role="status">Loading registration fees…</p>}
+      {status === 'error' && <div className="fees-message">
+        <p role="alert">We couldn’t load the registration fees.</p>
+        <button type="button" onClick={retry}>Try again</button>
+      </div>}
+      {status === 'ready' && (available.length === 0
+        ? <p className="fees-message" role="status">No registration fees are currently available.</p>
+        : <table className="fees-table" aria-labelledby={labelledBy} role="table">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">Registration Category</th>
+                {columns.map(({ label, currency }) => (
+                  <th key={currency} scope="col" role="columnheader">{label}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              {available.map(fee => (
+                <tr key={fee.id} data-category={fee.id} role="row">
+                  <th scope="row" role="rowheader">
+                    <span className="fee-name">{fee.name}</span>
+                    <span className="fee-description">{fee.description}</span>
+                  </th>
+                  {columns.map(({ label, currency }) => (
+                    <td key={currency} role="cell">
+                      <span className="fee-mobile-label" aria-hidden="true">{label}</span>
+                      {fee[currency] ? <span className="fee-amount">{fee[currency]}</span> : <span>Unavailable</span>}
+                    </td>
+                  ))}
+                </tr>
               ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
+            </tbody>
+          </table>)}
       <aside className="fees-deadline" aria-label="Registration deadline">
         <img src={noticeIcon} width={24} height={24} alt="" />
         <p>

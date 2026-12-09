@@ -28,10 +28,8 @@ export const paymentRoutes = {
   interrupted: '#/payment/connection-error',
   expired: '#/payment/code-expired',
 } as const
-export const payment: ConferenceLink = { label: 'Pay Now', href: `${home}${paymentRoutes.registration}` }
+export const payment: ConferenceLink = { label: 'Payment requests', href: `${home}#/account` }
 export const submitPaper: ConferenceLink = { label: 'Submit Paper', href: `${home}#/submit-paper` }
-// Set href to the official conference-specific CMT URL when supplied.
-export const cmtSubmission: ConferenceLink = { label: 'Submit on Microsoft CMT' }
 export const submissionGuidelinesLink = `${home}#/authors/submission-guidelines`
 export const evaluationProcessLink = `${home}#/authors/evaluation-process`
 export const paperGuidelines: ConferenceLink = { label: 'Paper Guidelines', href: submissionGuidelinesLink }
