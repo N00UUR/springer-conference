@@ -51,7 +51,6 @@
   width: 70px;
   height: 69px;
   border-radius: 5px;
-  background: var(--color-section-sand);
 }
 
 .submit-paper-page__panel h2 {
@@ -64,7 +63,7 @@
 
 .submit-paper-page__panel p {
   margin: 0;
-  font: italic 400 16px/30px var(--font-sans);
+  font: 400 16px/30px var(--font-sans);
   letter-spacing: -.54px;
   color: var(--color-muted);
 }
@@ -73,7 +72,7 @@
 
 .submit-paper-page__guidelines {
   background: var(--color-timeline);
-  padding-block: 46px 39px;
+  padding-block: 46px;
 }
 
 .submit-paper-page__guidelines-inner { max-width: 1171px; }
@@ -81,13 +80,13 @@
 .submit-paper-page__guidelines h2 {
   display: grid;
   align-items: center;
-  min-height: 60px;
+  min-height: 43px;
   text-align: center;
   margin: 0;
   font: 600 32px/1 var(--font-display);
 }
 
-.submit-paper-page__guidelines p {
+.submit-paper-page__guidelines .section-heading p {
   text-align: center;
   color: var(--color-muted);
   font: 400 16px/30px var(--font-sans);
@@ -95,32 +94,59 @@
   margin: 0;
 }
 
-/* Page-specific spacing; the other consumer keeps its current layout. */
-.submit-paper-page__guidelines .paper-requirements { margin-top: 32px; }
-.submit-paper-page__guidelines .paper-requirements li { font-size: 20px; }
-
-.submit-paper-page__submit {
-  display: flex;
-  width: min(193px, 100%);
-  margin: 32px auto 0;
+.submit-paper-page__guidelines .section-heading { max-width: 851px; }
+.submit-paper-page__guidelines .section-heading p { margin-top: 10px; }
+.submission-list {
+  display: grid;
+  gap: 20px;
+  padding: 0;
+  margin: 32px 0 56px;
+  font: 400 20px/30px var(--font-sans);
+  letter-spacing: -.54px;
 }
-
-.submit-paper-page .action-link:disabled {
-  background: #eeeae2;
-  color: #59564f;
-  box-shadow: inset 0 0 0 1px #dad5ca;
-  cursor: default;
+.submission-list--mobile { display: none; }
+.submission-list li, .submission-notice h3 { display: flex; align-items: center; gap: 12px; }
+.submission-list img, .submission-notice img { flex: none; }
+.submission-list strong { font-weight: 700; }
+.submission-notice {
+  background: #fff8e6;
+  border-left: 4px solid #c9a24b;
+  border-radius: 8px;
+  padding: 20px 12px;
+  letter-spacing: -.54px;
 }
+.submission-notice h3 { margin: 0; font: 500 20px/30px var(--font-sans); }
+.submission-notice p { margin: 12px 0 0; color: var(--color-muted); font: 400 14px/20px var(--font-sans); }
 .submit-paper-page a:focus-visible { outline: 2px solid var(--color-navy); outline-offset: 3px; }
 
-@media (max-width: 600px) {
-  .submit-paper-page__panel { min-height: 0; padding: 40px 20px; }
-  .submit-paper-page__panel-content { gap: 32px; }
-  .submit-paper-page__panel h2 { line-height: 1.25; }
-  .submit-paper-page__guidelines { padding-block: 32px; }
-  .submit-paper-page__guidelines h2 { font-size: 26px; min-height: 0; line-height: 1.25; }
-  .submit-paper-page__guidelines p { margin-top: 12px; line-height: 24px; }
-  .submit-paper-page__guidelines .paper-requirements li { font-size: 16px; line-height: 24px; }
-  .submit-paper-page__guidelines .paper-requirements img { margin-top: 0; }
-  .submit-paper-page__cmt { flex-wrap: wrap; }
+@media (max-width: 640px) {
+  .submit-paper-page { --page-gutter: 16px; }
+  .submit-paper-page .program-header__intro { padding-block: 32px 28px; }
+  .submit-paper-page .program-header h1 { font-size: 32px; }
+  .submit-paper-page .program-header__facts { gap: 12px; margin-top: 24px; }
+  .submit-paper-page .program-header__facts li { font-size: 12px; padding-inline: 8px; }
+  .submit-paper-page__upload { padding-block: 32px 24px; width: calc(100% - 31px); }
+  .submit-paper-page__panel { min-height: 339px; padding: 50px 25px; }
+  .submit-paper-page__panel-content { gap: 24px; }
+  .submit-paper-page__panel h2 { font-size: 16px; min-height: 30px; }
+  .submit-paper-page__cmt { flex-wrap: wrap; padding-inline: 8px; }
+  .submit-paper-page__guidelines { padding-block: 30px; --page-gutter: 14px; }
+  .submit-paper-page__guidelines h2 { font: 600 20px/26px var(--font-display); min-height: 0; }
+  .submit-paper-page__guidelines .section-heading p { text-align: left; max-width: 359px; margin-inline: auto; }
+  .submit-paper-page .program-header__intro .section-heading p,
+  .submit-paper-page__panel p,
+  .submit-paper-page__guidelines .section-heading p,
+  .submission-notice p { font: 400 12px/18px var(--font-sans); letter-spacing: normal; }
+  .submission-list--desktop { display: none; }
+  .submission-list--mobile { display: grid; font-size: 12px; line-height: 18px; gap: 16px; margin-bottom: 16px; }
+  .submission-list strong { letter-spacing: -.54px; }
+  .submission-list span { letter-spacing: normal; }
+  .submission-notice { padding: 12px; }
+  .submission-notice h3 { font-size: 16px; }
+}
+
+@media (min-width: 360px) and (max-width: 640px) {
+  .submit-paper-page .program-header__facts { flex-wrap: nowrap; align-items: stretch; }
+  .submit-paper-page .program-header__facts li:first-child { flex: none; }
+  .submit-paper-page .program-header__facts li { line-height: 16px; }
 }
