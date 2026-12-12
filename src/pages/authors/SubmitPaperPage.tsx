@@ -1,6 +1,8 @@
-import { Clock3, CloudUpload } from 'lucide-react'
+import { CloudUpload } from 'lucide-react'
 import ProgramHeader from '../../components/program/ProgramHeader'
-import PaperRequirements from '../../components/authors/PaperRequirements'
+import { desktopGuidelines, mobileGuidelines } from '../../data/submissionGuidelines'
+import checkIcon from '../../assets/icons/authors/paper-check.svg'
+import noticeIcon from '../../assets/icons/publication/important-notice.svg'
 import ActionLink from '../../components/ui/ActionLink'
 import SectionHeading from '../../components/ui/SectionHeading'
 import { currentConference, loadConferences, submissionUrl } from '../../data/conferences'
@@ -14,15 +16,9 @@ const uploadArtwork = import.meta.glob<string>('../../assets/icons/authors/uploa
 })['../../assets/icons/authors/upload-paper.svg']
 
 export default function SubmitPaperPage() {
-  const { directory, retry } = useDirectory(loadConferences)
+  const { directory } = useDirectory(loadConferences)
   const conference = directory.status === 'ready' ? currentConference(directory.records) : undefined
   const href = submissionUrl(conference?.cmtSubmissionLink)
-  const unavailableLabel = directory.status === 'loading' ? 'Loading…' : 'Link unavailable'
-  const statusIcon = !href && <Clock3 size={17} aria-hidden="true" />
-  let message = 'Please follow the submission guidelines, then submit your paper on Microsoft CMT.'
-  if (directory.status === 'loading') message = 'Loading the submission link…'
-  else if (directory.status === 'error') message = 'We couldn’t load the submission link.'
-  else if (!href) message = 'The submission link for DICICDI is not available yet.'
 
   return (
     <main className="submit-paper-page" lang="en" dir="ltr">
@@ -36,22 +32,29 @@ export default function SubmitPaperPage() {
             <div className="submit-paper-page__panel-intro">
               <span className="submit-paper-page__icon">{uploadArtwork ? <img src={uploadArtwork} alt="" width={48} height={48} /> : <CloudUpload size={48} strokeWidth={1.5} aria-hidden="true" />}</span>
               <h2 id="submit-upload-title">Upload research paper</h2>
-              <p role="status">{message}</p>
-              {conference && <a href={`#/conferences/${conference.id}`}>View conference details</a>}
+              <p>Please follow the submission guidelines. Further instructions will be provided soon.</p>
             </div>
-            {directory.status === 'error'
-              ? <ActionLink label="Try again" onClick={retry} className="submit-paper-page__cmt" />
-              : <ActionLink label={href ? 'Submit on Microsoft CMT' : unavailableLabel} href={href}
-                openInNewTab arrow={!!href} leadingIcon={statusIcon} className="submit-paper-page__cmt" />}
+            <ActionLink label="Submit on Microsoft CMT" href={href} openInNewTab arrow className="submit-paper-page__cmt" />
           </div>
         </div>
       </section>
       <section className="submit-paper-page__guidelines" aria-labelledby="submit-guidelines-title">
         <div className="page-container submit-paper-page__guidelines-inner">
-          <SectionHeading titleId="submit-guidelines-title" title="Paper Guidelines" description="Follow these requirements before you submit." />
-          <PaperRequirements />
-          <ActionLink label={href ? 'Submit Paper' : unavailableLabel} href={href}
-            openInNewTab arrow={!!href} leadingIcon={statusIcon} className="submit-paper-page__submit" />
+          <SectionHeading titleId="submit-guidelines-title" title="Paper Guidelines" description="Papers must follow the official conference template. Use the Word or LaTeX template available on the Submission page." />
+          {Object.entries({ desktop: desktopGuidelines, mobile: mobileGuidelines }).map(([layout, items]) => (
+            <ul key={layout} className={`submission-list submission-list--${layout}`}>
+              {items.map(([label, text]) => (
+                <li key={label}>
+                  <img src={checkIcon} alt="" width={24} height={24} />
+                  <span><strong>{label}:</strong> {text}</span>
+                </li>
+              ))}
+            </ul>
+          ))}
+          <aside className="submission-notice">
+            <h3><img src={noticeIcon} alt="" width={24} height={24} />Microsoft CMT Acknowledgment</h3>
+            <p>The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>
+          </aside>
         </div>
       </section>
     </main>

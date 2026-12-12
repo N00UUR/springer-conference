@@ -1,0 +1,31 @@
+export const desktopGuidelines = [
+  ['Format', 'Use the official Word (.docx, no macros) or LaTeX template.'],
+  ['Language', 'English only.'],
+  ['Length', 'Full papers 12–15 pages, short papers 6–8 pages, including references.'],
+  ['Layout', 'Follow the template. No page numbers or running heads.'],
+  ['Headings', 'Title case. Number only the first two levels.'],
+  ['Figures and Tables', 'Figure captions below, table captions above. Figures must be readable in greyscale and include alt text.'],
+  ['Editable Content', 'Keep tables and equations editable, not images. Number equations consecutively.'],
+  ['References', 'Cite in the text, include DOIs where available, and use Latin-alphabet titles.'],
+  ['Authors', 'Name one corresponding author with an email address. ORCID iDs are recommended.'],
+  ['Originality', 'Submit only original, unpublished work not under review elsewhere. Plagiarism, self-plagiarism and fabricated content are not accepted.'],
+  ['AI Use', 'Disclose any use of AI tools in writing.'],
+  ['Presentation', 'Accepted papers must be presented, and at least one author must register.'],
+] as const
+
+export const mobileGuidelines = [
+  ['File Format', 'If you use Word, save the file as .docx without macros. Do not submit .docm files.'],
+  ['Language', 'Papers must be written in English.'],
+  ['Paper Length', 'Full papers are 12–15 pages and short papers are 6–8 pages, including references.'],
+  ['Layout', 'Follow the template fonts and layout. Do not add page numbers or running heads.'],
+  ['Headings', 'Capitalize headings (title case). Number only the first two heading levels.'],
+  ['Figures and Tables', 'Number figures with captions below, and tables with captions above. Figures must remain clear in greyscale.'],
+  ['Editable Content', 'Keep tables and equations editable, not pasted as images.'],
+  ['Equations', 'Number displayed equations consecutively.'],
+  ['References', 'Cite references in the text, include DOIs where available, and write titles in the Latin alphabet.'],
+  ['Author Information', 'Indicate one corresponding author in the paper header, with a mandatory email address. ORCID iDs are strongly recommended.'],
+  ['Accessibility', 'Provide alternative text (alt text) for figures.'],
+  ['Originality', 'Submit only original, unpublished work that is not under review elsewhere.'],
+  ['Ethics', 'Plagiarism, self-plagiarism and fabricated content are not accepted. Any use of AI tools in writing must be disclosed.'],
+  ['Presentation and Registration', 'Accepted papers must be presented at the conference, and at least one author must register.'],
+] as const
