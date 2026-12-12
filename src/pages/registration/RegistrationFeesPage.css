@@ -17,3 +17,30 @@
 @media (max-width: 600px) {
   .registration-page__cta { min-height: 320px; }
 }
+@media (max-width: 1000px) {
+  .registration-page .author-milestones__list {
+    --axis-y: 108px;
+    min-height: 228px;
+    margin-top: 24px;
+    gap: 8px;
+  }
+  .registration-page .author-milestones__list::before { inset-inline: 0; }
+  .registration-page .author-milestones__item--highlighted::before { top: 46px; }
+  .registration-page .author-milestones__date {
+    top: 131px;
+    font-size: clamp(11px, 3.4vw, 18px);
+    line-height: 1.4;
+  }
+  .registration-page .author-milestones__item--highlighted .author-milestones__date { top: 64px; }
+  .registration-page .author-milestones__label {
+    font-size: clamp(10px, 2.8vw, 15px);
+    line-height: 1.5;
+    width: 100%;
+  }
+  .registration-page .author-milestones__stem { top: 54px; height: 34px; }
+  .registration-page .author-milestones__item--highlighted .author-milestones__stem { top: 128px; }
+  .registration-page .author-milestones__item--highlighted .author-milestones__label { top: 174px; }
+}
+@media (max-width: 700px) {
+  .registration-page__fees .registration-page__pay { width: 100%; }
+}

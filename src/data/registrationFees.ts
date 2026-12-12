@@ -32,7 +32,7 @@ export const registrationFees: RegistrationFee[] = [
 export const registrationMilestones: readonly AuthorMilestone[] = [
   { id: 'registration', start: dates.authorRegistrationDeadline, label: 'Camera Ready &\nRegistration' },
   { id: 'announcement', start: dates.programAnnouncement, month: 'long', label: 'Conference Program\nAnnouncement' },
-  { id: 'conference', start: dates.conferenceDay, month: 'long', label: 'Conference\nDate' },
+  { id: 'conference', start: dates.conferenceDay, end: dates.conferenceEndDay, month: 'long', label: 'Conference\nDate' },
 ]
 
 export const formatRegistrationAmount = (amount: number, currency: 'EGP' | 'USD') =>

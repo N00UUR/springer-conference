@@ -6,7 +6,20 @@ import "./SiteFooter.css";
 
 const fallbackIcons = { email: Mail, phone: Phone, location: MapPin };
 
-// Use the matching contact icon if its Figma artwork is available.
+const organizations = [
+  { title: "Sponsors", names: ["Utopia Marketing", "Ruijie Networks"] },
+  {
+    title: "Partners",
+    names: [
+      "Innovation and Entrepreneurship Sector – Damanhour University",
+      "Creativa Damanhour",
+      "GATEIN Technology & BEDO",
+      "Alexandria University",
+      "Matrouh University",
+    ],
+  },
+];
+
 const contactIcons = import.meta.glob<string>(
   "../../assets/icons/footer/*.svg",
   {
@@ -65,6 +78,15 @@ export default function SiteFooter() {
               </ul>
             </address>
           </div>
+
+          {organizations.map(({ title, names }) => (
+            <section key={title} className={`site-footer__${title.toLowerCase()}`}>
+              <h2>{title}</h2>
+              <ul>
+                {names.map(name => <li key={name}>{name}</li>)}
+              </ul>
+            </section>
+          ))}
         </div>
 
         <p className="site-footer__copyright">
