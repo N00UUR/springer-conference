@@ -1,4 +1,4 @@
-import { formatConferenceDate } from '../../../data/conferenceDates'
+import { conferenceDates, conferenceDateRange, formatConferenceDate } from '../../../data/conferenceDates'
 import { milestones } from '../../../data/conferenceMilestones'
 import './ImportantDatesSection.css'
 
@@ -14,7 +14,7 @@ export default function ImportantDatesSection() {
 
         <p className="dates-intro">
           Key procedural milestones for authors, reviewers, and attending delegates.
-          <br />
+          <br />{' '}
           Please ensure all submission materials adhere to the deadlines.
         </p>
 
@@ -23,7 +23,7 @@ export default function ImportantDatesSection() {
             <li key={iso}>
               <span>Phase {String(index + 1).padStart(2, '0')}</span>
               <h3>{title}</h3>
-              <time dateTime={iso}>{formatConferenceDate(iso, 'short')}</time>
+              <time dateTime={iso}>{iso === conferenceDates.conferenceDay ? conferenceDateRange : formatConferenceDate(iso, 'short')}</time>
               <p>{note}</p>
 
               {photo && (

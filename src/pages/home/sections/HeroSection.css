@@ -36,7 +36,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px clamp(12px, 2vw, 32px);
+  gap: 8px clamp(12px, 2.25vw, 32px);
 }
 
 .hero-badge,
@@ -47,6 +47,8 @@
 }
 
 .hero-badge {
+  min-height: 36px;
+  letter-spacing: -.54px;
   padding: 5px 10px;
   border-radius: 8px;
   background: var(--color-cream);
@@ -60,12 +62,13 @@
 
 .hero-badge img,
 .hero-deadline img {
+  flex: none;
   width: 20px;
   height: 20px;
 }
 
 .hero-countdown {
-  margin-top: clamp(8px, 1.5svh, 16px);
+  margin-top: 0;
   margin-bottom: clamp(24px, 4svh, 48px);
   padding: 24px;
   border-radius: 8px;
@@ -84,7 +87,6 @@
   font-size: 0.75rem;
   font-weight: 500;
   line-height: 1.25;
-  text-transform: uppercase;
 }
 
 .hero-countdown-grid {
@@ -126,6 +128,8 @@
 }
 
 @media (max-width: 640px) {
+  .hero-badge { font-size: 13px; }
+  .hero-countdown { padding: 14px; }
   .hero {
     flex: 1;
     align-content: space-around;
@@ -139,6 +143,7 @@
   .hero-description {
     font-size: 0.875rem;
     line-height: 1.45;
+
   }
 }
 

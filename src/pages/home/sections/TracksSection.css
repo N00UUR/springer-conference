@@ -58,3 +58,21 @@
 @media (min-width: 1024px) {
   .tracks-section--home { padding-block-end: 100px; }
 }
+
+.tracks-section--home .section-heading p {
+  font: 400 16px/30px var(--font-sans);
+  letter-spacing: -.54px;
+}
+.tracks-section--home .tracks-grid {
+  margin-top: clamp(24px, 4vw, 52px);
+  gap: 24px;
+}
+.tracks-section--home .track-card { padding: 20px 10px; min-height: 336px; }
+.tracks-section--home .track-card img { width: 61px; margin-bottom: 24px; }
+.tracks-section--home .track-card h3 { margin: 8px 0; font: 500 20px/30px var(--font-sans); }
+.tracks-section--home .track-card p { font: 400 16px/30px var(--font-sans); }
+
+@media (max-width: 600px) {
+  .tracks-section--home .track-card { min-height: auto; padding-inline: 16px; }
+  .tracks-section--home .tracks-grid { gap: 16px; }
+}

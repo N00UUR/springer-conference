@@ -14,7 +14,7 @@ export const registrationFees: RegistrationFee[] = [
   {
     id: 'publication',
     name: 'Publication Fee',
-    description: 'Includes presentation slot, proceedings processing, conference materials, and lunch/coffee catering.',
+    description: "Supports the organization of DICICDI 2027 and the publication of accepted papers. It covers the presenting author's participation in the conference program",
     amounts: { EGP: 3000, USD: 100 },
     detail: 'Fee associated with the publication arrangements for conference papers.',
     appliesTo: 'Applies per accepted paper',
@@ -22,7 +22,7 @@ export const registrationFees: RegistrationFee[] = [
   {
     id: 'participation',
     name: 'Participation Fee',
-    description: 'Full attendance access to all keynote sessions, workshops, networking sessions, and certificate of attendance.',
+    description: 'Full attendance access to 2 days sessions, conference materials & Program, Coffee breaks & Lunches, Poster & exhibition access and certificate of attendance.',
     amounts: { EGP: 2000, USD: 100 },
     detail: 'Fee for participating in DICICDI 2027 conference activities.',
     appliesTo: 'Applies per attendee',

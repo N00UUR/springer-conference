@@ -21,10 +21,7 @@ export default function PublicationSection() {
 
         <article className="publication-journal">
           <p>
-            Selected conference papers may be considered for publication in a
-            partner scientific journal, subject to the journal's editorial
-            policies and review requirements. Publication venues and
-            arrangements will be announced once confirmed.
+            Papers are submitted and reviewed through Microsoft CMT. Selected conference papers may then be considered for publication, subject to the editorial policies and review requirements of the publishing venue. Publication details will be announced.
           </p>
         </article>
 
