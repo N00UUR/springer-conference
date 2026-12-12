@@ -17,7 +17,7 @@ function formatRate(rates: FeeRate[], group: string, currency: 'EGP' | 'USD') {
 }
 
 function currentFees(rates: readonly FeeRate[]) {
-  return registrationFees.map(({ id, name, description, detail, appliesTo }) => {
+  return registrationFees.map(({ amounts, id, name, description, detail, appliesTo }) => {
     const category = rates.filter(rate => {
       const code = rate.fee_code?.trim().toLowerCase().replace(/[ _]fee$/, '')
       if (code === 'publication' || code === 'participation') return code === id
@@ -25,8 +25,8 @@ function currentFees(rates: readonly FeeRate[]) {
     })
     return {
       id, name, description, detail, appliesTo,
-      EGP: formatRate(category, 'EGYPTIAN', 'EGP'),
-      USD: formatRate(category, 'INTERNATIONAL', 'USD'),
+      EGP: formatRate(category, 'EGYPTIAN', 'EGP') ?? formatRegistrationAmount(amounts.EGP, 'EGP'),
+      USD: formatRate(category, 'INTERNATIONAL', 'USD') ?? formatRegistrationAmount(amounts.USD, 'USD'),
     }
   })
 }

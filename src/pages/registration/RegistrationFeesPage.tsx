@@ -27,8 +27,8 @@ export default function RegistrationFeesPage() {
             title="Registration Fees"
             description="Conference fees for Egyptian and international participants."
           />
-          <RegistrationFeesTable labelledBy="registration-fees-title" rates={rates} returnTo="fees" />
-          {rates.status !== 'guest' && <ActionLink {...payment} arrow className="registration-page__pay" />}
+          <RegistrationFeesTable labelledBy="registration-fees-title" rates={rates} />
+          <ActionLink {...payment} label="Pay Now" arrow className="registration-page__pay" />
         </section>
         <section className="registration-page__understanding" aria-labelledby="registration-understanding-title">
           <h2 className="authors-section-title" id="registration-understanding-title">Understanding the Fees</h2>
@@ -42,7 +42,7 @@ export default function RegistrationFeesPage() {
         title="Be Part of DICICDI 2027"
         description="Connect with researchers, exchange ideas, and contribute to the future of intelligent computing and digital innovation."
       >
-        <ActionLink {...payment} arrow className="registration-page__pay" />
+        <ActionLink {...payment} label="Pay Now" arrow className="registration-page__pay" />
       </CallToAction>
     </main>
   )

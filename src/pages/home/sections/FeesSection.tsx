@@ -13,7 +13,7 @@ export default function FeesSection() {
         title="Registration Fees"
         description="Conference fees for Egyptian and international participants."
       />
-      <RegistrationFeesTable labelledBy="fees-title" rates={rates} returnTo="home-fees" />
+      <RegistrationFeesTable labelledBy="fees-title" rates={rates} />
     </section>
   )
 }
