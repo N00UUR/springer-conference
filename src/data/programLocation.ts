@@ -2,7 +2,7 @@ import creativaLogo from '../assets/logos/creativa-damanhour.png'
 import { conferenceVenue } from './conferenceContacts'
 
 export const venueDetails = {
-  name: 'Creativa Damanhour', affiliation: 'Damanhour University, Egypt', logoUrl: creativaLogo,
+  name: conferenceVenue, affiliation: 'Damanhour University, Egypt', logoUrl: creativaLogo,
   mapUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(conferenceVenue)}`,
   activities: [
     { id: 'keynote', title: 'Keynote talks', detail: 'from academic and industry speakers' },
@@ -14,8 +14,8 @@ export const venueDetails = {
 } as const
 
 export const attendanceOptions = [
-  { id: 'in-person', title: 'In person', description: 'Be part of the conference at Creativa Damanhour, attend sessions on site, and meet researchers and industry professionals face to face.' },
-  { id: 'hybrid', title: 'Hybrid', description: 'Combine on-site and online attendance. Join selected sessions in person at Creativa Damanhour and follow or take part in others online.' },
+  { id: 'in-person', title: 'In person', description: 'Be part of the conference on site, attend sessions, and meet researchers and industry professionals face to face.' },
+  { id: 'hybrid', title: 'Hybrid', description: 'Combine on-site and online attendance. Join selected sessions in person and follow or take part in others online.' },
   { id: 'remote', title: 'Remote', description: 'Can’t travel? Join from anywhere and present in a live video meeting session with the evaluators.' },
 ] as const
 

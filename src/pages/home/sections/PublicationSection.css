@@ -38,7 +38,8 @@
 }
 
 .publication-journal p {
-  max-width: 1100px;
+  max-width: 1070px;
+  letter-spacing: -.54px;
 }
 
 .publication-notice {

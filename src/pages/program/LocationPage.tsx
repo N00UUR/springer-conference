@@ -13,7 +13,7 @@ import './LocationPage.css'
 export default function LocationPage() {
   const email = conferenceContacts.find(contact => contact.icon === 'email')?.href
   return (
-    <ProgramLayout title="Conference Location" description="Join us at Creativa Damanhour, Damanhour University, for a conference connecting researchers, students, and industry.">
+    <ProgramLayout title="Conference Location" description={`Join us at ${venueDetails.name}, for a conference connecting researchers, students, and industry.`}>
       <div className="page-container program-page__content location-page__content">
         <section className="location-page__overview" aria-label="Venue information">
           <article className="location-page__venue">

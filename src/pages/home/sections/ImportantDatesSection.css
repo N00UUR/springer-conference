@@ -1,6 +1,6 @@
 .important-dates {
   background: var(--color-timeline);
-  padding-block: clamp(24px, 3vw, 40px) clamp(48px, 7vw, 96px);
+  padding-block: clamp(24px, 3vw, 40px) 40px;
 }
 
 .important-dates h2 {
@@ -8,11 +8,11 @@
 }
 
 .dates-intro {
-  max-width: 840px;
+  max-width: 710px;
   margin-top: 12px;
   color: var(--color-muted);
   font-size: clamp(1rem, 1.5vw, 1.25rem);
-  line-height: 1.68;
+  line-height: 1.6;
 }
 
 .dates-timeline {
@@ -37,11 +37,11 @@
   display: grid;
   gap: clamp(6px, 1vw, 12px);
   padding-inline-start: calc(var(--dot) + 12px);
-  padding-bottom: clamp(40px, 7vw, 104px);
+  padding-bottom: clamp(36px, 7.25vw, 104px);
 }
 
 .dates-timeline li:has(img) {
-  padding-bottom: 32px;
+  padding-bottom: 36px;
 }
 
 .dates-timeline li::before {
@@ -56,17 +56,18 @@
 }
 
 .dates-timeline span {
-  line-height: 1.8;
+  line-height: 30px;
 }
 
 .dates-timeline h3 {
-  font: 700 clamp(1.125rem, 1.6vw, 1.25rem) / 1.45 var(--font-sans);
+  font: 700 clamp(1.125rem, 1.6vw, 1.25rem) / 30px var(--font-sans);
 }
 
 .dates-timeline time {
   color: var(--color-gold);
   font-size: clamp(1.25rem, 2vw, 1.5rem);
   font-weight: 600;
+  line-height: 31px;
 }
 
 .dates-timeline p {
@@ -80,6 +81,15 @@
   height: auto;
   aspect-ratio: 567 / 350;
   object-fit: cover;
-  margin-top: clamp(12px, 2vw, 28px);
+  margin-top: clamp(10px, 1.7vw, 24px);
   border-radius: 8px;
+}
+
+.dates-timeline li:last-child { padding-bottom: 0; }
+
+@media (max-width: 740px) {
+  .dates-timeline li { padding-bottom: 36px; }
+  .dates-timeline span { font-size: 14px; line-height: 22px; }
+  .dates-timeline h3, .dates-timeline time { line-height: 26px; }
+  .dates-intro br { display: none; }
 }

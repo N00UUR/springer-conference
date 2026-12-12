@@ -30,6 +30,9 @@ html:has(.conference-home) {
     justify-content: flex-start;
   }
 
+}
+
+@media (max-width: 768px) {
   html:has(.conference-home) {
     scroll-snap-type: y proximity;
   }
@@ -39,4 +42,108 @@ html:has(.conference-home) {
   html:has(.conference-home) {
     scroll-snap-type: none;
   }
+}
+
+@media (max-width: 768px) {
+
+  .conference-home {
+    --conference-banner-gradient: linear-gradient(92deg, var(--color-navy) 20%, var(--color-light-gold));
+  }
+
+  .conference-home :is(.tracks-section, .publication-section, .program-section) {
+    --page-gutter: 16px;
+  }
+
+  .conference-home .tracks-section {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    padding-block: 32px;
+  }
+
+  .conference-home .program-section { padding-block: 32px; }
+
+  .conference-home :is(.tracks-heading, .program-heading) h2 {
+    font: 700 20px/27px var(--font-display);
+    color: var(--color-ink);
+  }
+
+  .conference-home :is(.tracks-heading, .program-heading) p {
+    max-width: 315px;
+    margin: 8px auto 0;
+    text-align: left;
+    font: 400 12px/18px var(--font-sans);
+    letter-spacing: normal;
+    color: var(--color-muted);
+  }
+
+  .conference-home :is(.tracks-grid, .program-grid) {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(100%, 412px);
+    gap: 16px;
+    margin-top: 24px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .conference-home :is(.tracks-grid, .program-grid)::-webkit-scrollbar { display: none; }
+
+  .conference-home :is(.tracks-grid, .program-grid) > li {
+    scroll-snap-align: start;
+    color: var(--color-ink);
+    padding: 20px 10px;
+    min-height: 246px;
+  }
+
+  .conference-home .tracks-grid > li { min-height: 336px; }
+  .conference-home .program-card h3 { font: 500 16px/30px var(--font-sans); }
+  .conference-home .program-card p {
+    font: 400 12px/18px var(--font-sans);
+    letter-spacing: normal;
+  }
+
+  .conference-home .tracks-details-link .action-link,
+  .conference-home .publication-committee { width: 100%; }
+
+  .conference-home .publication-section {
+    padding-block: 12px 38px;
+    --publication-space: 24px;
+  }
+
+  .conference-home .publication-section h2 {
+    font: 700 20px/27px var(--font-display);
+    margin-top: 16px;
+  }
+
+  .conference-home .publication-journal p {
+    font: 400 12px/18px var(--font-sans);
+    letter-spacing: normal;
+  }
+
+  .conference-home .conference-cta {
+    padding: 65px 16px;
+  }
+
+  .conference-home .conference-cta h2 {
+    max-width: 348px;
+    font: 700 32px/39px var(--font-sans);
+    letter-spacing: normal;
+  }
+
+  .conference-home .conference-cta p {
+    margin: 24px auto;
+    max-width: 355px;
+    font: 400 12px/18px var(--font-sans);
+    letter-spacing: normal;
+  }
+
+  .conference-home .paper-actions--banner {
+    gap: 16px;
+    max-width: 355px;
+    margin-inline: auto;
+  }
+
+  .conference-home .paper-actions--banner .action-link { width: 100%; }
 }

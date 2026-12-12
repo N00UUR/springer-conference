@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import SiteHeader from '../layout/SiteHeader'
-import { conferenceDates, formatConferenceDate } from '../../data/conferenceDates'
+import { conferenceDateRange } from '../../data/conferenceDates'
 import PaymentStepper from './PaymentStepper'
 import './PaymentLayout.css'
 
@@ -14,7 +14,7 @@ export default function PaymentLayout({ step, title, description, children, stat
     </div>
     <div className={`page-container payment-main${statusOnly ? ' payment-main--status' : ''}`}>
       {!statusOnly && <header className="payment-title">
-        <p className="payment-title__date">DICICDI 2027 • {formatConferenceDate(conferenceDates.conferenceDay).toUpperCase()}</p>
+        <p className="payment-title__date">DICICDI 2027 • {conferenceDateRange.toUpperCase()}</p>
         <h1>{title}</h1>
         <p className="payment-title__description">{description}</p>
       </header>}
