@@ -68,7 +68,7 @@ export const headerNavigation: readonly NavigationGroup[] = [
 ]
 
 export const footerNavigation: readonly NavigationGroup[] = [
-  { title: 'ABOUT', links: [about, scientificCommittee, partners] },
+  { title: 'ABOUT', links: [about, { label: 'Committee', href: scientificCommittee.href }, partners] },
   { title: 'Author Information', links: [{ label: 'Call For Papers', href: submissionGuidelinesLink }, evaluationProcess] },
   { title: 'Program', links: programLinks },
 ]
