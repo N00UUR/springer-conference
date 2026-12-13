@@ -4,6 +4,7 @@
 .committee-page__intro p { margin-top: 16px; font-size: 20px; }
 .committee-page__sections { display: grid; gap: clamp(40px, 4vw, 56px); }
 @media (max-width: 760px) {
-  .committee-page__intro { padding-block: 56px 48px; }
-  .committee-page__intro p { font-size: 16px; line-height: 26px; }
+  .committee-page__sections { gap: 28px; }
+  .committee-page__intro { padding-block: 32px 28px; }
+  .committee-page__intro p { font-size: 12px; line-height: 18px; }
 }

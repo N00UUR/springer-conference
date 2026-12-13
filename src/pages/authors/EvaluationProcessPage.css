@@ -7,9 +7,7 @@
 .evaluation-page__stages .authors-page__number { align-self: center; min-height: 84px; display: grid; place-items: center; font: 700 48px/1 var(--font-display); }
 .evaluation-page__stages h3 { text-align: center; }
 .evaluation-page__stages p { width: 100%; max-width: 271px; margin-inline: auto; }
-.evaluation-page__blind li { min-height: 262px; padding: 24px 12px; gap: 16px; }
-.evaluation-page__icon { display: grid; place-items: center; width: 70px; height: 70px; flex: none; }
-.evaluation-page__icon img { width: 50px; height: 50px; object-fit: contain; }
+.evaluation-page__blind li { padding: 24px 12px; }
 .evaluation-page__blind-copy { display: grid; gap: 8px; }
 .evaluation-page__reviewers { text-align: center; }
 .evaluation-page__reviewers .authors-section-title { min-height: 43px; justify-content: center; }
@@ -28,3 +26,14 @@
 .evaluation-page__cta a:focus-visible { outline-color: white; }
 @media (max-width: 900px) { .evaluation-page__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .evaluation-page__grid { grid-template-columns: 1fr; } .evaluation-page__grid li { min-height: auto; padding: 24px; } .evaluation-page__cta { min-height: 320px; } }
+
+#single-blind-title { font-size: 32px; }
+@media (max-width: 900px) {
+  .evaluation-page__blind { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  #single-blind-title { font-size: 20px; min-height: auto; }
+  .evaluation-page__blind li { padding: 20px 12px; }
+  .evaluation-page__blind h3 { font-size: 16px; }
+  .evaluation-page__blind p { font-size: 12px; line-height: 18px; letter-spacing: normal; }
+}

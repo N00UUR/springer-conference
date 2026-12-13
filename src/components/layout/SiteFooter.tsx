@@ -6,20 +6,6 @@ import "./SiteFooter.css";
 
 const fallbackIcons = { email: Mail, phone: Phone, location: MapPin };
 
-const organizations = [
-  { title: "Sponsors", names: ["Utopia Marketing", "Ruijie Networks"] },
-  {
-    title: "Partners",
-    names: [
-      "Innovation and Entrepreneurship Sector – Damanhour University",
-      "Creativa Damanhour",
-      "GATEIN Technology & BEDO",
-      "Alexandria University",
-      "Matrouh University",
-    ],
-  },
-];
-
 const contactIcons = import.meta.glob<string>(
   "../../assets/icons/footer/*.svg",
   {
@@ -37,7 +23,7 @@ export default function SiteFooter() {
           <div className="site-footer__brand">
             <ConferenceLogo />
             <p>
-              The First Damanhour International Conference on Intelligent
+              1’st Damanhour International Conference on Intelligent
               Computing and Digital Innovation. Organized with scholarly rigor
               by the Faculty of Computers and Information, Damanhour University.
             </p>
@@ -78,15 +64,6 @@ export default function SiteFooter() {
               </ul>
             </address>
           </div>
-
-          {organizations.map(({ title, names }) => (
-            <section key={title} className={`site-footer__${title.toLowerCase()}`}>
-              <h2>{title}</h2>
-              <ul>
-                {names.map(name => <li key={name}>{name}</li>)}
-              </ul>
-            </section>
-          ))}
         </div>
 
         <p className="site-footer__copyright">

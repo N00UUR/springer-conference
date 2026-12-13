@@ -54,6 +54,8 @@ export default function App() {
       returnToFees.current = false
       const section = hash === '#/registration-fees' ? 'registration-fees-title' : 'registration-fees'
       document.getElementById(section)?.scrollIntoView({ behavior: 'instant' })
+    } else if (hash === '#our-partners') {
+      document.getElementById('our-partners')?.scrollIntoView({ behavior: 'instant' })
     } else if (hash.startsWith('#/') || !hash) {
       window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     } else if (hash.startsWith('#')) {

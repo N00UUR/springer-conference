@@ -1,7 +1,6 @@
 import { CloudUpload } from 'lucide-react'
 import ProgramHeader from '../../components/program/ProgramHeader'
-import { desktopGuidelines, mobileGuidelines } from '../../data/submissionGuidelines'
-import checkIcon from '../../assets/icons/authors/paper-check.svg'
+import PaperRequirements from '../../components/authors/PaperRequirements'
 import noticeIcon from '../../assets/icons/publication/important-notice.svg'
 import ActionLink from '../../components/ui/ActionLink'
 import SectionHeading from '../../components/ui/SectionHeading'
@@ -41,16 +40,7 @@ export default function SubmitPaperPage() {
       <section className="submit-paper-page__guidelines" aria-labelledby="submit-guidelines-title">
         <div className="page-container submit-paper-page__guidelines-inner">
           <SectionHeading titleId="submit-guidelines-title" title="Paper Guidelines" description="Papers must follow the official conference template. Use the Word or LaTeX template available on the Submission page." />
-          {Object.entries({ desktop: desktopGuidelines, mobile: mobileGuidelines }).map(([layout, items]) => (
-            <ul key={layout} className={`submission-list submission-list--${layout}`}>
-              {items.map(([label, text]) => (
-                <li key={label}>
-                  <img src={checkIcon} alt="" width={24} height={24} />
-                  <span><strong>{label}:</strong> {text}</span>
-                </li>
-              ))}
-            </ul>
-          ))}
+          <PaperRequirements />
           <aside className="submission-notice">
             <h3><img src={noticeIcon} alt="" width={24} height={24} />Microsoft CMT Acknowledgment</h3>
             <p>The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>

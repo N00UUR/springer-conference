@@ -1,3 +1,4 @@
+import PartnersSection from './sections/PartnersSection'
 import SiteHeader from '../../components/layout/SiteHeader'
 import HeroSection from './sections/HeroSection'
 import AboutSection from './sections/AboutSection'
@@ -27,6 +28,7 @@ export default function HomePage() {
       <PublicationSection />
       <ProgramSection />
       <FeesSection />
+      <PartnersSection />
       <CallToActionSection />
     </main>
   )

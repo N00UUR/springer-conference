@@ -6,11 +6,13 @@ import ActionLink from '../ui/ActionLink'
 import './MemberCard.css'
 
 type MemberCardProps = Readonly<{
+  showBiography: boolean
+  showProfile: boolean
   member: CommitteeMember
   groupCommitteeName?: string
 }>
 
-export default function MemberCard({ member, groupCommitteeName }: MemberCardProps) {
+export default function MemberCard({ member, groupCommitteeName, showBiography, showProfile }: MemberCardProps) {
   const affiliation = member.affiliation?.replace(/[.,\s]+$/, '')
   const showCountry = member.country && !affiliation?.toLowerCase().endsWith(member.country.toLowerCase())
   const institution = [affiliation, showCountry ? member.country : undefined].filter(Boolean).join(', ')
@@ -23,15 +25,6 @@ export default function MemberCard({ member, groupCommitteeName }: MemberCardPro
     ? firstName.charAt(0) + lastName.charAt(0)
     : firstName.slice(0, 2)).toUpperCase()
   const profile = preferredAcademicProfile(member.profiles)
-  let biography = member.biography
-  if (groupCommitteeName && biography) {
-    const membership = `Member of the ${groupCommitteeName} of DICICDI 2027.`
-    const membershipSuffix = ` and serves on the ${groupCommitteeName}.`
-    if (biography === membership) biography = undefined
-    else if (biography.endsWith(membershipSuffix)) {
-      biography = biography.slice(0, -membershipSuffix.length) + '.'
-    }
-  }
 
   return (
     <article className="member-card">
@@ -53,11 +46,11 @@ export default function MemberCard({ member, groupCommitteeName }: MemberCardPro
           {member.qualification && <p className="member-card__affiliation">{member.qualification}</p>}
         </div>
       </div>
-      {biography && <p className="member-card__bio">{biography}</p>}
-      {member.fullBiography && (
+      {showBiography && member.biography && <p className="member-card__bio">{member.biography}</p>}
+      {showBiography && member.fullBiography && (
         <MemberBiography name={member.name} text={member.fullBiography} />
       )}
-      {profile && (
+      {showProfile && profile && (
         <div className="member-card__profiles">
           <ActionLink
             label={`View ${profile.label} Profile`}

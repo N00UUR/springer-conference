@@ -13,31 +13,36 @@
   list-style: none;
 }
 .committee-section__grid > li { display: grid; min-width: 0; }
-.committee-section--leadership .committee-section__grid { align-items: start; }
-.committee-section--grid .member-card__profiles { margin-top: auto; }
-@media (max-width: 1000px) { .committee-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 620px) { .committee-section__grid { grid-template-columns: minmax(0, 1fr); } }
-
 @media (min-width: 621px) {
   .committee-section--leadership .committee-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-
-/* Each row takes the height of its longest card. Content can grow at larger text sizes. */
-.committee-section--grid .committee-section__grid > li { container-type: inline-size; }
-.committee-section--grid .member-card { min-block-size: min(80cqw, 20rem); }
-@media (min-width: 621px) {
-  .committee-page__sections {
-    width: min(100%, 62rem);
-    margin-inline: auto;
-  }
+@media (max-width: 1000px) {
+  .committee-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 }
 @media (max-width: 620px) {
-  .committee-section--grid .committee-section__grid { width: min(100%, 22rem); margin-inline: auto; }
-  .committee-section--grid .member-card { min-block-size: auto; }
+  .committee-section__grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .committee-section .committee-section__heading h2 { font-size: 20px; }
+  .committee-section .committee-section__heading p,
+  .committee-section .committee-section__description { font: 400 12px/18px var(--font-sans); margin-top: 6px; letter-spacing: normal; }
+  .committee-section__group-title { font-size: 16px; line-height: 22px; }
 }
 
 .committee-section__description {
   margin: -4px 0 0;
   color: var(--color-muted);
   font: 400 14px/1.5 var(--font-sans);
+}
+
+.committee-section__group-title span { color: var(--color-gold); font: 600 1.35em/1 var(--font-display); }
+[aria-labelledby="committee-organizing"] {
+  .committee-section__grid { gap: 10px; }
+  .committee-section__group { gap: 10px; }
+  .member-card { padding: 10px; }
+  .member-card__name { font-size: 14px; }
+  .member-card__avatar { width: 46px; height: 46px; }
+  @media (max-width: 620px) {
+    .member-card { padding: 8px; }
+    .member-card__avatar { width: 36px; height: 36px; }
+    .member-card__name { font-size: 13px; }
+  }
 }

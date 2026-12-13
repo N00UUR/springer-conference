@@ -32,34 +32,22 @@ export function formatMilestoneDate({ start, end, month = 'short' }: AuthorMiles
   return `${start.slice(0, 4) === end.slice(0, 4) ? startLabel.replace(/ \d{4}$/, '') : startLabel} – ${formatConferenceDate(end, 'short')}`
 }
 
-export const submissionDescription = `Everything you need to prepare and submit your paper to DICICDI 2027. We welcome original research in any of our eight scientific tracks. Submissions are open until ${formatConferenceDate(dates.submissionDeadline)}.`
-export const evaluationDescription = 'How your paper is evaluated. Every submission goes through a structured double-blind peer review before a decision is made.'
+export const submissionDescription = `DICDI 2027 welcomes original and unpublished research on Artificial Intelligence, Machine Learning, Data Science, Cybersecurity, Blockchain, Cloud Computing, the Internet of Things, Networks and Communications, Software Engineering, Medical Informatics, Digital Transformation, and Emerging and Educational Technologies. Submission deadline: ${formatConferenceDate(dates.submissionDeadline)}.`
+export const evaluationDescription = 'How your paper is evaluated. Every submission goes through a structured single-blind peer review before a decision is made.'
 
-export const paperRequirements = [
-  'Use the official conference template in Word or LaTeX.',
-  'Save Word files as .docx without macros.',
-  'Full papers must be written in English.',
-  'Paper length: 8 pages or more including references (at least 60% of accepted papers must meet this length).',
-  'Follow the template fonts and formatting, and do not add page numbers.',
-  'Use title case for headings, and number only the first two heading levels.',
-  'Number figures with the caption below and tables with the caption above. Keep tables and equations editable.',
-  'Cite references in the text and include DOIs where available.',
-  'Indicate one corresponding author with an email address. ORCID iDs are recommended.',
-  'Provide alternative text for figures.',
-  'Submit original work that is not under review elsewhere.',
-  'Initial submissions must be anonymized (no author names) for double-blind review. Camera-ready papers include full author details and source files.',
-  'Accepted papers must be presented at the conference, and at least one author must register.',
+export const submissionSteps = [
+  ['Download Template', 'Download the official Word or LaTeX template.'],
+  ['Format Manuscript', 'Format your manuscript according to the template and guidelines.'],
+  ['Submit Paper', 'Create a Microsoft CMT account and submit your paper as a PDF.'],
+  ['Follow Reviews', 'Follow the reviews and the decision in CMT.'],
+  ['Upload Camera-Ready', 'If accepted, upload the final camera-ready PDF and source files in CMT.'],
+  ['Register and Present', 'Register for the conference and present your work at DICDI 2027.'],
 ] as const
 
-export type SubmissionStep = Readonly<{ id: string; text: string; emphasis?: string; suffix?: string }>
-export const submissionSteps: readonly SubmissionStep[] = [
-  { id: 'template', text: 'Download the conference template.' },
-  { id: 'format', text: 'Format your manuscript according to the instructions.' },
-  { id: 'submit', text: 'Create a Microsoft CMT account and submit an anonymized PDF by ', emphasis: formatConferenceDate(dates.submissionDeadline), suffix: '.' },
-  { id: 'reviews', text: 'Follow the reviews and the decision in CMT (decisions on ', emphasis: formatConferenceDate(dates.decisionNotification), suffix: ').' },
-  { id: 'camera-ready', text: 'If accepted, upload the camera-ready PDF and source files by ', emphasis: formatConferenceDate(dates.authorRegistrationDeadline), suffix: '.' },
-  { id: 'present', text: 'Register and present your work on ', emphasis: conferenceDateRange, suffix: '.' },
-]
+export const reviewCriteria = [
+  'Originality and novelty', 'Technical quality', 'Scientific contribution',
+  'Relevance to conference topics', 'Clarity of presentation',
+] as const
 
 export const evaluationStages = [
   { id: 'screening', title: 'Initial screening', description: 'Scope, formatting, originality, integrity, ethics, and anonymization.' },
@@ -69,9 +57,9 @@ export const evaluationStages = [
   { id: 'decision', title: 'Decisions and revisions', description: 'Decision with feedback, then revisions checked.' },
 ] as const
 
-export const doubleBlindCriteria = [
-  { id: 'reviewers', title: 'Reviewers do not see author names', description: 'Papers are evaluated on their content alone.' },
-  { id: 'authors', title: 'Authors do not see reviewer names', description: 'Reviewers give honest, independent feedback.' },
+export const singleBlindCriteria = [
+  { id: 'reviewers', title: 'Reviewers see author names', description: 'Reviewers know who wrote each paper. This keeps the review transparent and helps them judge the work in the context of the authors’ research.' },
+  { id: 'authors', title: 'Authors see reviewer names', description: 'Authors know who reviewed their paper. This makes reviewers accountable and encourages respectful feedback.' },
   { id: 'anonymize', title: 'Anonymize your paper', description: 'Remove author names, affiliations, and identifying details. Add them in the camera-ready version after acceptance.' },
 ] as const
 

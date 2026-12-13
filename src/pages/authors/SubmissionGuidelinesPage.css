@@ -1,10 +1,57 @@
-.submission-guidelines__steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 20px; }
-.submission-guidelines__steps li { display: flex; align-items: flex-start; gap: 12px; font: 400 clamp(16px, 1.5vw, 20px)/30px var(--font-sans); letter-spacing: -.54px; }
+.authors-page:has(.call-papers) .section-heading { max-width: 1279px; }
+.call-papers { width: min(1344px, calc(100% - clamp(32px, 6.67vw, 96px))); padding-bottom: 0; grid-template-columns: minmax(0,1fr); }
+.call-papers .authors-section-intro { margin-top: 8px; }
+.call-papers .submission-list { max-width: 1150px; margin-bottom: 0; }
 .submission-guidelines__submit { margin-top: 32px; min-width: min(193px, 100%); }
-.submission-guidelines__steps { gap: 32px; margin-top: 40px; }
-.submission-guidelines__steps .authors-page__number { min-width: 64px; flex: none; }
-.submission-guidelines__steps li { align-items: center; }
-@media (max-width: 600px) { .submission-guidelines__steps { gap: 20px; } .submission-guidelines__steps li { align-items: flex-start; } .submission-guidelines__steps .authors-page__number { min-width: 48px; font-size: 26px; } }
+.submission-guidelines__steps { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 26px; }
+.submission-guidelines__steps li { display: grid; grid-template-columns: 78px 1fr; align-items: center; font: 400 20px/30px var(--font-sans); letter-spacing: -.54px; }
+.submission-guidelines__steps .authors-page__number { font-size: 40px; }
+.paper-policies { display: grid; grid-template-columns: 632fr 688fr; gap: 24px; font: 400 16px/30px var(--font-sans); letter-spacing: -.54px; }
+.paper-policies img { flex: none; }
+.paper-policies h3, .paper-publication .authors-section-intro { display: flex; align-items: center; gap: 12px; }
+.paper-policies h3 { margin: 0 0 12px; font: 500 20px/30px var(--font-sans); }
+.paper-review { display: grid; align-content: start; gap: 48px; }
+.paper-review ul { display: flex; flex-wrap: wrap; gap: 24px 16px; margin: 0; padding: 0; }
+.paper-review li { display: flex; align-items: center; gap: 6px; padding: 6px 12px; min-height: 48px; background: white; border-radius: 8px; font: 500 14px/20px var(--font-sans); }
+.paper-review li:nth-child(-n+3) { flex: 1 0 auto; }
+.paper-review li:nth-child(n+4) { width: min(100%, 250px); }
+.paper-review aside, .paper-camera { padding: 20px 12px; border-radius: 8px; }
+.paper-review aside { background: #fff9e7; border-left: 4px solid var(--color-gold); }
+.paper-review aside p { margin: 0; color: #494949; font-size: 14px; line-height: 24px; }
+.paper-review a, .paper-camera strong { font-weight: 500; color: var(--color-ink); overflow-wrap: anywhere; }
+.paper-publication { background: white; padding: 32px 24px; border-radius: 8px; }
+.paper-camera { background: #efe3cd; margin: 40px 0 16px; }
+.paper-camera p { margin: 0; }
+.paper-publication small { display: block; color: #494949; font: 400 12px/18px var(--font-sans); letter-spacing: normal; }
 
-/* The shared footer already supplies the bottom gap on this page. */
-.authors-page__content:has(.submission-guidelines__steps) { padding-block-end: 0; }
+@media (max-width: 1000px) {
+  .paper-policies { grid-template-columns: 100%; gap: 32px; }
+  .paper-review { gap: 24px; }
+}
+@media (max-width: 640px) {
+  .authors-page:has(.call-papers) .section-heading h1 { font-size: 32px; }
+  .authors-page:has(.call-papers) .section-heading p, .call-papers .authors-section-intro,
+  .submission-guidelines__steps li, .paper-policies, .paper-review aside p {
+    font-size: 12px; line-height: 18px; letter-spacing: normal;
+  }
+  .call-papers { width: calc(100% - 32px); gap: 32px; padding-top: 32px; }
+  .call-papers .authors-section-title { font-size: 20px; min-height: 26px; }
+  .submission-guidelines__submit { margin-top: 24px; }
+  .submission-guidelines__steps { gap: 18px; }
+  .submission-guidelines__steps li { grid-template-columns: 66px 1fr; }
+  .submission-guidelines__steps strong { letter-spacing: -.54px; }
+  .submission-guidelines__steps .authors-page__number { font-size: 32px; }
+  .paper-review ul { gap: 12px; }
+  .paper-review li:nth-child(n) { flex: none; width: auto; min-height: 36px; font-size: 12px; letter-spacing: -.54px; }
+  .paper-policies h3 { font-size: 16px; line-height: 24px; }
+  .paper-publication { padding: 24px 12px; }
+  .paper-camera { margin-top: 24px; }
+  .call-papers .author-milestones__list { --axis-y: 104px; min-height: 220px; margin-top: 24px; }
+  .call-papers .author-milestones__date { top: 130px; font: 400 clamp(10px,3.5vw,14px)/20px var(--font-sans); }
+  .call-papers .author-milestones__label { font-size: clamp(9px,2.8vw,12px); line-height: 14px; letter-spacing: -.3px; }
+  .call-papers .author-milestones__stem { top: 38px; height: 44px; }
+  .call-papers .author-milestones__item--highlighted::before { top: 42px; }
+  .call-papers .author-milestones__item--highlighted .author-milestones__date { top: 60px; }
+  .call-papers .author-milestones__item--highlighted .author-milestones__stem { top: 126px; }
+  .call-papers .author-milestones__item--highlighted .author-milestones__label { top: 182px; }
+}
