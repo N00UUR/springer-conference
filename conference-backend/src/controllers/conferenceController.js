@@ -1,108 +1,202 @@
 
-const conferences = [
-    {
-        id: 1,
-        name: 'International Conference on AI',
-        location: 'Alexandria',
-        year: 2027,
-        cmtSubmissionLink: null
-    },
-    {
-        id: 2,
-        name: 'Computer Science Conference',
-        location: 'Cairo',
-        year: 2027,
-        cmtSubmissionLink: null
-    }
-];
+const db = require('../config/db');
+
+const getValidId = (id) => {
+    const parsedId = Number(id);
+
+    return Number.isInteger(parsedId) && parsedId > 0
+        ? parsedId
+        : null;
+};
 
 // GET all conferences
-const getAllConferences = (req, res) => {
-    res.json(conferences);
+const getAllConferences = async (req, res, next) => {
+    try {
+        const [conferences] = await db.query(`
+            SELECT
+                conference_id AS id,
+                name,
+                location,
+                year,
+                cmt_submission_link AS cmtSubmissionLink
+            FROM CONFERENCE
+            ORDER BY conference_id
+        `);
+
+        return res.status(200).json({
+            success: true,
+            conferences
+        });
+    } catch (error) {
+        next(error);
+    }
 };
 
 // GET conference by ID
-const getConferenceById = (req, res) => {
-    const id = Number(req.params.id);
+const getConferenceById = async (req, res, next) => {
+    try {
+        const id = getValidId(req.params.id);
 
-    const conference = conferences.find(c => c.id === id);
+        if (!id) {
+            return res.status(400).json({
+                success: false,
+                message: 'Invalid conference ID'
+            });
+        }
 
-    if (!conference) {
-        return res.status(404).json({
-            message: 'Conference not found'
+        const [rows] = await db.query(`
+            SELECT
+                conference_id AS id,
+                name,
+                location,
+                year,
+                cmt_submission_link AS cmtSubmissionLink
+            FROM CONFERENCE
+            WHERE conference_id = ?
+        `, [id]);
+
+        if (rows.length === 0) {
+            return res.status(404).json({
+                success: false,
+                message: 'Conference not found'
+            });
+        }
+
+        return res.status(200).json({
+            success: true,
+            conference: rows[0]
         });
+    } catch (error) {
+        next(error);
     }
-
-    res.json(conference);
 };
 
 // POST - Create conference
-const createConference = (req, res) => {
-    const { name, location, year, cmtSubmissionLink } = req.body;
+const createConference = async (req, res, next) => {
+    try {
+        const { name, location, year, cmtSubmissionLink } = req.body;
 
-    const newConference = {
-        id: conferences.length
-            ? Math.max(...conferences.map(c => c.id)) + 1
-            : 1,
-        name: name.trim(),
-        location: location.trim(),
-        year: Number(year),
-        cmtSubmissionLink: cmtSubmissionLink || null
-    };
+        const [result] = await db.query(`
+            INSERT INTO CONFERENCE
+                (name, location, year, cmt_submission_link)
+            VALUES (?, ?, ?, ?)
+        `, [
+            name,
+            location,
+            year,
+            cmtSubmissionLink || null
+        ]);
 
-    conferences.push(newConference);
+        const [rows] = await db.query(`
+            SELECT
+                conference_id AS id,
+                name,
+                location,
+                year,
+                cmt_submission_link AS cmtSubmissionLink
+            FROM CONFERENCE
+            WHERE conference_id = ?
+        `, [result.insertId]);
 
-    res.status(201).json({
-        message: 'Conference created successfully',
-        conference: newConference
-    });
+        return res.status(201).json({
+            success: true,
+            message: 'Conference created successfully',
+            conference: rows[0]
+        });
+    } catch (error) {
+        next(error);
+    }
 };
 
 // PUT - Update conference
-const updateConference = (req, res) => {
-    const id = Number(req.params.id);
+const updateConference = async (req, res, next) => {
+    try {
+        const id = getValidId(req.params.id);
 
-    const conference = conferences.find(c => c.id === id);
+        if (!id) {
+            return res.status(400).json({
+                success: false,
+                message: 'Invalid conference ID'
+            });
+        }
 
-    if (!conference) {
-        return res.status(404).json({
-            message: 'Conference not found'
+        const { name, location, year, cmtSubmissionLink } = req.body;
+
+        const [result] = await db.query(`
+            UPDATE CONFERENCE
+            SET
+                name = ?,
+                location = ?,
+                year = ?,
+                cmt_submission_link = ?
+            WHERE conference_id = ?
+        `, [
+            name,
+            location,
+            year,
+            cmtSubmissionLink || null,
+            id
+        ]);
+
+        const [rows] = await db.query(`
+            SELECT
+                conference_id AS id,
+                name,
+                location,
+                year,
+                cmt_submission_link AS cmtSubmissionLink
+            FROM CONFERENCE
+            WHERE conference_id = ?
+        `, [id]);
+
+        if (rows.length === 0) {
+            return res.status(404).json({
+                success: false,
+                message: 'Conference not found'
+            });
+        }
+
+        return res.status(200).json({
+            success: true,
+            message: 'Conference updated successfully',
+            conference: rows[0]
         });
+    } catch (error) {
+        next(error);
     }
-
-    const { name, location, year, cmtSubmissionLink } = req.body;
-
-    conference.name = name.trim();
-    conference.location = location.trim();
-    conference.year = Number(year);
-
-    if (cmtSubmissionLink !== undefined) {
-        conference.cmtSubmissionLink = cmtSubmissionLink || null;
-    }
-
-    res.json({
-        message: 'Conference updated successfully',
-        conference
-    });
 };
 
 // DELETE - Delete conference
-const deleteConference = (req, res) => {
-    const id = Number(req.params.id);
+const deleteConference = async (req, res, next) => {
+    try {
+        const id = getValidId(req.params.id);
 
-    const index = conferences.findIndex(c => c.id === id);
+        if (!id) {
+            return res.status(400).json({
+                success: false,
+                message: 'Invalid conference ID'
+            });
+        }
 
-    if (index === -1) {
-        return res.status(404).json({
-            message: 'Conference not found'
+        const [result] = await db.query(`
+            DELETE FROM CONFERENCE
+            WHERE conference_id = ?
+        `, [id]);
+
+        if (result.affectedRows === 0) {
+            return res.status(404).json({
+                success: false,
+                message: 'Conference not found'
+            });
+        }
+
+        return res.status(200).json({
+            success: true,
+            message: 'Conference deleted successfully'
         });
+    } catch (error) {
+        next(error);
     }
-
-    conferences.splice(index, 1);
-
-    res.json({
-        message: 'Conference deleted successfully'
-    });
 };
 
 module.exports = {
@@ -112,4 +206,3 @@ module.exports = {
     updateConference,
     deleteConference
 };
-

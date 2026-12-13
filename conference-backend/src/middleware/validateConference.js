@@ -2,31 +2,39 @@
 const validateConference = (req, res, next) => {
     const { name, location, year, cmtSubmissionLink } = req.body;
 
-    // Check required fields
-    if (!name || !location || year === undefined || year === null || year === '') {
+    if (
+        !name ||
+        !location ||
+        year === undefined ||
+        year === null ||
+        year === ''
+    ) {
         return res.status(400).json({
+            success: false,
             message: 'Name, location and year are required'
         });
     }
 
-    // Check data types
     if (
         typeof name !== 'string' ||
         typeof location !== 'string'
     ) {
         return res.status(400).json({
+            success: false,
             message: 'Name and location must be strings'
         });
     }
 
-    // Check empty strings
-    if (!name.trim() || !location.trim()) {
+    const trimmedName = name.trim();
+    const trimmedLocation = location.trim();
+
+    if (!trimmedName || !trimmedLocation) {
         return res.status(400).json({
+            success: false,
             message: 'Name and location cannot be empty'
         });
     }
 
-    // Check year
     const yearNumber = Number(year);
 
     if (
@@ -35,11 +43,13 @@ const validateConference = (req, res, next) => {
         yearNumber > 2100
     ) {
         return res.status(400).json({
+            success: false,
             message: 'Please provide a valid year'
         });
     }
 
-    // Validate CMT link if provided
+    let normalizedCmtLink = null;
+
     if (
         cmtSubmissionLink !== undefined &&
         cmtSubmissionLink !== null &&
@@ -47,27 +57,39 @@ const validateConference = (req, res, next) => {
     ) {
         if (typeof cmtSubmissionLink !== 'string') {
             return res.status(400).json({
+                success: false,
                 message: 'CMT link must be a string'
             });
         }
 
-        try {
-            const url = new URL(cmtSubmissionLink);
+        normalizedCmtLink = cmtSubmissionLink.trim();
 
-            if (url.protocol !== 'https:') {
+        try {
+            const url = new URL(normalizedCmtLink);
+
+            if (
+                url.protocol !== 'https:' ||
+                !url.hostname.includes('.')
+            ) {
                 return res.status(400).json({
-                    message: 'CMT link must use HTTPS'
+                    success: false,
+                    message: 'Please provide a valid HTTPS CMT link'
                 });
             }
         } catch {
             return res.status(400).json({
+                success: false,
                 message: 'Please provide a valid CMT link'
             });
         }
     }
 
+    req.body.name = trimmedName;
+    req.body.location = trimmedLocation;
+    req.body.year = yearNumber;
+    req.body.cmtSubmissionLink = normalizedCmtLink;
+
     next();
 };
 
 module.exports = validateConference;
-

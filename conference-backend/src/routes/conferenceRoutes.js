@@ -1,4 +1,5 @@
 
+
 const express = require('express');
 const router = express.Router();
 
@@ -11,20 +12,16 @@ const {
 } = require('../controllers/conferenceController');
 
 const validateConference = require('../middleware/validateConference');
+const verifyToken = require('../middleware/verifyToken');
+const verifyAdmin = require('../middleware/verifyAdmin');
 
-// GET all conferences
+// Public routes
 router.get('/', getAllConferences);
-
-// GET conference by ID
 router.get('/:id', getConferenceById);
 
-// POST - Create conference
-router.post('/', validateConference, createConference);
-
-// PUT - Update conference
-router.put('/:id', validateConference, updateConference);
-
-// DELETE - Delete conference
-router.delete('/:id', deleteConference);
+// Admin-only routes
+router.post('/', verifyToken, verifyAdmin, validateConference, createConference);
+router.put('/:id', verifyToken, verifyAdmin, validateConference, updateConference);
+router.delete('/:id', verifyToken, verifyAdmin, deleteConference);
 
 module.exports = router;
