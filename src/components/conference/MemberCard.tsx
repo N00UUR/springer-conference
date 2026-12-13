@@ -6,13 +6,14 @@ import ActionLink from '../ui/ActionLink'
 import './MemberCard.css'
 
 type MemberCardProps = Readonly<{
+  hideRole: boolean
   showBiography: boolean
   showProfile: boolean
   member: CommitteeMember
   groupCommitteeName?: string
 }>
 
-export default function MemberCard({ member, groupCommitteeName, showBiography, showProfile }: MemberCardProps) {
+export default function MemberCard({ member, hideRole, groupCommitteeName, showBiography, showProfile }: MemberCardProps) {
   const affiliation = member.affiliation?.replace(/[.,\s]+$/, '')
   const showCountry = member.country && !affiliation?.toLowerCase().endsWith(member.country.toLowerCase())
   const institution = [affiliation, showCountry ? member.country : undefined].filter(Boolean).join(', ')
@@ -24,6 +25,9 @@ export default function MemberCard({ member, groupCommitteeName, showBiography, 
   const initials = (nameParts.length > 1
     ? firstName.charAt(0) + lastName.charAt(0)
     : firstName.slice(0, 2)).toUpperCase()
+  const bio = showBiography ? member.fullBiography || member.biography : undefined
+  const words = bio?.trim().split(/\s+/) ?? []
+  const preview = words.length > 32 ? words.slice(0, 32).join(' ') + '…' : bio
   const profile = preferredAcademicProfile(member.profiles)
 
   return (
@@ -40,15 +44,14 @@ export default function MemberCard({ member, groupCommitteeName, showBiography, 
         />
         <div className="member-card__details">
           <p className="member-card__name">{member.name}</p>
-          {member.role && member.role !== groupCommitteeName && <p className="member-card__affiliation">{member.role}</p>}
+          {!hideRole && member.role && member.role !== groupCommitteeName && <p className="member-card__affiliation">{member.role}</p>}
           {institution && <p className="member-card__affiliation">{institution}</p>}
           {member.track && <p className="member-card__affiliation">{member.track}</p>}
-          {member.qualification && <p className="member-card__affiliation">{member.qualification}</p>}
         </div>
       </div>
-      {showBiography && member.biography && <p className="member-card__bio">{member.biography}</p>}
-      {showBiography && member.fullBiography && (
-        <MemberBiography name={member.name} text={member.fullBiography} />
+      {preview && <p className="member-card__bio">{preview}</p>}
+      {bio && words.length > 32 && (
+        <MemberBiography name={member.name} text={bio} />
       )}
       {showProfile && profile && (
         <div className="member-card__profiles">

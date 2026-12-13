@@ -33,7 +33,6 @@
   font: 400 14px/1.5 var(--font-sans);
 }
 
-.committee-section__group-title span { color: var(--color-gold); font: 600 1.35em/1 var(--font-display); }
 [aria-labelledby="committee-organizing"] {
   .committee-section__grid { gap: 10px; }
   .committee-section__group { gap: 10px; }
@@ -46,3 +45,4 @@
     .member-card__name { font-size: 13px; }
   }
 }
+@media (min-width: 621px) { #committee-editors ~ .committee-section__grid { grid-auto-rows: 1fr; } }

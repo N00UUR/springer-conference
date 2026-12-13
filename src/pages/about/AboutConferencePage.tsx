@@ -88,7 +88,7 @@ function GovernanceSection() {
 const introduction = {
   label: 'About The Conference',
   title: 'Advancing Intelligent Computing and Digital Innovation',
-  description: 'The First Damanhour International Conference on Intelligent Computing and Digital Innovation, organized by the Faculty of Computers and Information, Damanhour University.',
+  description: '1’st Damanhour International Conference on Intelligent Computing and Digital Innovation, organized by the Faculty of Computers and Information, Damanhour University.',
 }
 
 const foundation = {

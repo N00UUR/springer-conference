@@ -1,6 +1,6 @@
 import creativaLogo from '../assets/logos/creativa-damanhour.png'
 
-const medicineLogo = import.meta.glob<string>('../assets/logos/faculty-of-medicine.png', {
+const universityLogo = import.meta.glob<string>('../assets/logos/damanhour-university.png', {
   eager: true, query: '?url', import: 'default',
 })
 
@@ -8,10 +8,10 @@ export const venueDetails = {
   affiliation: 'Damanhour University, Egypt',
   locations: [
     { name: 'Creativa Damanhour', logoUrl: creativaLogo },
-    { name: 'Faculty of Medicine', logoUrl: Object.values(medicineLogo)[0] },
+    { name: 'Faculty of Medicine', logoUrl: Object.values(universityLogo)[0], mapUrl: 'https://maps.app.goo.gl/KL6m97hcUnuKBgwHA?g_st=iw' },
   ].map(venue => ({
     ...venue,
-    mapUrl: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(venue.name + ', Damanhour University, Egypt'),
+    mapUrl: venue.mapUrl ?? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(venue.name + ', Damanhour University, Egypt'),
   })),
   activities: [
     { id: 'keynote', title: 'Keynote talks', detail: 'from academic and industry speakers' },

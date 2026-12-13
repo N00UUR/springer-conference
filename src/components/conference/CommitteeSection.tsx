@@ -22,13 +22,12 @@ export default function CommitteeSection({ committee }: Readonly<{ committee: Co
         <h2 id={titleId}>{title}</h2>
         {committee.description && <p>{committee.description}</p>}
       </header>
-      {committee.groups.map((group, index) => {
+      {committee.groups.map(group => {
         const label = reviewing ? reviewerTitles[group.id] ?? group.title : group.title
         return (
           <div key={group.id} className="committee-section__group">
             {label && (
               <h3 className="committee-section__group-title" id={`committee-${group.id}`}>
-                {reviewing && <span aria-hidden="true">{String(index + 1).padStart(2, '0')}–</span>}
                 {label}
               </h3>
             )}
@@ -40,6 +39,7 @@ export default function CommitteeSection({ committee }: Readonly<{ committee: Co
                     member={member}
                     showBiography={biographyGroups.has(group.id)}
                     showProfile={committee.id !== 'honorary' && committee.id !== 'organizing'}
+                    hideRole={['chair', 'co-chairs', 'tracks', 'track-co-chairs'].includes(group.id)}
                     groupCommitteeName={committee.id === 'organizing'
                       ? group.title?.replace(/ Members$/, ' Committee')
                       : undefined}
