@@ -39,7 +39,7 @@ export default function PublicationSection() {
         </aside>
 
         <ActionLink
-          label={`View ${scientificCommittee.label}`}
+          label="View Committee"
           href={scientificCommittee.href}
           className="publication-committee"
           arrow
