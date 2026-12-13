@@ -17,7 +17,7 @@ export default function LocationPage() {
       <div className="page-container program-page__content location-page__content">
         <section className="location-page__overview" aria-label="Venue information">
           <article className="location-page__venue">
-            <header><img src={venueDetails.logoUrl} alt="Creativa" width={96} height={96} /><div><h2>{venueDetails.name}</h2><p>{venueDetails.affiliation}</p></div></header>
+            <header><img src={venueDetails.logoUrl} alt="Creativa" width={96} height={96} /><div><h2>Creativa &amp; Faculty of medicine</h2><p>{venueDetails.affiliation}</p></div></header>
             <p className="location-page__label">What to expect over two days</p>
             <ul className="location-page__activities">{venueDetails.activities.map(activity => <li key={activity.id}><img src={check} alt="" width={24} height={24} /><span><strong>{activity.title}</strong> {activity.detail}</span></li>)}</ul>
             <ActionLink label="View Location On Map" href={venueDetails.mapUrl} arrow />

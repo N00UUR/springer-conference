@@ -20,9 +20,8 @@
 .schedule-badge--break { background: #e2e2e2; color: var(--color-ink); }
 .schedule-badge--keynote { background: rgb(241 232 214 / 77%); color: #6a511d; }
 .schedule-badge--paper {
-  /* Figma: #85FFC8 at 31% opacity, applied to the fill only. */
-  background: rgb(133 255 200 / 31%);
-  color: #123c29;
+  background: #ffdf9f;
+  color: var(--color-ink);
   min-width: 105px;
   min-height: 28px;
   padding: 4px 6px;
@@ -69,6 +68,4 @@
     color: white;
     text-shadow: 0 1px 3px rgb(16 31 60 / 90%), 0 0 2px rgb(16 31 60 / 65%);
   }
-  /* The badge sits on the dark end of the gradient on mobile. */
-  .schedule-card--paper .schedule-badge--paper { color: #e0fff1; }
 }

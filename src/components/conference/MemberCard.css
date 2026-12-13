@@ -1,14 +1,14 @@
 .member-card {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   min-width: 0;
-  padding: clamp(12px, 1.35vw, 18px);
+  padding: 14px 12px;
   border-radius: 8px;
   background: var(--color-surface);
   overflow-wrap: anywhere;
 }
-.member-card__identity { display: flex; align-items: start; gap: 12px; }
+.member-card__identity { display: flex; align-items: center; gap: 10px; }
 .member-card__avatar {
   width: clamp(48px, 6vw, 64px);
   height: clamp(48px, 6vw, 64px);
@@ -18,41 +18,25 @@
 }
 .member-card__placeholder { display: grid; place-items: center; background: var(--color-off-white); color: var(--color-muted); }
 .member-card__details { display: grid; gap: 2px; min-width: 0; }
-.member-card__name { font: 600 16px/1.35 var(--font-sans); }
-.member-card__affiliation { font: 400 14px/1.45 var(--font-sans); color: var(--color-muted); }
-.member-card__bio { font: 400 14px/1.55 var(--font-sans); }
-.member-card__profiles { display: flex; flex-wrap: wrap; gap: 8px; }
+.member-card__name { font: 500 16px/1.35 var(--font-sans); }
+.member-card__affiliation { font: 400 12px/18px var(--font-sans); color: var(--color-muted); }
+.member-card__bio { font: 400 13px/20px var(--font-sans); }
+.member-card__profiles { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
 .member-card .member-card__link {
   max-width: 100%;
-  min-height: 44px;
-  font: 500 14px/1.35 var(--font-sans);
+  min-height: 34px;
+  padding: 5px 10px;
+  gap: 6px;
+  font: 500 12px/1.35 var(--font-sans);
   letter-spacing: normal;
   text-align: center;
 }
 .member-card__link:focus-visible { outline: 2px solid var(--color-navy); outline-offset: 3px; }
 
-.committee-section--grid .member-card__identity { align-items: center; }
-.committee-section--grid .member-card__placeholder {
-  background: var(--color-section-sand);
-  color: var(--color-gold-dark);
-  font: 600 16px/1 var(--font-sans);
-}
-.committee-section--grid .member-card__affiliation { font-size: 13px; }
-.committee-section--grid .member-card__bio { font-size: 13px; }
-
-
-.committee-section--grid .member-card { gap: 10px; }
-.committee-section--grid .member-card__profiles { display: grid; gap: 4px; }
-.committee-section--grid .member-card__profiles a + a {
-  border: 0;
-  min-height: 30px;
-  padding-block: 4px;
-  font-size: 13px;
-}
 .member-card__more {
   align-self: flex-start;
   min-height: 28px;
-  font: 500 14px/1.4 var(--font-sans);
+  font: 500 12px/1.4 var(--font-sans);
   color: var(--color-gold-dark);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -115,4 +99,16 @@ html:has(.member-bio[open]) { overflow: hidden; }
   padding: 10px 14px;
   background: var(--color-off-white);
   font-weight: 550;
+}
+
+.member-card__name { letter-spacing: -.54px; }
+.member-card__link .action-arrow { width: 14px; height: 14px; }
+.member-card__identity:only-child { margin-block: auto; }
+@media (max-width: 620px) {
+  .member-card { padding: 10px; gap: 7px; }
+  .member-card__avatar { width: 44px; height: 44px; }
+  .member-card__name { font-size: 14px; }
+  .member-card__affiliation { font-size: 11px; line-height: 16px; }
+  .member-card__bio { font-size: 12px; line-height: 18px; }
+  .member-card .member-card__link { font-size: 11px; min-height: 32px; padding: 4px 8px; }
 }

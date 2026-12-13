@@ -6,10 +6,44 @@
 .location-page__venue h2 { font: 500 24px/32px var(--font-sans); }
 .location-page__venue header p { color: var(--color-muted); font: 400 16px/30px var(--font-sans); }
 .location-page__label { font: 400 14px/20px var(--font-sans); color: var(--color-muted); }
-.location-page__activities { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
-.location-page__activities li { display: flex; align-items: flex-start; gap: 8px; font: 400 14px/24px var(--font-sans); }
+.location-page__activities { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.location-page__activities li { display: flex; align-items: center; min-height: 35px; gap: 8px; color: #000; font: 500 14px/20px var(--font-sans); }
 .location-page__activities img { flex: none; }
 .location-page__venue .action-link { min-width: min(228px, 100%); }
 .location-page__section-title { font: 600 clamp(26px, 2.3vw, 32px)/1.325 var(--font-display); margin-bottom: 24px; }
 @media (max-width: 900px) { .location-page__overview { grid-template-columns: 1fr; } }
-@media (max-width: 650px) { .location-page__venue { padding: 20px 16px; }  }
+.location-page__venue header img { flex: none; }
+.location-page__venue :is(p, li, strong),
+.location-page__content :is(.attendance-option__title, .attendance-option__description, .accommodation-info--notice) {
+  letter-spacing: -.54px;
+}
+.location-page__activities strong { font-weight: 700; }
+.location-page__label { margin-bottom: -12px; }
+@media (max-width: 650px) {
+  .program-page:has(.location-page__content) { --page-gutter: 16px; --section-gap: 32px; }
+  .program-page:has(.location-page__content) .program-header__intro h1 { font-size: min(8.2vw, 32px); }
+  .program-page:has(.location-page__content) .program-header__facts { margin-top: 12px; gap: 10px; }
+  .program-page:has(.location-page__content) .program-header__facts li { font-size: 12px; }
+  .location-page__overview { gap: 16px; }
+  .location-page__venue header { gap: 12px; }
+  .location-page__venue header img { width: min(24vw, 96px); height: min(24vw, 96px); }
+  .location-page__venue h2 { font: 500 16px/30px var(--font-sans); letter-spacing: -.54px; }
+  .location-page__label { font: 400 16px/30px var(--font-sans); }
+  .location-page__activities li { gap: 8px; }
+  .location-page__content .quick-facts { padding: clamp(18px, 8vw, 32px); }
+  .location-page__content .quick-facts__heading h2,
+  .location-page__section-title { font-size: 20px; line-height: 27px; }
+  .location-page__section-title { margin-bottom: 16px; }
+  .location-page__content .accommodation-info--notice { margin-top: 16px; }
+  .location-page__content :is(.attendance-option__title, .accommodation-info--notice h3) { font-size: 16px; }
+  .program-page:has(.location-page__content) .program-header__intro .section-heading p,
+  .location-page__venue header p,
+  .location-page__venue .location-page__activities li,
+  .location-page__content :is(.quick-facts__eyebrow, .quick-facts__row dt, .attendance-option__description, .accommodation-info--notice p),
+  .location-page__content + .program-page__cta p {
+    font: 400 12px/18px var(--font-sans);
+    letter-spacing: normal;
+  }
+  .location-page__content .quick-facts__row dd { font: 500 12px/18px var(--font-sans); letter-spacing: -.54px; }
+  .location-page__content + .program-page__cta h2 { font-size: min(8.2vw, 32px); line-height: 1.3; }
+}

@@ -5,7 +5,7 @@ export const conferenceDates = {
   screeningEnd: '2027-02-03',
   peerReviewStart: '2027-02-04',
   peerReviewEnd: '2027-03-09',
-  revisedPaperDeadline: '2027-03-20',
+  revisedPaperDeadline: '2027-03-22',
   finalAcceptance: '2027-03-25',
   decisionNotification: '2027-03-15',
   authorRegistrationDeadline: '2027-03-29',

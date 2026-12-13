@@ -28,7 +28,7 @@ export default function SiteHeader({
       if (event.target instanceof Node && !header.current?.contains(event.target)) closeNavigation()
     }
 
-    const compactLayout = window.matchMedia('(max-width: 1050px)')
+    const compactLayout = window.matchMedia('(max-width: 1180px)')
     document.addEventListener('pointerdown', handleOutside)
     compactLayout.addEventListener('change', closeNavigation)
     return () => {
@@ -123,6 +123,7 @@ export default function SiteHeader({
             aria-current={activeGroup === 'Registration Fees' ? 'page' : undefined}
             onClick={closeNavigation}
           >{registration.label}</a>
+          <a href="#our-partners" onClick={closeNavigation}>Our Partners</a>
           <a href="#/account" onClick={closeNavigation}
             className={activeGroup === 'Account' ? 'site-active' : undefined}
             aria-current={activeGroup === 'Account' ? 'page' : undefined}>Account</a>

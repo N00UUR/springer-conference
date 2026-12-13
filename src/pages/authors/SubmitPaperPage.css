@@ -96,18 +96,8 @@
 
 .submit-paper-page__guidelines .section-heading { max-width: 851px; }
 .submit-paper-page__guidelines .section-heading p { margin-top: 10px; }
-.submission-list {
-  display: grid;
-  gap: 20px;
-  padding: 0;
-  margin: 32px 0 56px;
-  font: 400 20px/30px var(--font-sans);
-  letter-spacing: -.54px;
-}
-.submission-list--mobile { display: none; }
-.submission-list li, .submission-notice h3 { display: flex; align-items: center; gap: 12px; }
-.submission-list img, .submission-notice img { flex: none; }
-.submission-list strong { font-weight: 700; }
+.submission-notice h3 { display: flex; align-items: center; gap: 12px; }
+.submission-notice img { flex: none; }
 .submission-notice {
   background: #fff8e6;
   border-left: 4px solid #c9a24b;
@@ -137,10 +127,6 @@
   .submit-paper-page__panel p,
   .submit-paper-page__guidelines .section-heading p,
   .submission-notice p { font: 400 12px/18px var(--font-sans); letter-spacing: normal; }
-  .submission-list--desktop { display: none; }
-  .submission-list--mobile { display: grid; font-size: 12px; line-height: 18px; gap: 16px; margin-bottom: 16px; }
-  .submission-list strong { letter-spacing: -.54px; }
-  .submission-list span { letter-spacing: normal; }
   .submission-notice { padding: 12px; }
   .submission-notice h3 { font-size: 16px; }
 }
