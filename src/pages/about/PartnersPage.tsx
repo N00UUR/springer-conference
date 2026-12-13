@@ -3,7 +3,7 @@ import SectionHeading from '../../components/ui/SectionHeading'
 import ActionLink from '../../components/ui/ActionLink'
 import ConferenceCard from '../../components/conference/ConferenceCard'
 import CallToAction from '../../components/conference/CallToAction'
-import SponsorsSection from '../../components/conference/SponsorsSection'
+import PartnersSection from '../home/sections/PartnersSection'
 import { conferenceOrganizer, partnershipOpportunities } from '../../data/conferencePartners'
 import { conferenceContacts } from '../../data/conferenceContacts'
 import noticeIcon from '../../assets/icons/publication/important-notice.svg'
@@ -34,7 +34,7 @@ export default function PartnersPage() {
             </article>
           </section>
           <div>
-            <SponsorsSection />
+            <PartnersSection detailed />
             <aside className="partners-page__notice" aria-labelledby="partnership-notice-title">
               <h3 id="partnership-notice-title"><img src={noticeIcon} alt="" width={24} height={24} />How partnerships work</h3>
               <p>Partnerships are developed around the scientific program and approved through institutional procedures. Sponsorship agreements define each partner’s contributions and responsibilities.</p>

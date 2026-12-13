@@ -46,12 +46,15 @@
   .paper-policies h3 { font-size: 16px; line-height: 24px; }
   .paper-publication { padding: 24px 12px; }
   .paper-camera { margin-top: 24px; }
-  .call-papers .author-milestones__list { --axis-y: 104px; min-height: 220px; margin-top: 24px; }
-  .call-papers .author-milestones__date { top: 130px; font: 400 clamp(10px,3.5vw,14px)/20px var(--font-sans); }
-  .call-papers .author-milestones__label { font-size: clamp(9px,2.8vw,12px); line-height: 14px; letter-spacing: -.3px; }
-  .call-papers .author-milestones__stem { top: 38px; height: 44px; }
-  .call-papers .author-milestones__item--highlighted::before { top: 42px; }
-  .call-papers .author-milestones__item--highlighted .author-milestones__date { top: 60px; }
-  .call-papers .author-milestones__item--highlighted .author-milestones__stem { top: 126px; }
-  .call-papers .author-milestones__item--highlighted .author-milestones__label { top: 182px; }
+}
+
+@media (max-width: 1000px) {
+  .call-papers .author-milestones__list { gap: 8px; margin-top: 20px; padding-left: 32px; }
+  .call-papers .author-milestones__item { gap: 2px; padding: 10px 12px; }
+  .call-papers .author-milestones__item .author-milestones__point { left: -32px; }
+  .call-papers .author-milestones__date { font-size: 15px; line-height: 21px; }
+  .call-papers .author-milestones__label { font-size: 13px; line-height: 19px; }
+}
+@media (min-width: 1001px) and (max-width: 1280px) {
+  .call-papers .author-milestones__date { font-size: clamp(16px, 1.55vw, 20px); }
 }

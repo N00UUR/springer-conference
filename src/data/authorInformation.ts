@@ -13,8 +13,11 @@ const revision = { id: 'revision', start: dates.revisedPaperDeadline, label: 'Re
 const cameraReady = { id: 'camera-ready', start: dates.authorRegistrationDeadline, label: 'Camera Ready &\nRegistration' }
 
 export const submissionMilestones: readonly AuthorMilestone[] = [
+  { id: 'open', start: dates.submissionsOpen, label: 'Paper Submission\nopens' },
   { id: 'submission', start: dates.submissionDeadline, label: 'Submission\nDeadline' },
-  decision, revision, cameraReady,
+  decision, cameraReady,
+  { id: 'program', start: dates.programAnnouncement, label: 'Final program\nannounced' },
+  { id: 'conference', start: dates.conferenceDay, end: dates.conferenceEndDay, label: 'Conference\nday' },
 ]
 
 export const evaluationMilestones: readonly AuthorMilestone[] = [
@@ -59,8 +62,6 @@ export const evaluationStages = [
 
 export const singleBlindCriteria = [
   { id: 'reviewers', title: 'Reviewers see author names', description: 'Reviewers know who wrote each paper. This keeps the review transparent and helps them judge the work in the context of the authors’ research.' },
-  { id: 'authors', title: 'Authors see reviewer names', description: 'Authors know who reviewed their paper. This makes reviewers accountable and encourages respectful feedback.' },
-  { id: 'anonymize', title: 'Anonymize your paper', description: 'Remove author names, affiliations, and identifying details. Add them in the camera-ready version after acceptance.' },
 ] as const
 
 export const reviewerCriteria = ['Research question', 'Methodology', 'Technical contribution', 'Evidence', 'Clarity', 'Limitations', 'Ethical considerations'] as const

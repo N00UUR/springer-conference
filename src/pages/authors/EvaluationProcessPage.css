@@ -37,3 +37,4 @@
   .evaluation-page__blind h3 { font-size: 16px; }
   .evaluation-page__blind p { font-size: 12px; line-height: 18px; letter-spacing: normal; }
 }
+.evaluation-page__blind li:only-child { grid-column: 1 / -1; }

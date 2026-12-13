@@ -26,3 +26,29 @@
   .home-partners .section-heading h2 { font-size: 20px; line-height: 27px; }
   .home-partners .section-heading p { margin-top: 8px; font-size: 12px; line-height: 18px; letter-spacing: normal; }
 }
+.home-partners .partners-link {
+  display: flex;
+  width: min(100%, 254px);
+  min-height: 48px;
+  margin: clamp(28px, 5vw, 72px) auto 0;
+  background: #c6a45c;
+  border-radius: 8px;
+}
+.home-partners--detailed { padding: 0; text-align: center; }
+.home-partners--detailed ul { margin-top: clamp(20px, 3vw, 40px); }
+.home-partners--detailed li {
+  height: auto;
+  grid-template-rows: min(13vw, 187px) 1fr;
+  align-items: start;
+  gap: 4px;
+  font: 400 clamp(13px, 1.15vw, 16px)/1.875 var(--font-sans);
+  letter-spacing: -.54px;
+}
+@media (max-width: 768px) {
+  .home-partners--detailed li {
+    grid-template-rows: clamp(76px, 23vw, 132px) 1fr;
+    font: 400 12px/17px var(--font-sans);
+    letter-spacing: normal;
+  }
+  .home-partners .partners-link { width: min(100%, 204px); min-height: 44px; font-size: 14px; }
+}

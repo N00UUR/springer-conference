@@ -14,7 +14,7 @@ export default function SubmissionGuidelinesPage() {
   return (
     <AuthorsLayout title="Call For Papers" description={submissionDescription}>
       <div className="page-container authors-page__content call-papers">
-        <AuthorMilestoneTimeline title="TimeLines and Milestones" milestones={submissionMilestones} />
+        <AuthorMilestoneTimeline highlightEven title="TimeLines and Milestones" milestones={submissionMilestones} />
         <section aria-labelledby="paper-guidelines-title">
           <h2 className="authors-section-title" id="paper-guidelines-title">Paper Guidelines</h2>
           <p className="authors-section-intro">Papers must follow the official conference template. Use the Word or LaTeX template available on the Submission page.</p>
