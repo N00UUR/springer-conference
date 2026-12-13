@@ -34,8 +34,7 @@ export default function PublicationSection() {
             Important Notice
           </h3>
           <p>
-            Acceptance to the conference does not guarantee journal publication.
-            Publication decisions remain with the journal.
+            Acceptance to the conference does not guarantee publication. Final publication decisions remain subject to the policies and requirements of the selected publishing venue.
           </p>
         </aside>
 

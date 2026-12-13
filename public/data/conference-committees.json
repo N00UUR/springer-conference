@@ -52,7 +52,7 @@
             "name": "Prof. Enas Ibrahim",
             "affiliation": "Damanhour University",
             "country": "Egypt",
-            "role": "Vice Dean for Community Service and Environmental Development",
+            "role": "Vice President for Community Service and Environmental Development",
             "imageUrl": "images/people/honor/Prof Enas Ibrahim.jpeg",
             "biography": "Prof. Ibrahim supports DICICDI 2027 through the Honorary Committee. The conference program includes research on sustainability and environmental applications of digital technology.",
             "profiles": [
@@ -66,7 +66,7 @@
             "name": "Prof. Amr Abohany",
             "affiliation": "Damanhour University",
             "country": "Egypt",
-            "role": "Acting Dean, Faculty of Computers and Information",
+            "role": "Dean, Faculty of Computers and Information",
             "imageUrl": "images/people/honor/Prof Amr Abohany.jpeg",
             "profiles": [
               {
@@ -94,9 +94,9 @@
           },
           {
             "name": "Prof. Emad Fawzy Abdelaty",
-            "affiliation": "Damanhour University, Faculty of Computer and Information Science",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
-            "role": "Professor",
+            "role": "Vice Dean for Postgraduate Studies and Research",
             "imageUrl": "images/people/honor/Prof Emad Fawzy Abdelaty.jpeg",
             "biography": "Prof. Abdelaty is a member of the Honorary Committee. He lends institutional support to DICICDI 2027 and its scientific program."
           }
@@ -119,7 +119,6 @@
             "country": "Egypt",
             "role": "General Chair",
             "imageUrl": "images/people/honor/Prof Amr Abohany.jpeg",
-            "biography": "Prof. Abohany is Acting Dean of the Faculty of Computers and Information at Damanhour University and an Associate Professor of Information Systems. He is Editor-in-Chief of the Damanhour Journal of Intelligent Systems and Informatics.",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -127,7 +126,7 @@
               }
             ],
             "qualification": "PhD",
-            "fullBiography": "Dr. Amr A. Abohany is the Acting Dean of the Faculty of Computers and Information at Damanhour University, Egypt, and an Associate Professor in the Information Systems Department.\n\nHe is a distinguished academic leader with extensive experience in university administration, academic development, and scientific research.\n\nIn addition to his leadership responsibilities at Damanhour University, he serves as the Editor-in-Chief of the Damanhour Journal of Intelligent Systems and Informatics, contributing to the promotion of academic excellence and the advancement of scholarly publishing.\n\nHe has also held academic affiliations with Kafrelsheikh University and has authored numerous peer-reviewed publications in prestigious international journals, including IEEE Access, Knowledge-Based Systems, and the Journal of Big Data, with more than 2,000 citations according to his Google Scholar and ResearchGate profiles."
+            "fullBiography": "Dr. Amr A. Abohany is the Acting Dean of the Faculty of Computers and Information at Damanhour University, Egypt, and an Associate Professor in the Information Systems Department. He is a distinguished academic leader with extensive experience in university administration, academic development, and scientific research. In addition to his leadership responsibilities at Damanhour University, he serves as the Editor-in-Chief of the Damanhour Journal of Intelligent Systems and Informatics, contributing to the promotion of academic excellence and the advancement of scholarly publishing. He has also held academic affiliations with Kafrelsheikh University and has authored numerous peer-reviewed publications in prestigious international journals, including IEEE Access, Knowledge-Based Systems, and the Journal of Big Data, with more than 2,000 citations according to his Google Scholar and ResearchGate profiles."
           }
         ]
       },
@@ -141,7 +140,6 @@
             "country": "Egypt",
             "role": "General Co-chair",
             "imageUrl": "images/people/chair/Prof.Essam Halim Houssein.jfif",
-            "biography": "As General Co-Chair, Prof. Houssein helps oversee conference planning, institutional approvals, and progress against the timetable.",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -155,7 +153,6 @@
             "country": "Egypt",
             "role": "General Co-chair",
             "imageUrl": "images/people/chair/khaled hosny.gif",
-            "biography": "As General Co-Chair, Prof. Hosny helps coordinate with participating institutions and oversee the conference timetable.",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -330,7 +327,7 @@
             "imageUrl": "images/people/scientific ommittee/Ayman Nabil.jfif"
           },
           {
-            "name": "Professor Mohamed Ahmed Mohamed Hussein Aziz",
+            "name": "Prof. Mohamed Ahmed Mohamed Hussein Aziz",
             "affiliation": "Faculty of Engineering, Suez University",
             "country": "Egypt",
             "researchArea": "Renewable Energy",
@@ -399,7 +396,7 @@
             "researchArea": "Artificial intelligence, robotics, cloud computing, IoT, cybersecurity"
           },
           {
-            "name": "Associate Professor Ahmed Hamed",
+            "name": "Associate Prof. Ahmed Hamed",
             "affiliation": "Associate Professor of Computer Science Department - Damanhour University",
             "country": "Egypt",
             "role": "Track Chair",
@@ -413,7 +410,7 @@
             "imageUrl": "images/people/track chair and co chair/Ahmed Hamed.jfif"
           },
           {
-            "name": "Professor Mohamed Ahmed Mohamed Hussein Aziz",
+            "name": "Prof. Mohamed Ahmed Mohamed Hussein Aziz",
             "affiliation": "Professor at Faculty of engineering, Suez university",
             "country": "Egypt",
             "role": "Track Chair",
@@ -432,7 +429,7 @@
             "researchArea": "Renewable Energy"
           },
           {
-            "name": "Ass. Prof Hamdy Hassan El-Sayed",
+            "name": "Ass. Prof. Hamdy Hassan El-Sayed",
             "affiliation": "Assistant Professor at Faculty of computers and artificial intelligence - Sohag University",
             "country": "Egypt",
             "role": "Track Chair",
@@ -446,7 +443,7 @@
             "imageUrl": "images/people/track chair and co chair/Prof Hamdy Hassan El-Sayed .jfif"
           },
           {
-            "name": "Assistant Professor Amr Atef Abd El-Mageed Abd El_Rahman",
+            "name": "Assistant Prof. Amr Atef Abd El-Mageed Abd El_Rahman",
             "affiliation": "Assistant professor of Computer science, Amman Arab University",
             "country": "Jordan",
             "role": "Track Chair",
@@ -503,7 +500,7 @@
         "title": "Co-Track Chairs",
         "members": [
           {
-            "name": "Dr Ahmed AbdelHamid Saleh",
+            "name": "Dr. Ahmed AbdelHamid Saleh",
             "affiliation": "Assistant Professor of Computer Science Department, Damanhour University- Faculty of Computer and Information",
             "country": "Egypt",
             "role": "Track Co-chair",
@@ -550,7 +547,7 @@
             "track": "Track 2: Cybersecurity, Cryptography, and Blockchain"
           },
           {
-            "name": "Assistant Professor Walaa Mohamed Elsayed Zaed",
+            "name": "Assistant Prof. Walaa Mohamed Elsayed Zaed",
             "affiliation": "assistant professor at the Faculty of Computers and Informatics",
             "country": "Egypt",
             "role": "Track Co-chair",
@@ -564,7 +561,7 @@
             "imageUrl": "images/people/track chair and co chair/Walaa Mohamed Elsayed Zaed.jfif"
           },
           {
-            "name": "Ass. Prof Hamdy Hassan El-Sayed",
+            "name": "Ass. Prof. Hamdy Hassan El-Sayed",
             "affiliation": "Faculty of computers and artificial intelligence - Sohag University",
             "country": "Egypt",
             "role": "Track Co-chair",
@@ -593,7 +590,7 @@
             "researchArea": "Software Engineering, Medical Informatics, Data science, Information Systems Auditing"
           },
           {
-            "name": "Dr Rasha Mohamed Shehata Montaser",
+            "name": "Dr. Rasha Mohamed Shehata Montaser",
             "affiliation": "Damanhour university/ faculty of computers and information",
             "country": "Egypt",
             "role": "Track Co-chair",
@@ -616,7 +613,6 @@
             "name": "Dr. Veerpratap Meena",
             "affiliation": "Department of Electrical Engineering, National Institute of Technology Jamshedpur, Jharkhand India",
             "qualification": "PhD",
-            "biography": "Dr. Meena is an Assistant Professor of Electrical Engineering at NIT Jamshedpur. His research spans microgrids, renewable energy, power electronics, optimization, and artificial intelligence.",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -629,13 +625,12 @@
             ],
             "imageUrl": "images/people/editor/Dr. Veerpratap Meena .jfif",
             "researchArea": "Power and Control System, Renewable Energy, Power Electronics, AI and MLOptimization",
-            "fullBiography": "Dr. Veerpratap Meena (M’21, IEEE) is an Assistant Professor in the Department of Electrical Engineering at the National Institute of Technology (NIT), Jamshedpur, India.\n\nHe received his B.Tech. degree in Electrical Engineering from Govt. Engineering College, Bikaner, India, in 2018, followed by an M.Tech. degree in Power System Engineering from the Indian Institute of Technology (IIT) Roorkee, India, in 2020. He completed his Ph.D. in Electrical Engineering from Malaviya National Institute of Technology (MNIT), Jaipur, India, in 2023, and subsequently pursued a postdoctoral fellowship at Amrita Vishwa Vidyapeetham, Bengaluru, India, in 2024.\n\nDr. Meena has been actively engaged with IEEE through various leadership roles. He is currently serving as the Student Chapter Educational Program Subcommittee Chair (2025–2027), supporting global IEEE student engagement and educational development initiatives. Previously, he served as the Chair of the IEEE Systems Council Systems Education Technical Committee, USA, from 2023 to 2025.\n\nHe also holds key leadership positions within the IEEE Delhi Section and Rajasthan Subsection, including Chair of the IEEE Delhi Section–Rajasthan Aerospace and Electronic Systems Society Chapter and the IEEE Systems Council Joint Section Chapter.\n\nHe is currently working as an External Collaborator with the USD AI Research, University of South Dakota, USA, contributing to advanced interdisciplinary research initiatives in artificial intelligence and smart energy systems.\n\nDr. Meena’s research interests include microgrids, renewable energy integration, power electronics, optimization, artificial intelligence, machine learning, smart grids, net-zero energy systems, electric vehicles, control systems, peer-to-peer energy trading, and healthcare applications.\n\nHe has published extensively, with over 120+ research papers in leading international journals and conferences, and has also authored two books in the areas of smart energy systems, power electronics, and emerging technologies.\n\nHe serves as an Associate Editor for IEEE Access, e-Prime: Advances in Electrical Engineering, Electronics and Energy, Discover Applied Sciences, and other reputed journals.\n\nDr. Meena is also highly active in organizing international IEEE conferences and technical events. He has served as General Chair, Program Chair, Special Session Organizer, and Technical Program Committee Member for several prestigious conferences.\n\nNotably, he is the Founder of the IEEE international conference series ICE2CPT, AIEI, AISCN and IQIM, which aim to promote cutting-edge research and innovation in electrical engineering, energy systems, and emerging technologies. He has organized special sessions at major global conferences, including IECON, ISIE, AUPEC, SGRE, ICIT, SYSCON, GPECOM, CPE-PowerEng, and IAS Annual Meetings.\n\nAs a keynote speaker, he has delivered expert talks at various international forums, sharing insights on advanced topics in smart energy systems and modern electrical engineering technologies.\n\nIn recognition of his outstanding research contributions, Dr. Meena was listed among the world’s top 2% of scientists by Stanford University and Elsevier in both 2024 and 2025. He continues to drive innovation through research excellence, academic leadership, and active participation in global scientific and professional communities."
+            "fullBiography": "Dr. Veerpratap Meena (M’21, IEEE) is an Assistant Professor in the Department of Electrical Engineering at the National Institute of Technology (NIT), Jamshedpur, India. He received his B.Tech. degree in Electrical Engineering from Govt. Engineering College, Bikaner, India, in 2018, followed by an M.Tech. degree in Power System Engineering from the Indian Institute of Technology (IIT) Roorkee, India, in 2020. He completed his Ph.D. in Electrical Engineering from Malaviya National Institute of Technology (MNIT), Jaipur, India, in 2023, and subsequently pursued a postdoctoral fellowship at Amrita Vishwa Vidyapeetham, Bengaluru, India, in 2024. Dr. Meena has been actively engaged with IEEE through various leadership roles. He is currently serving as the Student Chapter Educational Program Subcommittee Chair (2025–2027), supporting global IEEE student engagement and educational development initiatives. Previously, he served as the Chair of the IEEE Systems Council Systems Education Technical Committee, USA, from 2023 to 2025. He also holds key leadership positions within the IEEE Delhi Section and Rajasthan Subsection, including Chair of the IEEE Delhi Section–Rajasthan Aerospace and Electronic Systems Society Chapter and the IEEE Systems Council Joint Section Chapter. He is currently working as an External Collaborator with the USD AI Research, University of South Dakota, USA, contributing to advanced interdisciplinary research initiatives in artificial intelligence and smart energy systems.\n\nDr. Meena’s research interests include microgrids, renewable energy integration, power electronics, optimization, artificial intelligence, machine learning, smart grids, net-zero energy systems, electric vehicles, control systems, peer-to-peer energy trading, and healthcare applications. He has published extensively, with over 120+ research papers in leading international journals and conferences, and has also authored two books in the areas of smart energy systems, power electronics, and emerging technologies. He serves as an Associate Editor for IEEE Access, e-Prime: Advances in Electrical Engineering, Electronics and Energy, Discover Applied Sciences, and other reputed journals. Dr. Meena is also highly active in organizing international IEEE conferences and technical events. He has served as General Chair, Program Chair, Special Session Organizer, and Technical Program Committee Member for several prestigious conferences. Notably, he is the Founder of the IEEE international conference series ICE2CPT, AIEI, AISCN and IQIM, which aim to promote cutting-edge research and innovation in electrical engineering, energy systems, and emerging technologies. He has organized special sessions at major global conferences, including IECON, ISIE, AUPEC, SGRE, ICIT, SYSCON, GPECOM, CPE-PowerEng, and IAS Annual Meetings. As a keynote speaker, he has delivered expert talks at various international forums, sharing insights on advanced topics in smart energy systems and modern electrical engineering technologies. In recognition of his outstanding research contributions, Dr. Meena was listed among the world’s top 2% of scientists by Stanford University and Elsevier in both 2024 and 2025. He continues to drive innovation through research excellence, academic leadership, and active participation in global scientific and professional communities."
           },
           {
             "name": "Prof. Nour Moustafa",
             "affiliation": "University of New South Wales Canberra, ACT, Australia",
             "qualification": "PhD",
-            "biography": "Prof. Moustafa leads the Intelligent Security Group at UNSW Canberra and is an ARC DECRA Fellow. His research focuses on cybersecurity, intrusion detection, and deep learning.",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -648,13 +643,12 @@
             ],
             "imageUrl": "images/people/editor/Prof.Nour Moustafa.jfif",
             "researchArea": "Cyber Security, IoT Security, AI Security, Intrusion Detection, Testbed and Dataset Security",
-            "fullBiography": "Dr Nour Moustafa is an ARC DECRA Fellow & Leader of the Intelligent Security Group at the School of Systems & Computing (SysCom), University of New South Wales (UNSW)'s UNSW Canberra, Australia.\n\nHe was a Postdoctoral Fellow in Cyber Security at UNSW Canberra from June 2017 until February 2019. He received his PhD degree in the field of cyber security from UNSW in 2017. He obtained his bachelor’s and master’s degrees in information systems in 2009 and 2014, respectively, from the Faculty of Computer and Information, Helwan University, Egypt.\n\nHis areas of interest include cyber security, in particular, network security, host- and network-intrusion detection systems, statistics, deep learning, and machine learning techniques. He is interested in designing and developing threat detection and forensic mechanisms for Industry 4.0 technology for identifying malicious activities from cloud computing, fog computing, IoT, and industrial control systems over virtual machines and physical systems.\n\nHe leads the Intelligent Security Theme at UNSW Canberra Cyber, which focuses on developing novel artificial intelligence models for protecting smart systems against cyber threat attacks.\n\nHe has been awarded the 2020 prestigious Australian Spitfire Memorial Defence Fellowship. He is also an ACM Distinguished Speaker and an IEEE Senior Member.\n\nHe has published more than 75 research outputs in top-tier computing and security journals and conferences, such as IEEE Transactions on Forensics and Security, IEEE IoT, and IEEE Transactions on Industrial Informatics.\n\nHe has served his academic community, as the guest associate editor of IEEE Transactions journals, including IEEE Transactions on Industrial Informatics, IEEE IoT Journal, as well as the journals: Ad Hoc Networks, IEEE Access, and Future Internet and Information Security Journal: A Global Perspective.\n\nHe has also served over seven conferences in leadership roles, involving vice-chair, session chair, Technical Program Committee (TPC) member and proceedings chair, including the 2020 IEEE TrustCom and 2020 32nd Australasian Joint Conference on Artificial Intelligence"
+            "fullBiography": "Dr Nour Moustafa is an ARC DECRA Fellow & Leader of the Intelligent Security Group at the School of Systems & Computing (SysCom), University of New South Wales (UNSW)'s UNSW Canberra, Australia. He was a Postdoctoral Fellow in Cyber Security at UNSW Canberra from June 2017 until February 2019. He received his PhD degree in the field of cyber security from UNSW in 2017. He obtained his bachelor’s and master’s degrees in information systems in 2009 and 2014, respectively, from the Faculty of Computer and Information, Helwan University, Egypt. His areas of interest include cyber security, in particular, network security, host- and network-intrusion detection systems, statistics, deep learning, and machine learning techniques. He is interested in designing and developing threat detection and forensic mechanisms for Industry 4.0 technology for identifying malicious activities from cloud computing, fog computing, IoT, and industrial control systems over virtual machines and physical systems. \n\nHe leads the Intelligent Security Theme at UNSW Canberra Cyber, which focuses on developing novel artificial intelligence models for protecting smart systems against cyber threat attacks. He has been awarded the 2020  prestigious Australian Spitfire Memorial Defence Fellowship. He is also an ACM Distinguished Speaker and an IEEE Senior Member. He has published more than 75 research outputs in top-tier computing and security journals and conferences, such as IEEE Transactions on Forensics and Security, IEEE IoT, and IEEE Transactions on Industrial Informatics. He has served his academic community, as the guest associate editor of IEEE Transactions journals, including IEEE Transactions on Industrial Informatics, IEEE IoT Journal, as well as the journals: Ad Hoc Networks, IEEE Access, and Future Internet and Information Security Journal: A Global Perspective.  He has also served over seven conferences in leadership roles, involving vice-chair, session chair, Technical Program Committee (TPC) member and proceedings chair, including the 2020 IEEE TrustCom and 2020 32nd Australasian Joint Conference on Artificial Intelligence"
           },
           {
             "name": "Prof. Karam Sallam",
             "affiliation": "Department of Computer Science, University of Sharjah, Sharjah, United Arab Emirates",
             "qualification": "PhD",
-            "biography": "Prof. Sallam earned his PhD in computer science from UNSW Canberra. His research covers evolutionary algorithms, optimization, machine learning, and cybersecurity.",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -666,13 +660,12 @@
               }
             ],
             "imageUrl": "images/people/editor/Prof. Karam Sallam.jfif",
-            "fullBiography": "KARAM M. SALLAM (Member, IEEE) received a Ph.D. degree in computer science from the University of New South Wales Canberra, Australian Defence Force Academy, Canberra, Australia, in 2018.\n\nHe was previously a lecturer with the University of Canberra, Canberra, Australia. He is currently with the Department of Computer Science, University of Sharjah, Sharjah, United Arab Emirates.\n\nHis current research interests include evolutionary algorithms and optimization, constrained handling techniques for evolutionary algorithms, operations research, machine learning, deep learning, cybersecurity, and the Internet of Things.\n\nHe serves as an organizing committee member for different conferences in the evolutionary computation field and as a reviewer for several international journals. He was the winner of the IEEE-CEC2020 and IEEE-CEC2021 Competitions."
+            "fullBiography": "KARAM M. SALLAM (Member, IEEE) received a Ph.D. degree in computer science from the University of New South Wales Canberra, Australian Defence Force Academy, Canberra, Australia, in 2018. He was previously a lecturer with the University of Canberra, Canberra, Australia. He is currently with the Department of Computer Science, University of Sharjah, Sharjah, United Arab Emirates. His current research interests include evolutionary algorithms and optimization, constrained handling techniques for evolutionary algorithms, operations research, machine learning, deep learning, cybersecurity, and the Internet of Things. He serves as an organizing committee member for different conferences in the evolutionary computation field and as a reviewer for several international journals. He was the winner of the IEEE-CEC2020 and IEEE-CEC2021 Competitions."
           },
           {
             "name": "Prof. Amr Ali Saad Omar Abohany",
             "affiliation": "Department of information systems, Faculty of computer and information systems, Damanhour University, Egypt.",
             "qualification": "PhD",
-            "biography": "Prof. Abohany is Acting Dean of the Faculty of Computers and Information at Damanhour University and an Associate Professor of Information Systems. He is Editor-in-Chief of the Damanhour Journal of Intelligent Systems and Informatics.",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -680,7 +673,7 @@
               }
             ],
             "imageUrl": "images/people/honor/Prof Amr Abohany.jpeg",
-            "fullBiography": "Dr. Amr A. Abohany is the Acting Dean of the Faculty of Computers and Information at Damanhour University, Egypt, and an Associate Professor in the Information Systems Department.\n\nHe is a distinguished academic leader with extensive experience in university administration, academic development, and scientific research.\n\nIn addition to his leadership responsibilities at Damanhour University, he serves as the Editor-in-Chief of the Damanhour Journal of Intelligent Systems and Informatics, contributing to the promotion of academic excellence and the advancement of scholarly publishing.\n\nHe has also held academic affiliations with Kafrelsheikh University and has authored numerous peer-reviewed publications in prestigious international journals, including IEEE Access, Knowledge-Based Systems, and the Journal of Big Data, with more than 2,000 citations according to his Google Scholar and ResearchGate profiles."
+            "fullBiography": "Dr. Amr A. Abohany is the Acting Dean of the Faculty of Computers and Information at Damanhour University, Egypt, and an Associate Professor in the Information Systems Department. He is a distinguished academic leader with extensive experience in university administration, academic development, and scientific research. In addition to his leadership responsibilities at Damanhour University, he serves as the Editor-in-Chief of the Damanhour Journal of Intelligent Systems and Informatics, contributing to the promotion of academic excellence and the advancement of scholarly publishing. He has also held academic affiliations with Kafrelsheikh University and has authored numerous peer-reviewed publications in prestigious international journals, including IEEE Access, Knowledge-Based Systems, and the Journal of Big Data, with more than 2,000 citations according to his Google Scholar and ResearchGate profiles."
           }
         ]
       }
@@ -698,13 +691,13 @@
           {
             "name": "Dr. Eman Elbakary",
             "role": "Publicity and Media Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Publicity and Media Committee of DICICDI 2027."
           },
           {
             "name": "Dr. Asmaa Mohamed Hussein Ahmed",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -719,14 +712,14 @@
           {
             "name": "Maryam Kasem",
             "role": "Publicity and Media Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Publicity and Media Committee of DICICDI 2027."
           },
           {
             "name": "Donia Yasser Gad Belal",
             "role": "Publicity and Media Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Publicity and Media Committee of DICICDI 2027."
           }
@@ -740,13 +733,13 @@
           {
             "name": "Mohamed Abdelatief",
             "role": "Website and IT Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Website and IT Committee of DICICDI 2027."
           },
           {
             "name": "Dr. Hoda Atef Taher El-Batrawy",
-            "affiliation": "Damanhour University, Faculty of Computers and Information, IT Department",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -765,13 +758,13 @@
           {
             "name": "Yahia Ibrahim Embabi Rizk",
             "role": "Website and IT Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Also serves on the Registration Committee."
           },
           {
             "name": "Dr. Emad Tawfik",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -791,23 +784,23 @@
         "title": "Registration Members",
         "members": [
           {
-            "name": "Mai Elkammah",
+            "name": "Dr. Mai Elkammah",
             "role": "Registration Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Registration Committee of DICICDI 2027."
           },
           {
             "name": "Yahia Ibrahim Embabi Rizk",
             "role": "Registration Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Also serves on the Website and IT Committee."
           },
           {
             "name": "Mustafa Hendy",
             "role": "Registration Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Registration Committee of DICICDI 2027."
           }
@@ -819,15 +812,15 @@
         "title": "Finance and Sponsorship Members",
         "members": [
           {
-            "name": "Saeed Oisheba",
+            "name": "Dr. Saeed Oisheba",
             "role": "Finance and Sponsorship Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Also serves on the Logistics and Venue and Hospitality and Protocol committees."
           },
           {
-            "name": "Dr Rasha Mohamed Shehata Montaser",
-            "affiliation": "Damanhour university/ faculty of computers and information",
+            "name": "Dr. Rasha Mohamed Shehata Montaser",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -842,7 +835,7 @@
           {
             "name": "Sami Kishk",
             "role": "Finance and Sponsorship Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Also serves on the Hospitality and Protocol Committee."
           }
@@ -854,9 +847,9 @@
         "title": "Logistics and Venue Members",
         "members": [
           {
-            "name": "Saeed Oisheba",
+            "name": "Dr. Saeed Oisheba",
             "role": "Logistics and Venue Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Also serves on the Finance and Sponsorship and Hospitality and Protocol committees."
           },
@@ -881,14 +874,14 @@
           {
             "name": "Abdelrahman Saad",
             "role": "Logistics and Venue Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Logistics and Venue Committee of DICICDI 2027."
           },
           {
             "name": "Mahmoud El-Feky",
             "role": "Logistics and Venue Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Logistics and Venue Committee of DICICDI 2027."
           }
@@ -900,15 +893,15 @@
         "title": "Hospitality and Protocol Members",
         "members": [
           {
-            "name": "Saeed Oisheba",
+            "name": "Dr. Saeed Oisheba",
             "role": "Hospitality and Protocol Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Also serves on the Finance and Sponsorship and Logistics and Venue committees."
           },
           {
             "name": "Dr. Nora Shoaip",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -922,14 +915,14 @@
           {
             "name": "Sami Kishk",
             "role": "Hospitality and Protocol Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Also serves on the Finance and Sponsorship Committee."
           },
           {
             "name": "Mohamed Hassan Mohamed Nafe",
             "role": "Hospitality and Protocol Committee",
-            "affiliation": "Damanhour University",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "biography": "Member of the Hospitality and Protocol Committee of DICICDI 2027."
           }
@@ -966,7 +959,7 @@
           },
           {
             "name": "Dr. Emad Tawfik",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -980,7 +973,7 @@
           },
           {
             "name": "Dr. Mohamed Farouk Ahmed Yacoub",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -994,7 +987,7 @@
           },
           {
             "name": "Dr. Hoda Atef Taher El-Batrawy",
-            "affiliation": "Damanhour University, Faculty of Computers and Information, IT Department",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "profiles": [
               {
                 "label": "Google Scholar",
@@ -1025,6 +1018,46 @@
         "id": "technical-members",
         "members": [
           {
+            "name": "Prof. Nour Moustafa",
+            "affiliation": "University of New South Wales Canberra, ACT, Australia",
+            "country": "Australia",
+            "researchArea": "Cyber Security, IoT Security, AI Security, Intrusion Detection, Testbed and Dataset Security",
+            "profiles": [
+              {
+                "label": "Google Scholar",
+                "url": "https://scholar.google.com/citations?user=1p7T_y0AAAAJ"
+              },
+              {
+                "label": "University profile",
+                "url": "https://research.unsw.edu.au/people/associate-professor-nour-moustafa"
+              }
+            ],
+            "imageUrl": "images/people/TPC/Prof.Nour Moustafa.jfif",
+            "qualification": "PhD",
+            "biography": "Prof. Moustafa is an ARC DECRA Fellow. His research covers cybersecurity, intrusion detection, IoT security, and deep learning.",
+            "fullBiography": "Dr Nour Moustafa is an ARC DECRA Fellow & Leader of the Intelligent Security Group at the School of Systems & Computing (SysCom), University of New South Wales (UNSW)'s UNSW Canberra, Australia.\n\nHe was a Postdoctoral Fellow in Cyber Security at UNSW Canberra from June 2017 until February 2019. He received his PhD degree in the field of cyber security from UNSW in 2017. He obtained his bachelor’s and master’s degrees in information systems in 2009 and 2014, respectively, from the Faculty of Computer and Information, Helwan University, Egypt.\n\nHis areas of interest include cyber security, in particular, network security, host- and network-intrusion detection systems, statistics, deep learning, and machine learning techniques. He is interested in designing and developing threat detection and forensic mechanisms for Industry 4.0 technology for identifying malicious activities from cloud computing, fog computing, IoT, and industrial control systems over virtual machines and physical systems.\n\nHe leads the Intelligent Security Theme at UNSW Canberra Cyber, which focuses on developing novel artificial intelligence models for protecting smart systems against cyber threat attacks.\n\nHe has been awarded the 2020 prestigious Australian Spitfire Memorial Defence Fellowship. He is also an ACM Distinguished Speaker and an IEEE Senior Member.\n\nHe has published more than 75 research outputs in top-tier computing and security journals and conferences, such as IEEE Transactions on Forensics and Security, IEEE IoT, and IEEE Transactions on Industrial Informatics.\n\nHe has served his academic community, as the guest associate editor of IEEE Transactions journals, including IEEE Transactions on Industrial Informatics, IEEE IoT Journal, as well as the journals: Ad Hoc Networks, IEEE Access, and Future Internet and Information Security Journal: A Global Perspective.\n\nHe has also served over seven conferences in leadership roles, involving vice-chair, session chair, Technical Program Committee (TPC) member and proceedings chair, including the 2020 IEEE TrustCom and 2020 32nd Australasian Joint Conference on Artificial Intelligence"
+          },
+          {
+            "name": "Prof. Veerpratap Meena",
+            "affiliation": "Department of Electrical Engineering, National Institute of Technology Jamshedpur, Jharkhand India",
+            "country": "India",
+            "researchArea": "Power and Control System, Renewable Energy, Power Electronics, AI and MLOptimization",
+            "profiles": [
+              {
+                "label": "Google Scholar",
+                "url": "https://scholar.google.com/citations?user=lLKzGwQAAAAJ"
+              },
+              {
+                "label": "Scopus",
+                "url": "https://www.scopus.com/authid/detail.uri?authorId=57228272500"
+              }
+            ],
+            "imageUrl": "images/people/TPC/Dr. Veerpratap Meena .jfif",
+            "qualification": "PhD",
+            "biography": "Dr. Meena researches power and control systems, microgrids, renewable energy, power electronics, optimization, and artificial intelligence.",
+            "fullBiography": "Dr. Veerpratap Meena (M’21, IEEE) is an Assistant Professor in the Department of Electrical Engineering at the National Institute of Technology (NIT), Jamshedpur, India.\n\nHe received his B.Tech. degree in Electrical Engineering from Govt. Engineering College, Bikaner, India, in 2018, followed by an M.Tech. degree in Power System Engineering from the Indian Institute of Technology (IIT) Roorkee, India, in 2020. He completed his Ph.D. in Electrical Engineering from Malaviya National Institute of Technology (MNIT), Jaipur, India, in 2023, and subsequently pursued a postdoctoral fellowship at Amrita Vishwa Vidyapeetham, Bengaluru, India, in 2024.\n\nDr. Meena has been actively engaged with IEEE through various leadership roles. He is currently serving as the Student Chapter Educational Program Subcommittee Chair (2025–2027), supporting global IEEE student engagement and educational development initiatives. Previously, he served as the Chair of the IEEE Systems Council Systems Education Technical Committee, USA, from 2023 to 2025.\n\nHe also holds key leadership positions within the IEEE Delhi Section and Rajasthan Subsection, including Chair of the IEEE Delhi Section–Rajasthan Aerospace and Electronic Systems Society Chapter and the IEEE Systems Council Joint Section Chapter.\n\nHe is currently working as an External Collaborator with the USD AI Research, University of South Dakota, USA, contributing to advanced interdisciplinary research initiatives in artificial intelligence and smart energy systems.\n\nDr. Meena’s research interests include microgrids, renewable energy integration, power electronics, optimization, artificial intelligence, machine learning, smart grids, net-zero energy systems, electric vehicles, control systems, peer-to-peer energy trading, and healthcare applications.\n\nHe has published extensively, with over 120+ research papers in leading international journals and conferences, and has also authored two books in the areas of smart energy systems, power electronics, and emerging technologies.\n\nHe serves as an Associate Editor for IEEE Access, e-Prime: Advances in Electrical Engineering, Electronics and Energy, Discover Applied Sciences, and other reputed journals.\n\nDr. Meena is also highly active in organizing international IEEE conferences and technical events. He has served as General Chair, Program Chair, Special Session Organizer, and Technical Program Committee Member for several prestigious conferences.\n\nNotably, he is the Founder of the IEEE international conference series ICE2CPT, AIEI, AISCN and IQIM, which aim to promote cutting-edge research and innovation in electrical engineering, energy systems, and emerging technologies. He has organized special sessions at major global conferences, including IECON, ISIE, AUPEC, SGRE, ICIT, SYSCON, GPECOM, CPE-PowerEng, and IAS Annual Meetings.\n\nAs a keynote speaker, he has delivered expert talks at various international forums, sharing insights on advanced topics in smart energy systems and modern electrical engineering technologies.\n\nIn recognition of his outstanding research contributions, Dr. Meena was listed among the world’s top 2% of scientists by Stanford University and Elsevier in both 2024 and 2025. He continues to drive innovation through research excellence, academic leadership, and active participation in global scientific and professional communities."
+          },
+          {
             "name": "Prof. Aida Ahmed Nasr",
             "affiliation": "Faculty of Computers and informatics, Tanta University",
             "country": "Egypt",
@@ -1051,7 +1084,7 @@
             "imageUrl": "images/people/TPC/Mohamed Abd Elfattah .jfif"
           },
           {
-            "name": "Prof Dr BenBella Sayed Tawfik",
+            "name": "Prof. Dr. BenBella Sayed Tawfik",
             "affiliation": "Faculty of Computers and Informatics Suez Canal university",
             "country": "Egypt",
             "researchArea": "Information System, Computer Network, Image processing, Wireless sensor networks",
@@ -1092,7 +1125,7 @@
             "fullBiography": "Prof. Dr. Ahmed Younes is a Professor of Quantum Computing at Alamein International University, Egypt, and the Founder and Leader of the Alexandria Quantum Computing Group (AleQCG).\n\nHe is also the Coordinator of QEgypt and represents Egypt in World Quantum Day (WQD), as well as the Arab States in the UNESCO-endorsed International Year of Quantum Science and Technology (IYQ2025) Steering Committee.\n\nHe received his Ph.D. in Quantum Circuits and Quantum Algorithms from the University of Birmingham, UK, in 2004.\n\nHis research focuses on quantum algorithms, quantum search, quantum cryptography, and reversible circuits. He has made notable contributions to amplitude amplification and quantum search algorithms, including the Partial Diffusion Operator, and has published extensively in quantum computing and related fields."
           },
           {
-            "name": "Assistant Professor Amr Atef Abd El-Mageed Abd El_Rahman",
+            "name": "Assistant Prof. Amr Atef Abd El-Mageed Abd El_Rahman",
             "affiliation": "Department of Computer Science, College of Information Technology, Amman Arab University, Amman, Jordan",
             "country": "Jordan",
             "researchArea": "Information Systems, Artificial Intelligence, Optimization, Optimization Algorithms, Machine Learning",
@@ -1109,7 +1142,7 @@
             "imageUrl": "images/people/TPC/Amr Atef Abd El-Mageed Abd El_Rahman.jfif"
           },
           {
-            "name": "Professor Mohamed Ahmed Mohamed Hussein Aziz",
+            "name": "Prof. Mohamed Ahmed Mohamed Hussein Aziz",
             "affiliation": "Faculty of engineering, Suez university",
             "country": "Egypt",
             "researchArea": "Fluid mechanics, Aerodynamics, Heat transfer",
@@ -1143,7 +1176,7 @@
             "imageUrl": "images/people/TPC/Ayman Nabil.jfif"
           },
           {
-            "name": "Prof. Mustafa Elnainay, Dean of Computer Science and Engineering",
+            "name": "Prof. Mustafa Elnainay",
             "affiliation": "Alamein International University",
             "country": "Egypt",
             "researchArea": "Cognitive Networks, Wireless Networks, Software Engineering, Hardware Design, Automation, Mining, Software Repositories",
@@ -1159,7 +1192,8 @@
             ],
             "imageUrl": "images/people/TPC/Mustafa Elnainay.jfif",
             "biography": "Prof. Dr. ElNainay is a Professor of Computer Engineering and Dean of the Faculty of Computer Science and Engineering at Alamein International University, Egypt, and an Adjunct Faculty member at Virginia Tech, USA.",
-            "fullBiography": "Prof. Dr. ElNainay is a Professor of Computer Engineering and Dean of the Faculty of Computer Science and Engineering at Alamein International University, Egypt, and an Adjunct Faculty member at Virginia Tech, USA.\n\nHe received his Ph.D. in Computer Engineering from Virginia Tech in 2009.\n\nPreviously, he was a Professor at Alexandria University, where he co-founded and directed the Smart Critical Infrastructure Research Center (SmartCI) and led the Artificial Intelligence Incubator. He also served as Associate Director for Research and Administration at the Virginia Tech–Middle East and North Africa (VT-MENA) program and Executive Director of the Alexandria University E-Learning Center.\n\nHis research focuses on intelligent wireless and mobile networks, cognitive networks, and AI applications in communications, networking, and software engineering. He has authored more than 50 international publications, contributed to several funded research projects, and is a Senior Member of IEEE."
+            "fullBiography": "Prof. Dr. ElNainay is a Professor of Computer Engineering and Dean of the Faculty of Computer Science and Engineering at Alamein International University, Egypt, and an Adjunct Faculty member at Virginia Tech, USA.\n\nHe received his Ph.D. in Computer Engineering from Virginia Tech in 2009.\n\nPreviously, he was a Professor at Alexandria University, where he co-founded and directed the Smart Critical Infrastructure Research Center (SmartCI) and led the Artificial Intelligence Incubator. He also served as Associate Director for Research and Administration at the Virginia Tech–Middle East and North Africa (VT-MENA) program and Executive Director of the Alexandria University E-Learning Center.\n\nHis research focuses on intelligent wireless and mobile networks, cognitive networks, and AI applications in communications, networking, and software engineering. He has authored more than 50 international publications, contributed to several funded research projects, and is a Senior Member of IEEE.",
+            "role": "Dean of Computer Science and Engineering"
           },
           {
             "name": "Prof. Noura Abd ElMoez Semary",
@@ -1214,47 +1248,7 @@
             "imageUrl": "images/people/TPC/Mohamed M khairat Dawood.jfif"
           },
           {
-            "name": "Dr. Veerpratap Meena",
-            "affiliation": "Department of Electrical Engineering, National Institute of Technology Jamshedpur, Jharkhand India",
-            "country": "India",
-            "researchArea": "Power and Control System, Renewable Energy, Power Electronics, AI and MLOptimization",
-            "profiles": [
-              {
-                "label": "Google Scholar",
-                "url": "https://scholar.google.com/citations?user=lLKzGwQAAAAJ"
-              },
-              {
-                "label": "Scopus",
-                "url": "https://www.scopus.com/authid/detail.uri?authorId=57228272500"
-              }
-            ],
-            "imageUrl": "images/people/TPC/Dr. Veerpratap Meena .jfif",
-            "qualification": "PhD",
-            "biography": "Dr. Meena researches power and control systems, microgrids, renewable energy, power electronics, optimization, and artificial intelligence.",
-            "fullBiography": "Dr. Veerpratap Meena (M’21, IEEE) is an Assistant Professor in the Department of Electrical Engineering at the National Institute of Technology (NIT), Jamshedpur, India.\n\nHe received his B.Tech. degree in Electrical Engineering from Govt. Engineering College, Bikaner, India, in 2018, followed by an M.Tech. degree in Power System Engineering from the Indian Institute of Technology (IIT) Roorkee, India, in 2020. He completed his Ph.D. in Electrical Engineering from Malaviya National Institute of Technology (MNIT), Jaipur, India, in 2023, and subsequently pursued a postdoctoral fellowship at Amrita Vishwa Vidyapeetham, Bengaluru, India, in 2024.\n\nDr. Meena has been actively engaged with IEEE through various leadership roles. He is currently serving as the Student Chapter Educational Program Subcommittee Chair (2025–2027), supporting global IEEE student engagement and educational development initiatives. Previously, he served as the Chair of the IEEE Systems Council Systems Education Technical Committee, USA, from 2023 to 2025.\n\nHe also holds key leadership positions within the IEEE Delhi Section and Rajasthan Subsection, including Chair of the IEEE Delhi Section–Rajasthan Aerospace and Electronic Systems Society Chapter and the IEEE Systems Council Joint Section Chapter.\n\nHe is currently working as an External Collaborator with the USD AI Research, University of South Dakota, USA, contributing to advanced interdisciplinary research initiatives in artificial intelligence and smart energy systems.\n\nDr. Meena’s research interests include microgrids, renewable energy integration, power electronics, optimization, artificial intelligence, machine learning, smart grids, net-zero energy systems, electric vehicles, control systems, peer-to-peer energy trading, and healthcare applications.\n\nHe has published extensively, with over 120+ research papers in leading international journals and conferences, and has also authored two books in the areas of smart energy systems, power electronics, and emerging technologies.\n\nHe serves as an Associate Editor for IEEE Access, e-Prime: Advances in Electrical Engineering, Electronics and Energy, Discover Applied Sciences, and other reputed journals.\n\nDr. Meena is also highly active in organizing international IEEE conferences and technical events. He has served as General Chair, Program Chair, Special Session Organizer, and Technical Program Committee Member for several prestigious conferences.\n\nNotably, he is the Founder of the IEEE international conference series ICE2CPT, AIEI, AISCN and IQIM, which aim to promote cutting-edge research and innovation in electrical engineering, energy systems, and emerging technologies. He has organized special sessions at major global conferences, including IECON, ISIE, AUPEC, SGRE, ICIT, SYSCON, GPECOM, CPE-PowerEng, and IAS Annual Meetings.\n\nAs a keynote speaker, he has delivered expert talks at various international forums, sharing insights on advanced topics in smart energy systems and modern electrical engineering technologies.\n\nIn recognition of his outstanding research contributions, Dr. Meena was listed among the world’s top 2% of scientists by Stanford University and Elsevier in both 2024 and 2025. He continues to drive innovation through research excellence, academic leadership, and active participation in global scientific and professional communities."
-          },
-          {
-            "name": "Prof. Nour Moustafa",
-            "affiliation": "University of New South Wales Canberra, ACT, Australia",
-            "country": "Australia",
-            "researchArea": "Cyber Security, IoT Security, AI Security, Intrusion Detection, Testbed and Dataset Security",
-            "profiles": [
-              {
-                "label": "Google Scholar",
-                "url": "https://scholar.google.com/citations?user=1p7T_y0AAAAJ"
-              },
-              {
-                "label": "University profile",
-                "url": "https://research.unsw.edu.au/people/associate-professor-nour-moustafa"
-              }
-            ],
-            "imageUrl": "images/people/TPC/Prof.Nour Moustafa.jfif",
-            "qualification": "PhD",
-            "biography": "Prof. Moustafa is an ARC DECRA Fellow. His research covers cybersecurity, intrusion detection, IoT security, and deep learning.",
-            "fullBiography": "Dr Nour Moustafa is an ARC DECRA Fellow & Leader of the Intelligent Security Group at the School of Systems & Computing (SysCom), University of New South Wales (UNSW)'s UNSW Canberra, Australia.\n\nHe was a Postdoctoral Fellow in Cyber Security at UNSW Canberra from June 2017 until February 2019. He received his PhD degree in the field of cyber security from UNSW in 2017. He obtained his bachelor’s and master’s degrees in information systems in 2009 and 2014, respectively, from the Faculty of Computer and Information, Helwan University, Egypt.\n\nHis areas of interest include cyber security, in particular, network security, host- and network-intrusion detection systems, statistics, deep learning, and machine learning techniques. He is interested in designing and developing threat detection and forensic mechanisms for Industry 4.0 technology for identifying malicious activities from cloud computing, fog computing, IoT, and industrial control systems over virtual machines and physical systems.\n\nHe leads the Intelligent Security Theme at UNSW Canberra Cyber, which focuses on developing novel artificial intelligence models for protecting smart systems against cyber threat attacks.\n\nHe has been awarded the 2020 prestigious Australian Spitfire Memorial Defence Fellowship. He is also an ACM Distinguished Speaker and an IEEE Senior Member.\n\nHe has published more than 75 research outputs in top-tier computing and security journals and conferences, such as IEEE Transactions on Forensics and Security, IEEE IoT, and IEEE Transactions on Industrial Informatics.\n\nHe has served his academic community, as the guest associate editor of IEEE Transactions journals, including IEEE Transactions on Industrial Informatics, IEEE IoT Journal, as well as the journals: Ad Hoc Networks, IEEE Access, and Future Internet and Information Security Journal: A Global Perspective.\n\nHe has also served over seven conferences in leadership roles, involving vice-chair, session chair, Technical Program Committee (TPC) member and proceedings chair, including the 2020 IEEE TrustCom and 2020 32nd Australasian Joint Conference on Artificial Intelligence"
-          },
-          {
-            "name": "Professor Shahenda Salaheldin Sarhan",
+            "name": "Prof. Shahenda Salaheldin Sarhan",
             "affiliation": "Mansoura University, computer science department",
             "country": "Egypt",
             "researchArea": "artificial intelligence, computer games, cloud computing, cryptography",
@@ -1310,7 +1304,7 @@
         "members": [
           {
             "name": "Dr. Eman Ahmed Awad Awad Megahed",
-            "affiliation": "Faculty of Engineering /Damanhour University",
+            "affiliation": "Faculty of Engineering, Damanhour University",
             "country": "Egypt",
             "researchArea": "Protection of Electrical Systems",
             "profiles": [
@@ -1322,7 +1316,7 @@
           },
           {
             "name": "Dr. Ahmed Elsaid Ezeldin Bakeer",
-            "affiliation": "Damanhour university/ Faculty of science",
+            "affiliation": "Faculty of Science, Damanhour University",
             "country": "Egypt",
             "researchArea": "Applied mathematics, mathematical modeling, fluid mechanics",
             "profiles": [
@@ -1334,7 +1328,7 @@
           },
           {
             "name": "Dr. Shimaa Samy Younes Mohamed",
-            "affiliation": "Faculty of Computers and Information,Damanhour university",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "Computer Vision, Artificial Intelligence, Machine Learning",
             "profiles": [
@@ -1346,7 +1340,7 @@
           },
           {
             "name": "Dr. Eman Mohamed Anwar",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "machine learning",
             "profiles": [
@@ -1358,7 +1352,7 @@
           },
           {
             "name": "Dr. Mohamed Farouk Ahmed Yacoub",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "Artificial Intelligence and Cloud Computing",
             "profiles": [
@@ -1370,7 +1364,7 @@
           },
           {
             "name": "Dr. Asmaa Mohamed Hussein Ahmed",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "Computer Science",
             "profiles": [
@@ -1382,7 +1376,7 @@
           },
           {
             "name": "Dr. Hoda Atef Taher El-Batrawy",
-            "affiliation": "Damanhour University, Faculty of Computers and Information, IT Department",
+            "affiliation": "Faculty of Computers and Information, IT Department, Damanhour University",
             "country": "Egypt",
             "researchArea": "Optimization, Artificial Intelligence, Machiine learning, Deep Learning, Multimodal Learning, Networking",
             "profiles": [
@@ -1394,13 +1388,13 @@
           },
           {
             "name": "Dr. Ramy Sobhy Elkafrawy",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "Computer Science"
           },
           {
             "name": "Dr. Emad Tawfik",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "Deep learning, Differential privacy",
             "profiles": [
@@ -1412,7 +1406,7 @@
           },
           {
             "name": "Dr. Zainab Abo Hasheema Saad",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "Quantum, Machine Learning",
             "profiles": [
@@ -1424,7 +1418,7 @@
           },
           {
             "name": "Dr. Amr Fathy Shawish",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "Cloud Computing, Hadoop MapReduceSecurity, Optimization, A.I",
             "profiles": [
@@ -1436,7 +1430,7 @@
           },
           {
             "name": "Dr. Ebtsam Adel",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "researchArea": "medical informatics, fuzzy ontology, semantic web",
             "profiles": [
@@ -1448,7 +1442,7 @@
           },
           {
             "name": "Dr. Nora Shoaip",
-            "affiliation": "Damanhour University, Faculty of Computers and Information",
+            "affiliation": "Faculty of Computers and Information, Damanhour University",
             "country": "Egypt",
             "profiles": [
               {
@@ -1465,7 +1459,7 @@
         "members": [
           {
             "name": "Dr. Mohammed Attya",
-            "affiliation": "Faculty of Computers and Information, Kafr El-Shiekh University",
+            "affiliation": "Faculty of Computers and Information, Kafrelsheikh University",
             "country": "Egypt",
             "researchArea": "AI / Deep Learning / Computer Vision / Cyber Security",
             "profiles": [
@@ -1477,7 +1471,7 @@
           },
           {
             "name": "Dr. Eng. Randa Kamal Soltan",
-            "affiliation": "AI lecturer at AASTMT. It section head and corporate instructor at Telecom Egypt, WE",
+            "affiliation": "AI Lecturer at AASTMT, IT Section Head and Corporate Instructor at Telecom Egypt (WE)",
             "country": "Egypt",
             "researchArea": "AI, Block chain, IOT",
             "profiles": [
@@ -1514,7 +1508,7 @@
           },
           {
             "name": "Dr. Rasha Youssef Elsayed Youssef",
-            "affiliation": "Department of Information Systems, Faculty of Computers and Information - Suez University, Suez 43221, Egypt.",
+            "affiliation": "Faculty of Computers and Information, Department of Information Systems, Suez University, Suez 43221",
             "country": "Egypt",
             "researchArea": "Artificial Intelligence and Machine Learning; Deep Learning and Explainable AI; Data Science and Predictive Analytics; Optimization and Intelligent Algorithms; Healthcare AI and Predictive Risk Modeling; Intelligent Information Systems",
             "profiles": [
@@ -1526,7 +1520,7 @@
           },
           {
             "name": "Prof. Dr. Gamal M Behery",
-            "affiliation": "Damietta university-Faculty of Computers and artificial intelligence",
+            "affiliation": "Faculty of Computers and Artificial Intelligence, Damietta University",
             "country": "Egypt",
             "researchArea": "Image processing and AI",
             "profiles": [
@@ -1538,7 +1532,7 @@
           },
           {
             "name": "Dr. Adel Abdallah Ali Abdou",
-            "affiliation": "Computers and Information menoufia University",
+            "affiliation": "Faculty of Computers and Information, Menoufia University",
             "country": "Egypt",
             "researchArea": "Ai / xai/ Transformers / deep,machine learning/fuzzy logic / arduino",
             "profiles": [
@@ -1550,7 +1544,7 @@
           },
           {
             "name": "Dr. Atrab Ahmed Abdelaziz",
-            "affiliation": "Lecturer at faculty of computers and information, Kafrelsheikh university",
+            "affiliation": "Faculty of Computers and Information, Kafrelsheikh University",
             "country": "Egypt",
             "researchArea": "Security, Ai, deep learning, networking",
             "profiles": [
@@ -1558,11 +1552,12 @@
                 "label": "Google Scholar",
                 "url": "https://scholar.google.com/citations?user=pNhjUDQAAAAJ"
               }
-            ]
+            ],
+            "role": "Lecturer"
           },
           {
             "name": "Dr. Ahmed Sabry Ahmed abdallah abolaban",
-            "affiliation": "Canadian international college, computer science department",
+            "affiliation": "Computer Science Department, Canadian International College",
             "country": "Egypt",
             "researchArea": "Software Engineering and Information Systems",
             "profiles": [
@@ -1574,7 +1569,7 @@
           },
           {
             "name": "Dr. Mahmoud Ahmed Mohsen Elsabagh",
-            "affiliation": "Faculty of Artificial Intelligence at Kafrelsheikh University",
+            "affiliation": "Faculty of Artificial Intelligence, Kafrelsheikh University",
             "country": "Egypt",
             "researchArea": "Artificial intelligence, machine learning, deep learning, NLP",
             "profiles": [
@@ -1586,7 +1581,7 @@
           },
           {
             "name": "Dr. safaa magdy saad",
-            "affiliation": "capital university",
+            "affiliation": "Capital University",
             "country": "Egypt",
             "researchArea": "optimization,machine learning-information system",
             "profiles": [

@@ -29,7 +29,7 @@ export default function AboutSection() {
             <ActionLink {...discoverConference} className="about-discover" />
 
             <ActionLink
-              label={`View ${scientificCommittee.label}`}
+              label="Conference Committee"
               href={scientificCommittee.href}
               variant="text"
               className="about-committee"

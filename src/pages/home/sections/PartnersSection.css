@@ -34,21 +34,66 @@
   background: #c6a45c;
   border-radius: 8px;
 }
-.home-partners--detailed { padding: 0; text-align: center; }
-.home-partners--detailed ul { margin-top: clamp(20px, 3vw, 40px); }
-.home-partners--detailed li {
-  height: auto;
-  grid-template-rows: min(13vw, 187px) 1fr;
-  align-items: start;
-  gap: 4px;
-  font: 400 clamp(13px, 1.15vw, 16px)/1.875 var(--font-sans);
+
+.partner-directory {
+  display: grid;
+  gap: 52px;
+  text-align: center;
+  color: #00040e;
   letter-spacing: -.54px;
 }
+.partner-directory h3 { font: 400 20px/30px var(--font-sans); }
+.partner-directory ul {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.partner-directory li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 151px 1fr;
+  justify-items: center;
+  align-items: center;
+  min-height: 238px;
+  padding: 12px 8px;
+  gap: 4px;
+  background: white;
+  border-radius: 8px;
+  font: 400 16px/30px var(--font-sans);
+}
+.partner-directory li > span { max-width: 359px; text-wrap: balance; overflow-wrap: anywhere; }
+.partner-mark { width: min(100%, 400px); height: 100%; container-type: inline-size; }
+.partner-mark img { width: 100%; height: 100%; object-fit: contain; }
+.partner-university {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  gap: 3%;
+  color: #22214b;
+  font: 700 5.6cqi/1.4 var(--font-sans);
+  letter-spacing: normal;
+}
+.partner-university span { display: block; font: bold 10cqi/1.5 serif; }
+.partner-university img { width: 30%; }
+
 @media (max-width: 768px) {
-  .home-partners--detailed li {
-    grid-template-rows: clamp(76px, 23vw, 132px) 1fr;
-    font: 400 12px/17px var(--font-sans);
-    letter-spacing: normal;
-  }
   .home-partners .partners-link { width: min(100%, 204px); min-height: 44px; font-size: 14px; }
+  .partner-directory { gap: 24px; letter-spacing: normal; }
+  .partner-directory h3 { font-size: clamp(14px, 3.8vw, 18px); line-height: 1.4; text-wrap: balance; }
+  .partner-directory ul { margin-top: 10px; gap: clamp(6px, 2vw, 14px); }
+  .partner-directory li {
+    min-height: 0;
+    padding: 10px 4px;
+    grid-template-rows: clamp(56px, 18vw, 120px) 1fr;
+    font-size: clamp(12px, 2.5vw, 15px);
+    line-height: 1.4;
+  }
+}
+@media (max-width: 480px) {
+  .partner-directory ul:has(li:nth-child(3)) li { font-size: 11px; }
 }
