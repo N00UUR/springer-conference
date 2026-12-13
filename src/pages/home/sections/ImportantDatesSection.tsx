@@ -1,5 +1,4 @@
-import { conferenceDates, conferenceDateRange, formatConferenceDate } from '../../../data/conferenceDates'
-import { milestones } from '../../../data/conferenceMilestones'
+import { milestones, milestoneDate } from '../../../data/conferenceMilestones'
 import './ImportantDatesSection.css'
 
 export default function ImportantDatesSection() {
@@ -19,22 +18,12 @@ export default function ImportantDatesSection() {
         </p>
 
         <ol className="dates-timeline">
-          {milestones.map(({ title, iso, note, photo }, index) => (
-            <li key={iso}>
+          {milestones.map(({ title, iso, note, end, highlighted }, index) => (
+            <li key={title} className={highlighted ? "is-highlighted" : undefined}>
               <span>Phase {String(index + 1).padStart(2, '0')}</span>
               <h3>{title}</h3>
-              <time dateTime={iso}>{iso === conferenceDates.conferenceDay ? conferenceDateRange : formatConferenceDate(iso, 'short')}</time>
+              <time dateTime={iso}>{milestoneDate(iso, end)}</time>
               <p>{note}</p>
-
-              {photo && (
-                <img
-                  src={photo}
-                  width="567"
-                  height="350"
-                  alt=""
-                  loading="lazy"
-                />
-              )}
             </li>
           ))}
         </ol>

@@ -13,16 +13,26 @@ import './LocationPage.css'
 export default function LocationPage() {
   const email = conferenceContacts.find(contact => contact.icon === 'email')?.href
   return (
-    <ProgramLayout title="Conference Location" description={`Join us at ${venueDetails.name}, for a conference connecting researchers, students, and industry.`}>
+    <ProgramLayout title="Conference Location" description={`Join us at Creativa Damanhour, Damanhour University, for a conference connecting researchers, students, and industry.`}>
       <div className="page-container program-page__content location-page__content">
         <section className="location-page__overview" aria-label="Venue information">
-          <article className="location-page__venue">
-            <header><img src={venueDetails.logoUrl} alt="Creativa" width={96} height={96} /><div><h2>Creativa &amp; Faculty of medicine</h2><p>{venueDetails.affiliation}</p></div></header>
+          <div className="location-page__venues">
+            {venueDetails.locations.map(({ name, logoUrl, mapUrl }, index) => (
+              <article key={name} className="location-page__venue" aria-label={name}>
+                <p className="location-page__number">Location {index + 1}</p>
+                <header>
+                  {logoUrl && <img src={logoUrl} alt="" width={124} height={124} />}
+                  <div><h2>{name}</h2><p>{venueDetails.affiliation}</p></div>
+                </header>
+                <ActionLink label="View Location On Map" href={mapUrl} openInNewTab arrow />
+              </article>
+            ))}
+          </div>
+          <QuickFacts />
+          <div className="location-page__expect">
             <p className="location-page__label">What to expect over two days</p>
             <ul className="location-page__activities">{venueDetails.activities.map(activity => <li key={activity.id}><img src={check} alt="" width={24} height={24} /><span><strong>{activity.title}</strong> {activity.detail}</span></li>)}</ul>
-            <ActionLink label="View Location On Map" href={venueDetails.mapUrl} arrow />
-          </article>
-          <QuickFacts />
+          </div>
         </section>
         <section aria-labelledby="attendance-title">
           <h2 id="attendance-title" className="location-page__section-title">Attendance ways</h2>
