@@ -123,7 +123,6 @@ export default function SiteHeader({
             aria-current={activeGroup === 'Registration Fees' ? 'page' : undefined}
             onClick={closeNavigation}
           >{registration.label}</a>
-          <a href="#our-partners" onClick={closeNavigation}>Our Partners</a>
           <a href="#/account" onClick={closeNavigation}
             className={activeGroup === 'Account' ? 'site-active' : undefined}
             aria-current={activeGroup === 'Account' ? 'page' : undefined}>Account</a>

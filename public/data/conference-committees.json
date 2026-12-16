@@ -1018,6 +1018,18 @@
         "id": "technical-members",
         "members": [
           {
+            "name": "Prof. Mariya Ouaissa",
+            "affiliation": "Cadi Ayyad University, Marrakech",
+            "country": "Morocco",
+            "profiles": [
+              {
+                "label": "Scopus",
+                "url": "https://www.scopus.com/authid/detail.uri?authorId=57197842186"
+              }
+            ],
+            "imageUrl": "images/people/TPC/mariya-ouaissa.jpeg"
+          },
+          {
             "name": "Prof. Nour Moustafa",
             "affiliation": "University of New South Wales Canberra, ACT, Australia",
             "country": "Australia",
