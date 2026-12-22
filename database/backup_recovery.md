@@ -1,39 +1,95 @@
-# Database Backup and Recovery
 
-## 1. Backup
 
-Regular database backups are required to protect conference data.
+# MySQL Automated Backup & Recovery
 
-The following command can be used to create a full database backup:
+## 1. Environment
+
+- Database: MySQL (Railway Template)
+- Hosting: Railway
+- Current plan: Free Trial
+- Backup automation: GitHub Actions
+- Backup storage: External private storage (S3-compatible)
+
+## 2. Backup Schedule
+
+| Backup | Frequency | Retention |
+|---|---|---|
+| Daily | Every day | 7 days |
+| Weekly | Every Sunday | 4 weeks |
+| Monthly | First day of each month | 12 months |
+
+All backups should run automatically without manual intervention.
+
+## 3. Backup Process
+
+The backup workflow should:
+
+1. Connect securely to the Railway MySQL database.
+2. Generate a database dump using `mysqldump`.
+3. Compress and encrypt the backup.
+4. Upload it to external storage.
+5. Verify the uploaded backup.
+6. Automatically delete expired backups according to the retention policy.
+
+Never delete existing backups if a new backup fails.
+
+## 4. Database Credentials
+
+Required connection details:
+
+- `MYSQLHOST`
+- `MYSQLPORT`
+- `MYSQLUSER`
+- `MYSQLPASSWORD`
+- `MYSQLDATABASE`
+
+Use the external connection details provided by Railway when connecting from GitHub Actions.
+
+Store credentials securely using GitHub Actions Secrets. Never commit credentials or backup files to GitHub.
+
+## 5. Automation
+
+Use GitHub Actions to:
+
+- Schedule automatic backups.
+- Execute the backup script.
+- Upload backups to external storage.
+- Apply the retention policy.
+- Log execution results and report failures.
+
+The backup workflow should operate independently of Railway's scheduling features.
+
+## 6. Storage
+
+- Store backups outside Railway.
+- Use private external storage.
+- Encrypt backup files before uploading.
+- Restrict access to authorized administrators.
+
+## 7. Recovery
+
+Example restore command:
 
 ```bash
-mysqldump -u USERNAME -p \
-    --single-transaction \
-    --routines \
-    --triggers \
-    --events \
-    DATABASE_NAME > backup.sql
+mysql -h HOST -P PORT -u USER -p DATABASE_NAME < backup.sql
 ```
 
-## 2. Recovery
+Test restoration periodically to ensure backups are valid and usable.
 
-To restore a database from a backup:
+## 8. Backend / DevOps Responsibilities
 
-```bash
-mysql -u USERNAME -p DATABASE_NAME < backup.sql
-```
+The team should:
 
-## 3. Backup Policy
+- Configure external database connectivity.
+- Select and configure external storage.
+- Add the required GitHub Actions Secrets.
+- Implement backup and restore scripts.
+- Configure automatic scheduling and retention.
+- Configure failure notifications.
+- Test database restoration.
 
-- Perform daily database backups.
-- Keep at least 7 daily backup copies.
-- Store backups separately from the application server.
-- Restrict access to backup files.
-- Encrypt backups containing sensitive information.
-- Test the recovery process periodically.
+## 9. Implementation Status
 
-## 4. Security
+**Proposed implementation.**
 
-- Never commit database backup files to GitHub.
-- Never store database passwords in the repository.
-- Only authorized administrators should perform recovery operations.
+Automatic backups are not active until the workflow, credentials, external storage, and recovery process are configured and tested.
