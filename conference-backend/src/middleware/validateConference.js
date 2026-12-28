@@ -1,5 +1,12 @@
 
 const validateConference = (req, res, next) => {
+    if (!req.body || typeof req.body !== 'object') {
+        return res.status(400).json({
+            success: false,
+            message: 'Request body is required'
+        });
+    }
+
     const { name, location, year, cmtSubmissionLink } = req.body;
 
     if (
@@ -69,11 +76,13 @@ const validateConference = (req, res, next) => {
 
             if (
                 url.protocol !== 'https:' ||
-                !url.hostname.includes('.')
+                url.hostname !== 'cmt3.research.microsoft.com' ||
+                url.username ||
+                url.password
             ) {
                 return res.status(400).json({
                     success: false,
-                    message: 'Please provide a valid HTTPS CMT link'
+                    message: 'Only official Microsoft CMT links are allowed'
                 });
             }
         } catch {

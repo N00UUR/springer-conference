@@ -10,12 +10,13 @@ const { register, login } = require('../controllers/authController');
 
 const validateRegister = require('../middleware/validateRegister');
 const validateLogin = require('../middleware/validateLogin');
+const { authLimiter } = require('../middleware/rateLimiter');
 
 // Register
-router.post('/register', validateRegister, register);
+router.post('/register', authLimiter, validateRegister, register);
 
 // Login
-router.post('/login', validateLogin, login);
+router.post('/login', authLimiter, validateLogin, login);
 
 // Protected Profile
 router.get('/profile', verifyToken, (req, res) => {

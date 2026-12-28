@@ -1,11 +1,20 @@
 
 const express = require('express');
+const helmet = require('helmet');
 
 const app = express();
 
+app.use(helmet());
+
 console.log("APP.JS LOADED");
 
-app.use(express.json());
+const { apiLimiter } = require('./middleware/rateLimiter');
+
+// Rate Limiting
+app.use(apiLimiter);
+
+// Limit request body size
+app.use(express.json({ limit: '100kb' }));
 
 // Import routes
 const conferenceRoutes = require('./routes/conferenceRoutes');
